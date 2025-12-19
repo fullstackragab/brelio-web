@@ -1,0 +1,279 @@
+{
+  "common": {
+    "appName": "Brelio",
+    "loading": "กำลังโหลด...",
+    "save": "บันทึก",
+    "cancel": "ยกเลิก",
+    "delete": "ลบ",
+    "edit": "แก้ไข",
+    "copy": "คัดลอก",
+    "copied": "คัดลอกแล้ว!",
+    "back": "กลับ",
+    "submit": "ส่ง",
+    "search": "ค้นหา",
+    "filter": "กรอง",
+    "all": "ทั้งหมด",
+    "yes": "ใช่",
+    "no": "ไม่",
+    "confirm": "ยืนยัน",
+    "error": "ข้อผิดพลาด",
+    "success": "สำเร็จ"
+  },
+  "nav": {
+    "dashboard": "แดชบอร์ด",
+    "invoices": "ใบแจ้งหนี้",
+    "settings": "การตั้งค่า",
+    "signOut": "ออกจากระบบ",
+    "signIn": "เข้าสู่ระบบ",
+    "getStarted": "เริ่มต้น"
+  },
+  "landing": {
+    "hero": {
+      "title": "รับชำระเงิน USDC",
+      "titleHighlight": "ได้ทุกที่ในโลก",
+      "description": "การออกใบแจ้งหนี้แบบ Non-custodial สำหรับฟรีแลนซ์และธุรกิจ ส่งใบแจ้งหนี้ รับชำระเงิน USDC บน Solana และหลีกเลี่ยงปัญหาธนาคาร",
+      "cta": "สร้างบัญชีฟรี",
+      "learnMore": "เรียนรู้เพิ่มเติม"
+    },
+    "features": {
+      "title": "ทำไมต้องเลือก Brelio?",
+      "nonCustodial": {
+        "title": "Non-Custodial",
+        "description": "เงินของคุณเข้ากระเป๋าโดยตรง เราไม่เคยถือหรือควบคุมเงินของคุณ"
+      },
+      "instant": {
+        "title": "ชำระเงินทันที",
+        "description": "ไม่ต้องรอหลายวันสำหรับการโอนเงินธนาคาร การชำระเงิน USDC ดำเนินการในไม่กี่วินาทีบน Solana"
+      },
+      "global": {
+        "title": "เข้าถึงทั่วโลก",
+        "description": "รับชำระเงินจากใครก็ได้ ที่ไหนก็ได้ ไม่มีข้อจำกัด PayPal หรือการระงับบัญชี"
+      }
+    },
+    "howItWorks": {
+      "title": "วิธีการทำงาน",
+      "step1": {
+        "title": "เพิ่มกระเป๋า",
+        "description": "เชื่อมต่อที่อยู่กระเป๋า Solana ของคุณ"
+      },
+      "step2": {
+        "title": "สร้างใบแจ้งหนี้",
+        "description": "ตั้งค่าจำนวนเงิน วันหมดอายุ และข้อมูลลูกค้า"
+      },
+      "step3": {
+        "title": "แชร์ลิงก์",
+        "description": "ส่งลิงก์การชำระเงินให้ลูกค้าของคุณ"
+      },
+      "step4": {
+        "title": "รับเงิน",
+        "description": "รับ USDC โดยตรงเข้ากระเป๋าของคุณ"
+      }
+    },
+    "cta": {
+      "title": "พร้อมที่จะเริ่มต้นแล้วหรือยัง?",
+      "description": "สร้างบัญชีฟรีและเริ่มรับชำระเงิน USDC ในไม่กี่นาที"
+    },
+    "footer": {
+      "copyright": "© 2024 Brelio สงวนลิขสิทธิ์",
+      "privacy": "ความเป็นส่วนตัว",
+      "terms": "ข้อกำหนด",
+      "contact": "ติดต่อ"
+    }
+  },
+  "auth": {
+    "login": {
+      "title": "ยินดีต้อนรับกลับ",
+      "description": "เข้าสู่ระบบบัญชีของคุณ",
+      "email": "อีเมล",
+      "password": "รหัสผ่าน",
+      "submit": "เข้าสู่ระบบ",
+      "submitting": "กำลังเข้าสู่ระบบ...",
+      "noAccount": "ยังไม่มีบัญชี?",
+      "signUp": "ลงทะเบียน",
+      "welcomeBack": "ยินดีต้อนรับกลับ!"
+    },
+    "register": {
+      "title": "สร้างบัญชี",
+      "description": "เริ่มต้นกับ Brelio",
+      "email": "อีเมล",
+      "password": "รหัสผ่าน",
+      "passwordHint": "อย่างน้อย 8 ตัวอักษร",
+      "confirmPassword": "ยืนยันรหัสผ่าน",
+      "companyName": "ชื่อบริษัท (ไม่บังคับ)",
+      "companyPlaceholder": "ชื่อบริษัทของคุณ",
+      "country": "ประเทศ (ไม่บังคับ)",
+      "countryPlaceholder": "ประเทศของคุณ",
+      "submit": "สร้างบัญชี",
+      "submitting": "กำลังสร้าง...",
+      "hasAccount": "มีบัญชีอยู่แล้ว?",
+      "signIn": "เข้าสู่ระบบ",
+      "successMessage": "สร้างบัญชีสำเร็จแล้ว!"
+    },
+    "errors": {
+      "invalidCredentials": "อีเมลหรือรหัสผ่านไม่ถูกต้อง",
+      "emailExists": "อีเมลนี้มีอยู่แล้ว",
+      "passwordMismatch": "รหัสผ่านไม่ตรงกัน",
+      "passwordTooShort": "รหัสผ่านต้องมีอย่างน้อย 8 ตัวอักษร",
+      "registrationFailed": "การลงทะเบียนล้มเหลว"
+    }
+  },
+  "dashboard": {
+    "title": "แดชบอร์ด",
+    "welcome": "ยินดีต้อนรับกลับ",
+    "stats": {
+      "totalReceived": "รับทั้งหมด",
+      "pendingAmount": "จำนวนที่รอดำเนินการ",
+      "pendingInvoices": "ใบแจ้งหนี้ที่รอดำเนินการ",
+      "paidInvoices": "ใบแจ้งหนี้ที่ชำระแล้ว"
+    },
+    "recentInvoices": {
+      "title": "ใบแจ้งหนี้ล่าสุด",
+      "viewAll": "ดูทั้งหมด",
+      "empty": "ยังไม่มีใบแจ้งหนี้",
+      "createFirst": "สร้างใบแจ้งหนี้แรกของคุณ"
+    }
+  },
+  "invoices": {
+    "title": "ใบแจ้งหนี้",
+    "create": "สร้างใบแจ้งหนี้",
+    "all": "ใบแจ้งหนี้ทั้งหมด",
+    "empty": "ไม่พบใบแจ้งหนี้",
+    "createFirst": "สร้างใบแจ้งหนี้แรกของคุณ",
+    "table": {
+      "title": "หัวข้อ",
+      "client": "ลูกค้า",
+      "amount": "จำนวนเงิน",
+      "status": "สถานะ",
+      "created": "สร้างเมื่อ",
+      "expires": "หมดอายุ"
+    },
+    "status": {
+      "pending": "รอดำเนินการ",
+      "paid": "ชำระแล้ว",
+      "expired": "หมดอายุ",
+      "cancelled": "ยกเลิกแล้ว"
+    },
+    "new": {
+      "title": "สร้างใบแจ้งหนี้ใหม่",
+      "form": {
+        "title": "หัวข้อใบแจ้งหนี้",
+        "titlePlaceholder": "เช่น โปรเจกต์ออกแบบเว็บไซต์",
+        "amount": "จำนวนเงิน (USDC)",
+        "wallet": "กระเป๋ารับเงิน",
+        "selectWallet": "เลือกกระเป๋า",
+        "noWallets": "ไม่มีกระเป๋าที่ใช้ได้",
+        "addWalletFirst": "กรุณาเพิ่มกระเป๋าก่อน",
+        "clientName": "ชื่อลูกค้า (ไม่บังคับ)",
+        "clientEmail": "อีเมลลูกค้า (ไม่บังคับ)",
+        "expiresAt": "วันหมดอายุ",
+        "notes": "หมายเหตุ (ไม่บังคับ)",
+        "notesPlaceholder": "รายละเอียดเพิ่มเติมสำหรับใบแจ้งหนี้นี้",
+        "submit": "สร้างใบแจ้งหนี้",
+        "submitting": "กำลังสร้าง..."
+      }
+    },
+    "detail": {
+      "invoice": "ใบแจ้งหนี้",
+      "details": "รายละเอียด",
+      "amount": "จำนวนเงิน",
+      "client": "ลูกค้า",
+      "email": "อีเมล",
+      "created": "สร้างเมื่อ",
+      "expires": "หมดอายุ",
+      "paidAt": "ชำระเมื่อ",
+      "notes": "หมายเหตุ",
+      "payment": {
+        "title": "ข้อมูลการชำระเงิน",
+        "walletAddress": "ที่อยู่กระเป๋า",
+        "paymentLink": "ลิงก์การชำระเงิน",
+        "transaction": "ธุรกรรม"
+      },
+      "actions": {
+        "back": "กลับไปยังใบแจ้งหนี้",
+        "cancel": "ยกเลิกใบแจ้งหนี้",
+        "cancelling": "กำลังยกเลิก..."
+      }
+    }
+  },
+  "wallets": {
+    "title": "กระเป๋า",
+    "add": "เพิ่มกระเป๋า",
+    "your": "กระเป๋าของคุณ",
+    "empty": "ยังไม่ได้เพิ่มกระเป๋า",
+    "emptyDescription": "เพิ่มกระเป๋า Solana เพื่อเริ่มรับการชำระเงิน",
+    "primary": "หลัก",
+    "setPrimary": "ตั้งเป็นหลัก",
+    "dialog": {
+      "title": "เพิ่มกระเป๋า Solana",
+      "address": "ที่อยู่กระเป๋า",
+      "addressPlaceholder": "ป้อนที่อยู่กระเป๋า Solana ของคุณ",
+      "addressHint": "ต้องเป็นที่อยู่ Solana ที่ถูกต้องซึ่งรองรับ USDC",
+      "label": "ป้ายกำกับ (ไม่บังคับ)",
+      "labelPlaceholder": "เช่น กระเป๋าหลัก",
+      "submit": "เพิ่มกระเป๋า",
+      "submitting": "กำลังเพิ่ม..."
+    },
+    "info": {
+      "title": "ข้อมูลสำคัญ",
+      "nonCustodial": "Non-custodial:",
+      "nonCustodialDesc": "Brelio ไม่เคยถือเงินของคุณ การชำระเงินทั้งหมดไปยังกระเป๋าของคุณโดยตรง",
+      "usdc": "USDC บน Solana:",
+      "usdcDesc": "รองรับเฉพาะการชำระเงิน USDC บนบล็อกเชน Solana เท่านั้น",
+      "validation": "การตรวจสอบที่อยู่:",
+      "validationDesc": "ตรวจสอบให้แน่ใจว่ากระเป๋าของคุณรองรับ USDC (โทเค็น SPL) ก่อนเพิ่ม"
+    }
+  },
+  "settings": {
+    "title": "การตั้งค่า",
+    "account": {
+      "title": "ข้อมูลบัญชี",
+      "email": "อีเมล",
+      "companyName": "ชื่อบริษัท",
+      "country": "ประเทศ",
+      "subscription": "แผนสมาชิก",
+      "memberSince": "สมาชิกตั้งแต่"
+    },
+    "quickLinks": {
+      "title": "ลิงก์ด่วน",
+      "manageWallets": "จัดการกระเป๋า"
+    },
+    "about": {
+      "title": "เกี่ยวกับ Brelio",
+      "description": "Brelio เป็นแพลตฟอร์มออกใบแจ้งหนี้แบบ non-custodial สำหรับรับการชำระเงิน USDC บน Solana",
+      "version": "เวอร์ชัน",
+      "support": "การสนับสนุน"
+    }
+  },
+  "payment": {
+    "title": "การชำระเงิน",
+    "amount": "จำนวนที่ต้องชำระ",
+    "status": {
+      "pending": "รอการชำระเงิน",
+      "paid": "ได้รับการชำระเงินแล้ว",
+      "expired": "ใบแจ้งหนี้หมดอายุ",
+      "cancelled": "ใบแจ้งหนี้ถูกยกเลิก"
+    },
+    "expires": "หมดอายุใน",
+    "expired": "หมดอายุ",
+    "instructions": {
+      "title": "วิธีการชำระเงิน",
+      "step1": "เปิดแอปกระเป๋า Solana ของคุณ",
+      "step2": "สแกน QR code หรือคัดลอกที่อยู่ด้านล่าง",
+      "step3": "ส่งจำนวนเงินที่แสดงเป็น USDC"
+    },
+    "walletAddress": "ที่อยู่กระเป๋า",
+    "important": {
+      "title": "สำคัญ",
+      "network": "ส่งเฉพาะ USDC บนเครือข่าย Solana",
+      "amount": "ส่งจำนวนเงินที่แสดงด้านบนอย่างถูกต้อง",
+      "time": "ต้องได้รับการชำระเงินก่อนหมดอายุ"
+    },
+    "checking": "กำลังตรวจสอบการชำระเงิน...",
+    "notFound": "ไม่พบใบแจ้งหนี้",
+    "thankYou": "ขอบคุณสำหรับการชำระเงินของคุณ!"
+  },
+  "language": {
+    "title": "ภาษา",
+    "select": "เลือกภาษา"
+  }
+}

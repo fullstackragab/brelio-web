@@ -1,0 +1,279 @@
+{
+  "common": {
+    "appName": "Brelio",
+    "loading": "Cargando...",
+    "save": "Guardar",
+    "cancel": "Cancelar",
+    "delete": "Eliminar",
+    "edit": "Editar",
+    "copy": "Copiar",
+    "copied": "¡Copiado!",
+    "back": "Volver",
+    "submit": "Enviar",
+    "search": "Buscar",
+    "filter": "Filtrar",
+    "all": "Todos",
+    "yes": "Sí",
+    "no": "No",
+    "confirm": "Confirmar",
+    "error": "Error",
+    "success": "Éxito"
+  },
+  "nav": {
+    "dashboard": "Panel",
+    "invoices": "Facturas",
+    "settings": "Configuración",
+    "signOut": "Cerrar sesión",
+    "signIn": "Iniciar sesión",
+    "getStarted": "Comenzar"
+  },
+  "landing": {
+    "hero": {
+      "title": "Recibe pagos en USDC",
+      "titleHighlight": "En cualquier parte del mundo",
+      "description": "Facturación sin custodia para freelancers y empresas. Envía facturas, recibe pagos USDC en Solana y evita los problemas bancarios.",
+      "cta": "Crear cuenta gratis",
+      "learnMore": "Saber más"
+    },
+    "features": {
+      "title": "¿Por qué elegir Brelio?",
+      "nonCustodial": {
+        "title": "Sin custodia",
+        "description": "Tus fondos van directamente a tu billetera. Nunca retenemos ni controlamos tu dinero."
+      },
+      "instant": {
+        "title": "Pagos instantáneos",
+        "description": "Sin esperar días por transferencias bancarias. Los pagos USDC se liquidan en segundos en Solana."
+      },
+      "global": {
+        "title": "Acceso global",
+        "description": "Acepta pagos de cualquier persona, en cualquier lugar. Sin restricciones de PayPal ni congelamiento de cuentas."
+      }
+    },
+    "howItWorks": {
+      "title": "Cómo funciona",
+      "step1": {
+        "title": "Añade tu billetera",
+        "description": "Conecta la dirección de tu billetera Solana"
+      },
+      "step2": {
+        "title": "Crea factura",
+        "description": "Establece monto, vencimiento y datos del cliente"
+      },
+      "step3": {
+        "title": "Comparte el enlace",
+        "description": "Envía el enlace de pago a tu cliente"
+      },
+      "step4": {
+        "title": "Recibe el pago",
+        "description": "Recibe USDC directamente en tu billetera"
+      }
+    },
+    "cta": {
+      "title": "¿Listo para comenzar?",
+      "description": "Crea tu cuenta gratis y comienza a recibir pagos USDC en minutos."
+    },
+    "footer": {
+      "copyright": "© 2024 Brelio. Todos los derechos reservados.",
+      "privacy": "Privacidad",
+      "terms": "Términos",
+      "contact": "Contacto"
+    }
+  },
+  "auth": {
+    "login": {
+      "title": "Bienvenido de nuevo",
+      "description": "Inicia sesión en tu cuenta",
+      "email": "Correo electrónico",
+      "password": "Contraseña",
+      "submit": "Iniciar sesión",
+      "submitting": "Iniciando sesión...",
+      "noAccount": "¿No tienes cuenta?",
+      "signUp": "Regístrate",
+      "welcomeBack": "¡Bienvenido de nuevo!"
+    },
+    "register": {
+      "title": "Crear cuenta",
+      "description": "Comienza con Brelio",
+      "email": "Correo electrónico",
+      "password": "Contraseña",
+      "passwordHint": "Al menos 8 caracteres",
+      "confirmPassword": "Confirmar contraseña",
+      "companyName": "Nombre de empresa (opcional)",
+      "companyPlaceholder": "El nombre de tu empresa",
+      "country": "País (opcional)",
+      "countryPlaceholder": "Tu país",
+      "submit": "Crear cuenta",
+      "submitting": "Creando cuenta...",
+      "hasAccount": "¿Ya tienes una cuenta?",
+      "signIn": "Iniciar sesión",
+      "successMessage": "¡Cuenta creada con éxito!"
+    },
+    "errors": {
+      "invalidCredentials": "Correo o contraseña inválidos",
+      "emailExists": "El correo ya existe",
+      "passwordMismatch": "Las contraseñas no coinciden",
+      "passwordTooShort": "La contraseña debe tener al menos 8 caracteres",
+      "registrationFailed": "Error en el registro"
+    }
+  },
+  "dashboard": {
+    "title": "Panel",
+    "welcome": "Bienvenido de nuevo",
+    "stats": {
+      "totalReceived": "Total recibido",
+      "pendingAmount": "Monto pendiente",
+      "pendingInvoices": "Facturas pendientes",
+      "paidInvoices": "Facturas pagadas"
+    },
+    "recentInvoices": {
+      "title": "Facturas recientes",
+      "viewAll": "Ver todas",
+      "empty": "Sin facturas aún",
+      "createFirst": "Crea tu primera factura"
+    }
+  },
+  "invoices": {
+    "title": "Facturas",
+    "create": "Crear factura",
+    "all": "Todas las facturas",
+    "empty": "No se encontraron facturas",
+    "createFirst": "Crea tu primera factura",
+    "table": {
+      "title": "Título",
+      "client": "Cliente",
+      "amount": "Monto",
+      "status": "Estado",
+      "created": "Creada",
+      "expires": "Vence"
+    },
+    "status": {
+      "pending": "Pendiente",
+      "paid": "Pagada",
+      "expired": "Vencida",
+      "cancelled": "Cancelada"
+    },
+    "new": {
+      "title": "Crear nueva factura",
+      "form": {
+        "title": "Título de la factura",
+        "titlePlaceholder": "ej., Proyecto de diseño web",
+        "amount": "Monto (USDC)",
+        "wallet": "Billetera receptora",
+        "selectWallet": "Seleccionar billetera",
+        "noWallets": "No hay billeteras disponibles",
+        "addWalletFirst": "Por favor añade una billetera primero",
+        "clientName": "Nombre del cliente (opcional)",
+        "clientEmail": "Correo del cliente (opcional)",
+        "expiresAt": "Fecha de vencimiento",
+        "notes": "Notas (opcional)",
+        "notesPlaceholder": "Detalles adicionales para esta factura",
+        "submit": "Crear factura",
+        "submitting": "Creando..."
+      }
+    },
+    "detail": {
+      "invoice": "Factura",
+      "details": "Detalles",
+      "amount": "Monto",
+      "client": "Cliente",
+      "email": "Correo",
+      "created": "Creada",
+      "expires": "Vence",
+      "paidAt": "Pagada el",
+      "notes": "Notas",
+      "payment": {
+        "title": "Información de pago",
+        "walletAddress": "Dirección de billetera",
+        "paymentLink": "Enlace de pago",
+        "transaction": "Transacción"
+      },
+      "actions": {
+        "back": "Volver a facturas",
+        "cancel": "Cancelar factura",
+        "cancelling": "Cancelando..."
+      }
+    }
+  },
+  "wallets": {
+    "title": "Billeteras",
+    "add": "Añadir billetera",
+    "your": "Tus billeteras",
+    "empty": "Aún no hay billeteras añadidas",
+    "emptyDescription": "Añade una billetera Solana para empezar a recibir pagos",
+    "primary": "Principal",
+    "setPrimary": "Establecer como principal",
+    "dialog": {
+      "title": "Añadir billetera Solana",
+      "address": "Dirección de billetera",
+      "addressPlaceholder": "Ingresa la dirección de tu billetera Solana",
+      "addressHint": "Debe ser una dirección Solana válida que soporte USDC",
+      "label": "Etiqueta (opcional)",
+      "labelPlaceholder": "ej., Billetera principal",
+      "submit": "Añadir billetera",
+      "submitting": "Añadiendo..."
+    },
+    "info": {
+      "title": "Información importante",
+      "nonCustodial": "Sin custodia:",
+      "nonCustodialDesc": "Brelio nunca retiene tus fondos. Todos los pagos van directamente a tu billetera.",
+      "usdc": "USDC en Solana:",
+      "usdcDesc": "Solo se admiten pagos USDC en la blockchain de Solana.",
+      "validation": "Validación de dirección:",
+      "validationDesc": "Asegúrate de que tu billetera soporte USDC (token SPL) antes de añadirla."
+    }
+  },
+  "settings": {
+    "title": "Configuración",
+    "account": {
+      "title": "Información de la cuenta",
+      "email": "Correo electrónico",
+      "companyName": "Nombre de empresa",
+      "country": "País",
+      "subscription": "Plan de suscripción",
+      "memberSince": "Miembro desde"
+    },
+    "quickLinks": {
+      "title": "Enlaces rápidos",
+      "manageWallets": "Gestionar billeteras"
+    },
+    "about": {
+      "title": "Acerca de Brelio",
+      "description": "Brelio es una plataforma de facturación sin custodia para recibir pagos USDC en Solana.",
+      "version": "Versión",
+      "support": "Soporte"
+    }
+  },
+  "payment": {
+    "title": "Pago",
+    "amount": "Monto a pagar",
+    "status": {
+      "pending": "Esperando pago",
+      "paid": "Pago recibido",
+      "expired": "Factura vencida",
+      "cancelled": "Factura cancelada"
+    },
+    "expires": "Vence en",
+    "expired": "Vencida",
+    "instructions": {
+      "title": "Cómo pagar",
+      "step1": "Abre tu aplicación de billetera Solana",
+      "step2": "Escanea el código QR o copia la dirección abajo",
+      "step3": "Envía exactamente el monto mostrado en USDC"
+    },
+    "walletAddress": "Dirección de billetera",
+    "important": {
+      "title": "Importante",
+      "network": "Envía solo USDC en la red Solana",
+      "amount": "Envía exactamente el monto mostrado arriba",
+      "time": "El pago debe recibirse antes del vencimiento"
+    },
+    "checking": "Verificando pago...",
+    "notFound": "Factura no encontrada",
+    "thankYou": "¡Gracias por tu pago!"
+  },
+  "language": {
+    "title": "Idioma",
+    "select": "Seleccionar idioma"
+  }
+}

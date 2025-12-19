@@ -1,0 +1,279 @@
+{
+  "common": {
+    "appName": "Brelio",
+    "loading": "Đang tải...",
+    "save": "Lưu",
+    "cancel": "Hủy",
+    "delete": "Xóa",
+    "edit": "Sửa",
+    "copy": "Sao chép",
+    "copied": "Đã sao chép!",
+    "back": "Quay lại",
+    "submit": "Gửi",
+    "search": "Tìm kiếm",
+    "filter": "Lọc",
+    "all": "Tất cả",
+    "yes": "Có",
+    "no": "Không",
+    "confirm": "Xác nhận",
+    "error": "Lỗi",
+    "success": "Thành công"
+  },
+  "nav": {
+    "dashboard": "Bảng điều khiển",
+    "invoices": "Hóa đơn",
+    "settings": "Cài đặt",
+    "signOut": "Đăng xuất",
+    "signIn": "Đăng nhập",
+    "getStarted": "Bắt đầu"
+  },
+  "landing": {
+    "hero": {
+      "title": "Nhận thanh toán USDC",
+      "titleHighlight": "Ở bất kỳ đâu trên thế giới",
+      "description": "Hóa đơn không lưu ký cho freelancer và doanh nghiệp. Gửi hóa đơn, nhận thanh toán USDC trên Solana và tránh rắc rối ngân hàng.",
+      "cta": "Tạo tài khoản miễn phí",
+      "learnMore": "Tìm hiểu thêm"
+    },
+    "features": {
+      "title": "Tại sao chọn Brelio?",
+      "nonCustodial": {
+        "title": "Không lưu ký",
+        "description": "Tiền của bạn đi thẳng vào ví. Chúng tôi không bao giờ giữ hoặc kiểm soát tiền của bạn."
+      },
+      "instant": {
+        "title": "Thanh toán tức thì",
+        "description": "Không cần chờ đợi nhiều ngày cho chuyển khoản ngân hàng. Thanh toán USDC được xử lý trong vài giây trên Solana."
+      },
+      "global": {
+        "title": "Truy cập toàn cầu",
+        "description": "Chấp nhận thanh toán từ bất kỳ ai, ở bất kỳ đâu. Không có hạn chế PayPal hoặc đóng băng tài khoản."
+      }
+    },
+    "howItWorks": {
+      "title": "Cách hoạt động",
+      "step1": {
+        "title": "Thêm ví của bạn",
+        "description": "Kết nối địa chỉ ví Solana của bạn"
+      },
+      "step2": {
+        "title": "Tạo hóa đơn",
+        "description": "Đặt số tiền, hạn và thông tin khách hàng"
+      },
+      "step3": {
+        "title": "Chia sẻ liên kết",
+        "description": "Gửi liên kết thanh toán cho khách hàng"
+      },
+      "step4": {
+        "title": "Nhận tiền",
+        "description": "Nhận USDC trực tiếp vào ví của bạn"
+      }
+    },
+    "cta": {
+      "title": "Sẵn sàng bắt đầu?",
+      "description": "Tạo tài khoản miễn phí và bắt đầu nhận thanh toán USDC trong vài phút."
+    },
+    "footer": {
+      "copyright": "© 2024 Brelio. Đã đăng ký bản quyền.",
+      "privacy": "Quyền riêng tư",
+      "terms": "Điều khoản",
+      "contact": "Liên hệ"
+    }
+  },
+  "auth": {
+    "login": {
+      "title": "Chào mừng trở lại",
+      "description": "Đăng nhập vào tài khoản của bạn",
+      "email": "Email",
+      "password": "Mật khẩu",
+      "submit": "Đăng nhập",
+      "submitting": "Đang đăng nhập...",
+      "noAccount": "Chưa có tài khoản?",
+      "signUp": "Đăng ký",
+      "welcomeBack": "Chào mừng trở lại!"
+    },
+    "register": {
+      "title": "Tạo Tài Khoản",
+      "description": "Bắt đầu với Brelio",
+      "email": "Email",
+      "password": "Mật khẩu",
+      "passwordHint": "Ít nhất 8 ký tự",
+      "confirmPassword": "Xác nhận mật khẩu",
+      "companyName": "Tên công ty (tùy chọn)",
+      "companyPlaceholder": "Tên công ty của bạn",
+      "country": "Quốc gia (tùy chọn)",
+      "countryPlaceholder": "Quốc gia của bạn",
+      "submit": "Tạo tài khoản",
+      "submitting": "Đang tạo...",
+      "hasAccount": "Đã có tài khoản?",
+      "signIn": "Đăng nhập",
+      "successMessage": "Tạo tài khoản thành công!"
+    },
+    "errors": {
+      "invalidCredentials": "Email hoặc mật khẩu không hợp lệ",
+      "emailExists": "Email đã tồn tại",
+      "passwordMismatch": "Mật khẩu không khớp",
+      "passwordTooShort": "Mật khẩu phải có ít nhất 8 ký tự",
+      "registrationFailed": "Đăng ký thất bại"
+    }
+  },
+  "dashboard": {
+    "title": "Bảng điều khiển",
+    "welcome": "Chào mừng trở lại",
+    "stats": {
+      "totalReceived": "Tổng đã nhận",
+      "pendingAmount": "Số tiền chờ",
+      "pendingInvoices": "Hóa đơn chờ",
+      "paidInvoices": "Hóa đơn đã thanh toán"
+    },
+    "recentInvoices": {
+      "title": "Hóa đơn gần đây",
+      "viewAll": "Xem tất cả",
+      "empty": "Chưa có hóa đơn",
+      "createFirst": "Tạo hóa đơn đầu tiên"
+    }
+  },
+  "invoices": {
+    "title": "Hóa đơn",
+    "create": "Tạo hóa đơn",
+    "all": "Tất cả hóa đơn",
+    "empty": "Không tìm thấy hóa đơn",
+    "createFirst": "Tạo hóa đơn đầu tiên",
+    "table": {
+      "title": "Tiêu đề",
+      "client": "Khách hàng",
+      "amount": "Số tiền",
+      "status": "Trạng thái",
+      "created": "Ngày tạo",
+      "expires": "Hết hạn"
+    },
+    "status": {
+      "pending": "Chờ xử lý",
+      "paid": "Đã thanh toán",
+      "expired": "Hết hạn",
+      "cancelled": "Đã hủy"
+    },
+    "new": {
+      "title": "Tạo hóa đơn mới",
+      "form": {
+        "title": "Tiêu đề hóa đơn",
+        "titlePlaceholder": "vd., Dự án thiết kế web",
+        "amount": "Số tiền (USDC)",
+        "wallet": "Ví nhận",
+        "selectWallet": "Chọn ví",
+        "noWallets": "Không có ví khả dụng",
+        "addWalletFirst": "Vui lòng thêm ví trước",
+        "clientName": "Tên khách hàng (tùy chọn)",
+        "clientEmail": "Email khách hàng (tùy chọn)",
+        "expiresAt": "Ngày hết hạn",
+        "notes": "Ghi chú (tùy chọn)",
+        "notesPlaceholder": "Chi tiết bổ sung cho hóa đơn này",
+        "submit": "Tạo hóa đơn",
+        "submitting": "Đang tạo..."
+      }
+    },
+    "detail": {
+      "invoice": "Hóa đơn",
+      "details": "Chi tiết",
+      "amount": "Số tiền",
+      "client": "Khách hàng",
+      "email": "Email",
+      "created": "Ngày tạo",
+      "expires": "Hết hạn",
+      "paidAt": "Ngày thanh toán",
+      "notes": "Ghi chú",
+      "payment": {
+        "title": "Thông tin thanh toán",
+        "walletAddress": "Địa chỉ ví",
+        "paymentLink": "Liên kết thanh toán",
+        "transaction": "Giao dịch"
+      },
+      "actions": {
+        "back": "Quay lại hóa đơn",
+        "cancel": "Hủy hóa đơn",
+        "cancelling": "Đang hủy..."
+      }
+    }
+  },
+  "wallets": {
+    "title": "Ví",
+    "add": "Thêm ví",
+    "your": "Ví của bạn",
+    "empty": "Chưa thêm ví nào",
+    "emptyDescription": "Thêm ví Solana để bắt đầu nhận thanh toán",
+    "primary": "Chính",
+    "setPrimary": "Đặt làm chính",
+    "dialog": {
+      "title": "Thêm ví Solana",
+      "address": "Địa chỉ ví",
+      "addressPlaceholder": "Nhập địa chỉ ví Solana của bạn",
+      "addressHint": "Phải là địa chỉ Solana hợp lệ hỗ trợ USDC",
+      "label": "Nhãn (tùy chọn)",
+      "labelPlaceholder": "vd., Ví chính",
+      "submit": "Thêm ví",
+      "submitting": "Đang thêm..."
+    },
+    "info": {
+      "title": "Thông tin quan trọng",
+      "nonCustodial": "Không lưu ký:",
+      "nonCustodialDesc": "Brelio không bao giờ giữ tiền của bạn. Tất cả thanh toán đi thẳng vào ví của bạn.",
+      "usdc": "USDC trên Solana:",
+      "usdcDesc": "Chỉ hỗ trợ thanh toán USDC trên blockchain Solana.",
+      "validation": "Xác thực địa chỉ:",
+      "validationDesc": "Đảm bảo ví của bạn hỗ trợ USDC (token SPL) trước khi thêm."
+    }
+  },
+  "settings": {
+    "title": "Cài đặt",
+    "account": {
+      "title": "Thông tin tài khoản",
+      "email": "Email",
+      "companyName": "Tên công ty",
+      "country": "Quốc gia",
+      "subscription": "Gói đăng ký",
+      "memberSince": "Thành viên từ"
+    },
+    "quickLinks": {
+      "title": "Liên kết nhanh",
+      "manageWallets": "Quản lý ví"
+    },
+    "about": {
+      "title": "Về Brelio",
+      "description": "Brelio là nền tảng hóa đơn không lưu ký để nhận thanh toán USDC trên Solana.",
+      "version": "Phiên bản",
+      "support": "Hỗ trợ"
+    }
+  },
+  "payment": {
+    "title": "Thanh toán",
+    "amount": "Số tiền phải trả",
+    "status": {
+      "pending": "Chờ thanh toán",
+      "paid": "Đã nhận thanh toán",
+      "expired": "Hóa đơn hết hạn",
+      "cancelled": "Hóa đơn đã hủy"
+    },
+    "expires": "Hết hạn trong",
+    "expired": "Hết hạn",
+    "instructions": {
+      "title": "Cách thanh toán",
+      "step1": "Mở ứng dụng ví Solana của bạn",
+      "step2": "Quét mã QR hoặc sao chép địa chỉ bên dưới",
+      "step3": "Gửi đúng số tiền hiển thị bằng USDC"
+    },
+    "walletAddress": "Địa chỉ ví",
+    "important": {
+      "title": "Quan trọng",
+      "network": "Chỉ gửi USDC trên mạng Solana",
+      "amount": "Gửi đúng số tiền hiển thị ở trên",
+      "time": "Thanh toán phải được nhận trước khi hết hạn"
+    },
+    "checking": "Đang kiểm tra thanh toán...",
+    "notFound": "Không tìm thấy hóa đơn",
+    "thankYou": "Cảm ơn bạn đã thanh toán!"
+  },
+  "language": {
+    "title": "Ngôn ngữ",
+    "select": "Chọn ngôn ngữ"
+  }
+}

@@ -1,0 +1,279 @@
+{
+  "common": {
+    "appName": "Brelio",
+    "loading": "Ładowanie...",
+    "save": "Zapisz",
+    "cancel": "Anuluj",
+    "delete": "Usuń",
+    "edit": "Edytuj",
+    "copy": "Kopiuj",
+    "copied": "Skopiowano!",
+    "back": "Wstecz",
+    "submit": "Wyślij",
+    "search": "Szukaj",
+    "filter": "Filtruj",
+    "all": "Wszystkie",
+    "yes": "Tak",
+    "no": "Nie",
+    "confirm": "Potwierdź",
+    "error": "Błąd",
+    "success": "Sukces"
+  },
+  "nav": {
+    "dashboard": "Panel",
+    "invoices": "Faktury",
+    "settings": "Ustawienia",
+    "signOut": "Wyloguj",
+    "signIn": "Zaloguj",
+    "getStarted": "Rozpocznij"
+  },
+  "landing": {
+    "hero": {
+      "title": "Otrzymuj płatności w USDC",
+      "titleHighlight": "Gdziekolwiek na świecie",
+      "description": "Niekustodialne fakturowanie dla freelancerów i firm. Wysyłaj faktury, otrzymuj płatności USDC na Solana i unikaj problemów bankowych.",
+      "cta": "Utwórz darmowe konto",
+      "learnMore": "Dowiedz się więcej"
+    },
+    "features": {
+      "title": "Dlaczego wybrać Brelio?",
+      "nonCustodial": {
+        "title": "Niekustodialne",
+        "description": "Twoje środki trafiają bezpośrednio do Twojego portfela. Nigdy nie przechowujemy ani nie kontrolujemy Twoich pieniędzy."
+      },
+      "instant": {
+        "title": "Natychmiastowe płatności",
+        "description": "Bez czekania dni na przelewy bankowe. Płatności USDC są rozliczane w sekundach na Solana."
+      },
+      "global": {
+        "title": "Globalny dostęp",
+        "description": "Akceptuj płatności od każdego, gdziekolwiek. Bez ograniczeń PayPal czy zamrażania kont."
+      }
+    },
+    "howItWorks": {
+      "title": "Jak to działa",
+      "step1": {
+        "title": "Dodaj portfel",
+        "description": "Połącz adres portfela Solana"
+      },
+      "step2": {
+        "title": "Utwórz fakturę",
+        "description": "Ustaw kwotę, termin i dane klienta"
+      },
+      "step3": {
+        "title": "Udostępnij link",
+        "description": "Wyślij link płatności do klienta"
+      },
+      "step4": {
+        "title": "Otrzymaj płatność",
+        "description": "Otrzymaj USDC bezpośrednio na portfel"
+      }
+    },
+    "cta": {
+      "title": "Gotowy, aby zacząć?",
+      "description": "Utwórz darmowe konto i zacznij otrzymywać płatności USDC w kilka minut."
+    },
+    "footer": {
+      "copyright": "© 2024 Brelio. Wszelkie prawa zastrzeżone.",
+      "privacy": "Prywatność",
+      "terms": "Regulamin",
+      "contact": "Kontakt"
+    }
+  },
+  "auth": {
+    "login": {
+      "title": "Witaj ponownie",
+      "description": "Zaloguj się do swojego konta",
+      "email": "E-mail",
+      "password": "Hasło",
+      "submit": "Zaloguj się",
+      "submitting": "Logowanie...",
+      "noAccount": "Nie masz konta?",
+      "signUp": "Zarejestruj się",
+      "welcomeBack": "Witaj ponownie!"
+    },
+    "register": {
+      "title": "Utwórz konto",
+      "description": "Rozpocznij z Brelio",
+      "email": "E-mail",
+      "password": "Hasło",
+      "passwordHint": "Minimum 8 znaków",
+      "confirmPassword": "Potwierdź hasło",
+      "companyName": "Nazwa firmy (opcjonalnie)",
+      "companyPlaceholder": "Nazwa Twojej firmy",
+      "country": "Kraj (opcjonalnie)",
+      "countryPlaceholder": "Twój kraj",
+      "submit": "Utwórz konto",
+      "submitting": "Tworzenie...",
+      "hasAccount": "Masz już konto?",
+      "signIn": "Zaloguj się",
+      "successMessage": "Konto zostało pomyślnie utworzone!"
+    },
+    "errors": {
+      "invalidCredentials": "Nieprawidłowy e-mail lub hasło",
+      "emailExists": "E-mail już istnieje",
+      "passwordMismatch": "Hasła nie są zgodne",
+      "passwordTooShort": "Hasło musi mieć co najmniej 8 znaków",
+      "registrationFailed": "Rejestracja nie powiodła się"
+    }
+  },
+  "dashboard": {
+    "title": "Panel",
+    "welcome": "Witaj ponownie",
+    "stats": {
+      "totalReceived": "Łącznie otrzymano",
+      "pendingAmount": "Kwota oczekująca",
+      "pendingInvoices": "Oczekujące faktury",
+      "paidInvoices": "Opłacone faktury"
+    },
+    "recentInvoices": {
+      "title": "Ostatnie faktury",
+      "viewAll": "Zobacz wszystkie",
+      "empty": "Brak faktur",
+      "createFirst": "Utwórz pierwszą fakturę"
+    }
+  },
+  "invoices": {
+    "title": "Faktury",
+    "create": "Utwórz fakturę",
+    "all": "Wszystkie faktury",
+    "empty": "Nie znaleziono faktur",
+    "createFirst": "Utwórz pierwszą fakturę",
+    "table": {
+      "title": "Tytuł",
+      "client": "Klient",
+      "amount": "Kwota",
+      "status": "Status",
+      "created": "Utworzona",
+      "expires": "Wygasa"
+    },
+    "status": {
+      "pending": "Oczekująca",
+      "paid": "Opłacona",
+      "expired": "Wygasła",
+      "cancelled": "Anulowana"
+    },
+    "new": {
+      "title": "Utwórz nową fakturę",
+      "form": {
+        "title": "Tytuł faktury",
+        "titlePlaceholder": "np. Projekt strony internetowej",
+        "amount": "Kwota (USDC)",
+        "wallet": "Portfel odbiorczy",
+        "selectWallet": "Wybierz portfel",
+        "noWallets": "Brak dostępnych portfeli",
+        "addWalletFirst": "Najpierw dodaj portfel",
+        "clientName": "Nazwa klienta (opcjonalnie)",
+        "clientEmail": "E-mail klienta (opcjonalnie)",
+        "expiresAt": "Data wygaśnięcia",
+        "notes": "Notatki (opcjonalnie)",
+        "notesPlaceholder": "Dodatkowe szczegóły tej faktury",
+        "submit": "Utwórz fakturę",
+        "submitting": "Tworzenie..."
+      }
+    },
+    "detail": {
+      "invoice": "Faktura",
+      "details": "Szczegóły",
+      "amount": "Kwota",
+      "client": "Klient",
+      "email": "E-mail",
+      "created": "Utworzona",
+      "expires": "Wygasa",
+      "paidAt": "Opłacona",
+      "notes": "Notatki",
+      "payment": {
+        "title": "Informacje o płatności",
+        "walletAddress": "Adres portfela",
+        "paymentLink": "Link płatności",
+        "transaction": "Transakcja"
+      },
+      "actions": {
+        "back": "Wróć do faktur",
+        "cancel": "Anuluj fakturę",
+        "cancelling": "Anulowanie..."
+      }
+    }
+  },
+  "wallets": {
+    "title": "Portfele",
+    "add": "Dodaj portfel",
+    "your": "Twoje portfele",
+    "empty": "Nie dodano jeszcze portfeli",
+    "emptyDescription": "Dodaj portfel Solana, aby zacząć otrzymywać płatności",
+    "primary": "Główny",
+    "setPrimary": "Ustaw jako główny",
+    "dialog": {
+      "title": "Dodaj portfel Solana",
+      "address": "Adres portfela",
+      "addressPlaceholder": "Wprowadź adres portfela Solana",
+      "addressHint": "Musi być prawidłowy adres Solana obsługujący USDC",
+      "label": "Etykieta (opcjonalnie)",
+      "labelPlaceholder": "np. Główny portfel",
+      "submit": "Dodaj portfel",
+      "submitting": "Dodawanie..."
+    },
+    "info": {
+      "title": "Ważne informacje",
+      "nonCustodial": "Niekustodialne:",
+      "nonCustodialDesc": "Brelio nigdy nie przechowuje Twoich środków. Wszystkie płatności trafiają bezpośrednio do Twojego portfela.",
+      "usdc": "USDC na Solana:",
+      "usdcDesc": "Obsługiwane są tylko płatności USDC na blockchainie Solana.",
+      "validation": "Weryfikacja adresu:",
+      "validationDesc": "Upewnij się, że Twój portfel obsługuje USDC (token SPL) przed dodaniem."
+    }
+  },
+  "settings": {
+    "title": "Ustawienia",
+    "account": {
+      "title": "Informacje o koncie",
+      "email": "E-mail",
+      "companyName": "Nazwa firmy",
+      "country": "Kraj",
+      "subscription": "Plan subskrypcji",
+      "memberSince": "Członek od"
+    },
+    "quickLinks": {
+      "title": "Szybkie linki",
+      "manageWallets": "Zarządzaj portfelami"
+    },
+    "about": {
+      "title": "O Brelio",
+      "description": "Brelio to niekustodialna platforma fakturowania do otrzymywania płatności USDC na Solana.",
+      "version": "Wersja",
+      "support": "Wsparcie"
+    }
+  },
+  "payment": {
+    "title": "Płatność",
+    "amount": "Kwota do zapłaty",
+    "status": {
+      "pending": "Oczekiwanie na płatność",
+      "paid": "Płatność otrzymana",
+      "expired": "Faktura wygasła",
+      "cancelled": "Faktura anulowana"
+    },
+    "expires": "Wygasa za",
+    "expired": "Wygasła",
+    "instructions": {
+      "title": "Jak zapłacić",
+      "step1": "Otwórz aplikację portfela Solana",
+      "step2": "Zeskanuj kod QR lub skopiuj adres poniżej",
+      "step3": "Wyślij dokładną kwotę w USDC"
+    },
+    "walletAddress": "Adres portfela",
+    "important": {
+      "title": "Ważne",
+      "network": "Wysyłaj tylko USDC w sieci Solana",
+      "amount": "Wyślij dokładną kwotę pokazaną powyżej",
+      "time": "Płatność musi być otrzymana przed wygaśnięciem"
+    },
+    "checking": "Sprawdzanie płatności...",
+    "notFound": "Faktura nie znaleziona",
+    "thankYou": "Dziękujemy za płatność!"
+  },
+  "language": {
+    "title": "Język",
+    "select": "Wybierz język"
+  }
+}

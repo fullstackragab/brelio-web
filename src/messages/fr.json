@@ -1,0 +1,279 @@
+{
+  "common": {
+    "appName": "Brelio",
+    "loading": "Chargement...",
+    "save": "Enregistrer",
+    "cancel": "Annuler",
+    "delete": "Supprimer",
+    "edit": "Modifier",
+    "copy": "Copier",
+    "copied": "Copié !",
+    "back": "Retour",
+    "submit": "Soumettre",
+    "search": "Rechercher",
+    "filter": "Filtrer",
+    "all": "Tous",
+    "yes": "Oui",
+    "no": "Non",
+    "confirm": "Confirmer",
+    "error": "Erreur",
+    "success": "Succès"
+  },
+  "nav": {
+    "dashboard": "Tableau de bord",
+    "invoices": "Factures",
+    "settings": "Paramètres",
+    "signOut": "Déconnexion",
+    "signIn": "Connexion",
+    "getStarted": "Commencer"
+  },
+  "landing": {
+    "hero": {
+      "title": "Recevez des paiements en USDC",
+      "titleHighlight": "Partout dans le monde",
+      "description": "Facturation non-dépositaire pour les freelances et les entreprises. Envoyez des factures, recevez des paiements USDC sur Solana et évitez les tracas bancaires.",
+      "cta": "Créer un compte gratuit",
+      "learnMore": "En savoir plus"
+    },
+    "features": {
+      "title": "Pourquoi choisir Brelio ?",
+      "nonCustodial": {
+        "title": "Non-dépositaire",
+        "description": "Vos fonds vont directement dans votre portefeuille. Nous ne détenons ni ne contrôlons jamais votre argent."
+      },
+      "instant": {
+        "title": "Paiements instantanés",
+        "description": "Plus besoin d'attendre des jours pour les virements bancaires. Les paiements USDC sont réglés en secondes sur Solana."
+      },
+      "global": {
+        "title": "Accès mondial",
+        "description": "Acceptez les paiements de n'importe qui, n'importe où. Pas de restrictions PayPal ni de gel de compte."
+      }
+    },
+    "howItWorks": {
+      "title": "Comment ça marche",
+      "step1": {
+        "title": "Ajoutez votre portefeuille",
+        "description": "Connectez l'adresse de votre portefeuille Solana"
+      },
+      "step2": {
+        "title": "Créez une facture",
+        "description": "Définissez le montant, l'expiration et les détails du client"
+      },
+      "step3": {
+        "title": "Partagez le lien",
+        "description": "Envoyez le lien de paiement à votre client"
+      },
+      "step4": {
+        "title": "Soyez payé",
+        "description": "Recevez des USDC directement dans votre portefeuille"
+      }
+    },
+    "cta": {
+      "title": "Prêt à commencer ?",
+      "description": "Créez votre compte gratuit et commencez à recevoir des paiements USDC en quelques minutes."
+    },
+    "footer": {
+      "copyright": "© 2024 Brelio. Tous droits réservés.",
+      "privacy": "Confidentialité",
+      "terms": "Conditions",
+      "contact": "Contact"
+    }
+  },
+  "auth": {
+    "login": {
+      "title": "Bon retour",
+      "description": "Connectez-vous à votre compte",
+      "email": "E-mail",
+      "password": "Mot de passe",
+      "submit": "Se connecter",
+      "submitting": "Connexion en cours...",
+      "noAccount": "Pas encore de compte ?",
+      "signUp": "S'inscrire",
+      "welcomeBack": "Bon retour !"
+    },
+    "register": {
+      "title": "Créer un compte",
+      "description": "Commencez avec Brelio",
+      "email": "E-mail",
+      "password": "Mot de passe",
+      "passwordHint": "Au moins 8 caractères",
+      "confirmPassword": "Confirmer le mot de passe",
+      "companyName": "Nom de l'entreprise (optionnel)",
+      "companyPlaceholder": "Le nom de votre entreprise",
+      "country": "Pays (optionnel)",
+      "countryPlaceholder": "Votre pays",
+      "submit": "Créer un compte",
+      "submitting": "Création en cours...",
+      "hasAccount": "Vous avez déjà un compte ?",
+      "signIn": "Se connecter",
+      "successMessage": "Compte créé avec succès !"
+    },
+    "errors": {
+      "invalidCredentials": "E-mail ou mot de passe invalide",
+      "emailExists": "L'e-mail existe déjà",
+      "passwordMismatch": "Les mots de passe ne correspondent pas",
+      "passwordTooShort": "Le mot de passe doit contenir au moins 8 caractères",
+      "registrationFailed": "Échec de l'inscription"
+    }
+  },
+  "dashboard": {
+    "title": "Tableau de bord",
+    "welcome": "Bon retour",
+    "stats": {
+      "totalReceived": "Total reçu",
+      "pendingAmount": "Montant en attente",
+      "pendingInvoices": "Factures en attente",
+      "paidInvoices": "Factures payées"
+    },
+    "recentInvoices": {
+      "title": "Factures récentes",
+      "viewAll": "Voir tout",
+      "empty": "Aucune facture pour le moment",
+      "createFirst": "Créez votre première facture"
+    }
+  },
+  "invoices": {
+    "title": "Factures",
+    "create": "Créer une facture",
+    "all": "Toutes les factures",
+    "empty": "Aucune facture trouvée",
+    "createFirst": "Créez votre première facture",
+    "table": {
+      "title": "Titre",
+      "client": "Client",
+      "amount": "Montant",
+      "status": "Statut",
+      "created": "Créée",
+      "expires": "Expire"
+    },
+    "status": {
+      "pending": "En attente",
+      "paid": "Payée",
+      "expired": "Expirée",
+      "cancelled": "Annulée"
+    },
+    "new": {
+      "title": "Créer une nouvelle facture",
+      "form": {
+        "title": "Titre de la facture",
+        "titlePlaceholder": "ex., Projet de design web",
+        "amount": "Montant (USDC)",
+        "wallet": "Portefeuille de réception",
+        "selectWallet": "Sélectionner un portefeuille",
+        "noWallets": "Aucun portefeuille disponible",
+        "addWalletFirst": "Veuillez d'abord ajouter un portefeuille",
+        "clientName": "Nom du client (optionnel)",
+        "clientEmail": "E-mail du client (optionnel)",
+        "expiresAt": "Date d'expiration",
+        "notes": "Notes (optionnel)",
+        "notesPlaceholder": "Détails supplémentaires pour cette facture",
+        "submit": "Créer la facture",
+        "submitting": "Création en cours..."
+      }
+    },
+    "detail": {
+      "invoice": "Facture",
+      "details": "Détails",
+      "amount": "Montant",
+      "client": "Client",
+      "email": "E-mail",
+      "created": "Créée",
+      "expires": "Expire",
+      "paidAt": "Payée le",
+      "notes": "Notes",
+      "payment": {
+        "title": "Informations de paiement",
+        "walletAddress": "Adresse du portefeuille",
+        "paymentLink": "Lien de paiement",
+        "transaction": "Transaction"
+      },
+      "actions": {
+        "back": "Retour aux factures",
+        "cancel": "Annuler la facture",
+        "cancelling": "Annulation en cours..."
+      }
+    }
+  },
+  "wallets": {
+    "title": "Portefeuilles",
+    "add": "Ajouter un portefeuille",
+    "your": "Vos portefeuilles",
+    "empty": "Aucun portefeuille ajouté",
+    "emptyDescription": "Ajoutez un portefeuille Solana pour commencer à recevoir des paiements",
+    "primary": "Principal",
+    "setPrimary": "Définir comme principal",
+    "dialog": {
+      "title": "Ajouter un portefeuille Solana",
+      "address": "Adresse du portefeuille",
+      "addressPlaceholder": "Entrez l'adresse de votre portefeuille Solana",
+      "addressHint": "Doit être une adresse Solana valide supportant l'USDC",
+      "label": "Libellé (optionnel)",
+      "labelPlaceholder": "ex., Portefeuille principal",
+      "submit": "Ajouter le portefeuille",
+      "submitting": "Ajout en cours..."
+    },
+    "info": {
+      "title": "Informations importantes",
+      "nonCustodial": "Non-dépositaire :",
+      "nonCustodialDesc": "Brelio ne détient jamais vos fonds. Tous les paiements vont directement dans votre portefeuille.",
+      "usdc": "USDC sur Solana :",
+      "usdcDesc": "Seuls les paiements USDC sur la blockchain Solana sont pris en charge.",
+      "validation": "Validation d'adresse :",
+      "validationDesc": "Assurez-vous que votre portefeuille prend en charge l'USDC (jeton SPL) avant de l'ajouter."
+    }
+  },
+  "settings": {
+    "title": "Paramètres",
+    "account": {
+      "title": "Informations du compte",
+      "email": "E-mail",
+      "companyName": "Nom de l'entreprise",
+      "country": "Pays",
+      "subscription": "Plan d'abonnement",
+      "memberSince": "Membre depuis"
+    },
+    "quickLinks": {
+      "title": "Liens rapides",
+      "manageWallets": "Gérer les portefeuilles"
+    },
+    "about": {
+      "title": "À propos de Brelio",
+      "description": "Brelio est une plateforme de facturation non-dépositaire pour recevoir des paiements USDC sur Solana.",
+      "version": "Version",
+      "support": "Support"
+    }
+  },
+  "payment": {
+    "title": "Paiement",
+    "amount": "Montant dû",
+    "status": {
+      "pending": "En attente de paiement",
+      "paid": "Paiement reçu",
+      "expired": "Facture expirée",
+      "cancelled": "Facture annulée"
+    },
+    "expires": "Expire dans",
+    "expired": "Expirée",
+    "instructions": {
+      "title": "Comment payer",
+      "step1": "Ouvrez votre application portefeuille Solana",
+      "step2": "Scannez le code QR ou copiez l'adresse ci-dessous",
+      "step3": "Envoyez exactement le montant indiqué en USDC"
+    },
+    "walletAddress": "Adresse du portefeuille",
+    "important": {
+      "title": "Important",
+      "network": "Envoyez uniquement des USDC sur le réseau Solana",
+      "amount": "Envoyez exactement le montant indiqué ci-dessus",
+      "time": "Le paiement doit être reçu avant l'expiration"
+    },
+    "checking": "Vérification du paiement...",
+    "notFound": "Facture non trouvée",
+    "thankYou": "Merci pour votre paiement !"
+  },
+  "language": {
+    "title": "Langue",
+    "select": "Sélectionner la langue"
+  }
+}

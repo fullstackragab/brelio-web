@@ -1,0 +1,279 @@
+{
+  "common": {
+    "appName": "Brelio",
+    "loading": "Yükleniyor...",
+    "save": "Kaydet",
+    "cancel": "İptal",
+    "delete": "Sil",
+    "edit": "Düzenle",
+    "copy": "Kopyala",
+    "copied": "Kopyalandı!",
+    "back": "Geri",
+    "submit": "Gönder",
+    "search": "Ara",
+    "filter": "Filtrele",
+    "all": "Tümü",
+    "yes": "Evet",
+    "no": "Hayır",
+    "confirm": "Onayla",
+    "error": "Hata",
+    "success": "Başarılı"
+  },
+  "nav": {
+    "dashboard": "Panel",
+    "invoices": "Faturalar",
+    "settings": "Ayarlar",
+    "signOut": "Çıkış Yap",
+    "signIn": "Giriş Yap",
+    "getStarted": "Başla"
+  },
+  "landing": {
+    "hero": {
+      "title": "USDC ile Ödeme Alın",
+      "titleHighlight": "Dünyanın Her Yerinde",
+      "description": "Serbest çalışanlar ve işletmeler için saklama gerektirmeyen faturalandırma. Fatura gönderin, Solana'da USDC ödemeleri alın ve banka sorunlarından kaçının.",
+      "cta": "Ücretsiz Hesap Oluştur",
+      "learnMore": "Daha Fazla Bilgi"
+    },
+    "features": {
+      "title": "Neden Brelio'yu Seçmelisiniz?",
+      "nonCustodial": {
+        "title": "Saklama Gerektirmez",
+        "description": "Fonlarınız doğrudan cüzdanınıza gider. Paranızı asla tutmaz veya kontrol etmeyiz."
+      },
+      "instant": {
+        "title": "Anında Ödemeler",
+        "description": "Banka transferleri için günlerce beklemeye gerek yok. USDC ödemeleri Solana'da saniyeler içinde gerçekleşir."
+      },
+      "global": {
+        "title": "Küresel Erişim",
+        "description": "Herkesten, her yerden ödeme kabul edin. PayPal kısıtlaması veya hesap dondurma yok."
+      }
+    },
+    "howItWorks": {
+      "title": "Nasıl Çalışır",
+      "step1": {
+        "title": "Cüzdanınızı Ekleyin",
+        "description": "Solana cüzdan adresinizi bağlayın"
+      },
+      "step2": {
+        "title": "Fatura Oluşturun",
+        "description": "Tutar, son tarih ve müşteri bilgilerini ayarlayın"
+      },
+      "step3": {
+        "title": "Linki Paylaşın",
+        "description": "Müşterinize ödeme linkini gönderin"
+      },
+      "step4": {
+        "title": "Ödeme Alın",
+        "description": "USDC'yi doğrudan cüzdanınıza alın"
+      }
+    },
+    "cta": {
+      "title": "Başlamaya Hazır mısınız?",
+      "description": "Ücretsiz hesabınızı oluşturun ve dakikalar içinde USDC ödemeleri almaya başlayın."
+    },
+    "footer": {
+      "copyright": "© 2024 Brelio. Tüm hakları saklıdır.",
+      "privacy": "Gizlilik",
+      "terms": "Şartlar",
+      "contact": "İletişim"
+    }
+  },
+  "auth": {
+    "login": {
+      "title": "Tekrar hoş geldiniz",
+      "description": "Hesabınıza giriş yapın",
+      "email": "E-posta",
+      "password": "Şifre",
+      "submit": "Giriş Yap",
+      "submitting": "Giriş yapılıyor...",
+      "noAccount": "Hesabınız yok mu?",
+      "signUp": "Kaydol",
+      "welcomeBack": "Tekrar hoş geldiniz!"
+    },
+    "register": {
+      "title": "Hesap Oluştur",
+      "description": "Brelio ile başlayın",
+      "email": "E-posta",
+      "password": "Şifre",
+      "passwordHint": "En az 8 karakter",
+      "confirmPassword": "Şifreyi onayla",
+      "companyName": "Şirket Adı (isteğe bağlı)",
+      "companyPlaceholder": "Şirket adınız",
+      "country": "Ülke (isteğe bağlı)",
+      "countryPlaceholder": "Ülkeniz",
+      "submit": "Hesap Oluştur",
+      "submitting": "Oluşturuluyor...",
+      "hasAccount": "Zaten hesabınız var mı?",
+      "signIn": "Giriş yap",
+      "successMessage": "Hesap başarıyla oluşturuldu!"
+    },
+    "errors": {
+      "invalidCredentials": "Geçersiz e-posta veya şifre",
+      "emailExists": "E-posta zaten mevcut",
+      "passwordMismatch": "Şifreler eşleşmiyor",
+      "passwordTooShort": "Şifre en az 8 karakter olmalıdır",
+      "registrationFailed": "Kayıt başarısız"
+    }
+  },
+  "dashboard": {
+    "title": "Panel",
+    "welcome": "Tekrar hoş geldiniz",
+    "stats": {
+      "totalReceived": "Toplam Alınan",
+      "pendingAmount": "Bekleyen Tutar",
+      "pendingInvoices": "Bekleyen Faturalar",
+      "paidInvoices": "Ödenen Faturalar"
+    },
+    "recentInvoices": {
+      "title": "Son Faturalar",
+      "viewAll": "Tümünü Gör",
+      "empty": "Henüz fatura yok",
+      "createFirst": "İlk faturanızı oluşturun"
+    }
+  },
+  "invoices": {
+    "title": "Faturalar",
+    "create": "Fatura Oluştur",
+    "all": "Tüm Faturalar",
+    "empty": "Fatura bulunamadı",
+    "createFirst": "İlk faturanızı oluşturun",
+    "table": {
+      "title": "Başlık",
+      "client": "Müşteri",
+      "amount": "Tutar",
+      "status": "Durum",
+      "created": "Oluşturulma",
+      "expires": "Son Tarih"
+    },
+    "status": {
+      "pending": "Bekliyor",
+      "paid": "Ödendi",
+      "expired": "Süresi Doldu",
+      "cancelled": "İptal Edildi"
+    },
+    "new": {
+      "title": "Yeni Fatura Oluştur",
+      "form": {
+        "title": "Fatura Başlığı",
+        "titlePlaceholder": "örn., Web Tasarım Projesi",
+        "amount": "Tutar (USDC)",
+        "wallet": "Alıcı Cüzdan",
+        "selectWallet": "Cüzdan seç",
+        "noWallets": "Kullanılabilir cüzdan yok",
+        "addWalletFirst": "Lütfen önce cüzdan ekleyin",
+        "clientName": "Müşteri Adı (isteğe bağlı)",
+        "clientEmail": "Müşteri E-postası (isteğe bağlı)",
+        "expiresAt": "Son Tarih",
+        "notes": "Notlar (isteğe bağlı)",
+        "notesPlaceholder": "Bu fatura için ek detaylar",
+        "submit": "Fatura Oluştur",
+        "submitting": "Oluşturuluyor..."
+      }
+    },
+    "detail": {
+      "invoice": "Fatura",
+      "details": "Detaylar",
+      "amount": "Tutar",
+      "client": "Müşteri",
+      "email": "E-posta",
+      "created": "Oluşturulma",
+      "expires": "Son Tarih",
+      "paidAt": "Ödenme Tarihi",
+      "notes": "Notlar",
+      "payment": {
+        "title": "Ödeme Bilgileri",
+        "walletAddress": "Cüzdan Adresi",
+        "paymentLink": "Ödeme Linki",
+        "transaction": "İşlem"
+      },
+      "actions": {
+        "back": "Faturalara Dön",
+        "cancel": "Faturayı İptal Et",
+        "cancelling": "İptal ediliyor..."
+      }
+    }
+  },
+  "wallets": {
+    "title": "Cüzdanlar",
+    "add": "Cüzdan Ekle",
+    "your": "Cüzdanlarınız",
+    "empty": "Henüz cüzdan eklenmedi",
+    "emptyDescription": "Ödeme almaya başlamak için Solana cüzdanı ekleyin",
+    "primary": "Birincil",
+    "setPrimary": "Birincil Yap",
+    "dialog": {
+      "title": "Solana Cüzdanı Ekle",
+      "address": "Cüzdan Adresi",
+      "addressPlaceholder": "Solana cüzdan adresinizi girin",
+      "addressHint": "USDC destekleyen geçerli bir Solana adresi olmalıdır",
+      "label": "Etiket (isteğe bağlı)",
+      "labelPlaceholder": "örn., Ana Cüzdan",
+      "submit": "Cüzdan Ekle",
+      "submitting": "Ekleniyor..."
+    },
+    "info": {
+      "title": "Önemli Bilgiler",
+      "nonCustodial": "Saklama gerektirmez:",
+      "nonCustodialDesc": "Brelio fonlarınızı asla tutmaz. Tüm ödemeler doğrudan cüzdanınıza gider.",
+      "usdc": "Solana'da USDC:",
+      "usdcDesc": "Yalnızca Solana blok zincirindeki USDC ödemeleri desteklenir.",
+      "validation": "Adres doğrulama:",
+      "validationDesc": "Eklemeden önce cüzdanınızın USDC'yi (SPL token) desteklediğinden emin olun."
+    }
+  },
+  "settings": {
+    "title": "Ayarlar",
+    "account": {
+      "title": "Hesap Bilgileri",
+      "email": "E-posta",
+      "companyName": "Şirket Adı",
+      "country": "Ülke",
+      "subscription": "Abonelik Planı",
+      "memberSince": "Üyelik Başlangıcı"
+    },
+    "quickLinks": {
+      "title": "Hızlı Linkler",
+      "manageWallets": "Cüzdanları Yönet"
+    },
+    "about": {
+      "title": "Brelio Hakkında",
+      "description": "Brelio, Solana'da USDC ödemeleri almak için saklama gerektirmeyen bir faturalandırma platformudur.",
+      "version": "Sürüm",
+      "support": "Destek"
+    }
+  },
+  "payment": {
+    "title": "Ödeme",
+    "amount": "Ödenecek Tutar",
+    "status": {
+      "pending": "Ödeme Bekleniyor",
+      "paid": "Ödeme Alındı",
+      "expired": "Fatura Süresi Doldu",
+      "cancelled": "Fatura İptal Edildi"
+    },
+    "expires": "Kalan Süre",
+    "expired": "Süresi Doldu",
+    "instructions": {
+      "title": "Nasıl Ödeme Yapılır",
+      "step1": "Solana cüzdan uygulamanızı açın",
+      "step2": "QR kodunu tarayın veya aşağıdaki adresi kopyalayın",
+      "step3": "Gösterilen tutarı USDC olarak gönderin"
+    },
+    "walletAddress": "Cüzdan Adresi",
+    "important": {
+      "title": "Önemli",
+      "network": "Yalnızca Solana ağında USDC gönderin",
+      "amount": "Yukarıda gösterilen tutarı tam olarak gönderin",
+      "time": "Ödeme son tarihten önce alınmalıdır"
+    },
+    "checking": "Ödeme kontrol ediliyor...",
+    "notFound": "Fatura bulunamadı",
+    "thankYou": "Ödemeniz için teşekkürler!"
+  },
+  "language": {
+    "title": "Dil",
+    "select": "Dil Seç"
+  }
+}

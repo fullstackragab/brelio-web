@@ -1,0 +1,287 @@
+{
+  "common": {
+    "appName": "Brelio",
+    "loading": "Loading...",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "copy": "Copy",
+    "copied": "Copied!",
+    "back": "Back",
+    "submit": "Submit",
+    "search": "Search",
+    "filter": "Filter",
+    "all": "All",
+    "yes": "Yes",
+    "no": "No",
+    "confirm": "Confirm",
+    "error": "Error",
+    "success": "Success"
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "invoices": "Invoices",
+    "settings": "Settings",
+    "signOut": "Sign Out",
+    "signIn": "Sign in",
+    "getStarted": "Get Started"
+  },
+  "landing": {
+    "hero": {
+      "title": "Get Paid in USDC",
+      "titleHighlight": "Anywhere in the World",
+      "description": "Non-custodial invoicing for freelancers and businesses. Send invoices, receive USDC payments on Solana, and skip the banking headaches.",
+      "cta": "Create Free Account",
+      "learnMore": "Learn More"
+    },
+    "features": {
+      "title": "Why Choose Brelio?",
+      "nonCustodial": {
+        "title": "Non-Custodial",
+        "description": "Your funds go directly to your wallet. We never hold or control your money."
+      },
+      "instant": {
+        "title": "Instant Payments",
+        "description": "No waiting days for bank transfers. USDC payments settle in seconds on Solana."
+      },
+      "global": {
+        "title": "Global Access",
+        "description": "Accept payments from anyone, anywhere. No PayPal restrictions or account freezes."
+      }
+    },
+    "howItWorks": {
+      "title": "How It Works",
+      "step1": {
+        "title": "Add Your Wallet",
+        "description": "Connect your Solana wallet address"
+      },
+      "step2": {
+        "title": "Create Invoice",
+        "description": "Set amount, expiry, and client details"
+      },
+      "step3": {
+        "title": "Share Link",
+        "description": "Send payment link to your client"
+      },
+      "step4": {
+        "title": "Get Paid",
+        "description": "Receive USDC directly to your wallet"
+      }
+    },
+    "cta": {
+      "title": "Ready to Get Started?",
+      "description": "Create your free account and start receiving USDC payments in minutes."
+    },
+    "footer": {
+      "copyright": "© 2024 Brelio. All rights reserved.",
+      "privacy": "Privacy",
+      "terms": "Terms",
+      "contact": "Contact"
+    }
+  },
+  "auth": {
+    "login": {
+      "title": "Welcome back",
+      "description": "Sign in to your account",
+      "email": "Email",
+      "password": "Password",
+      "submit": "Sign In",
+      "submitting": "Signing in...",
+      "noAccount": "Don't have an account?",
+      "signUp": "Sign up",
+      "welcomeBack": "Welcome back!"
+    },
+    "register": {
+      "title": "Create Account",
+      "description": "Get started with Brelio",
+      "email": "Email",
+      "password": "Password",
+      "passwordHint": "At least 8 characters",
+      "confirmPassword": "Confirm Password",
+      "companyName": "Company Name (optional)",
+      "companyPlaceholder": "Your company name",
+      "country": "Country (optional)",
+      "countryPlaceholder": "Your country",
+      "submit": "Create Account",
+      "submitting": "Creating account...",
+      "hasAccount": "Already have an account?",
+      "signIn": "Sign in",
+      "successMessage": "Account created successfully!"
+    },
+    "errors": {
+      "invalidCredentials": "Invalid email or password",
+      "emailExists": "Email already exists",
+      "passwordMismatch": "Passwords do not match",
+      "passwordTooShort": "Password must be at least 8 characters",
+      "registrationFailed": "Registration failed"
+    }
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "welcome": "Welcome back",
+    "stats": {
+      "totalReceived": "Total Received",
+      "pendingAmount": "Pending Amount",
+      "pendingInvoices": "Pending Invoices",
+      "paidInvoices": "Paid Invoices"
+    },
+    "recentInvoices": {
+      "title": "Recent Invoices",
+      "viewAll": "View All",
+      "empty": "No invoices yet",
+      "createFirst": "Create your first invoice"
+    }
+  },
+  "invoices": {
+    "title": "Invoices",
+    "create": "Create Invoice",
+    "all": "All Invoices",
+    "empty": "No invoices found",
+    "createFirst": "Create your first invoice",
+    "table": {
+      "title": "Title",
+      "client": "Client",
+      "amount": "Amount",
+      "status": "Status",
+      "created": "Created",
+      "expires": "Expires"
+    },
+    "status": {
+      "pending": "Pending",
+      "paid": "Paid",
+      "expired": "Expired",
+      "cancelled": "Cancelled"
+    },
+    "new": {
+      "title": "Create New Invoice",
+      "form": {
+        "title": "Invoice Title",
+        "titlePlaceholder": "e.g., Website Design Project",
+        "amount": "Amount (USDC)",
+        "wallet": "Receiving Wallet",
+        "selectWallet": "Select a wallet",
+        "noWallets": "No wallets available",
+        "addWalletFirst": "Please add a wallet first",
+        "clientName": "Client Name (optional)",
+        "clientEmail": "Client Email (optional)",
+        "expiresAt": "Expires At",
+        "notes": "Notes (optional)",
+        "notesPlaceholder": "Additional details for this invoice",
+        "submit": "Create Invoice",
+        "submitting": "Creating..."
+      }
+    },
+    "detail": {
+      "invoice": "Invoice",
+      "details": "Details",
+      "amount": "Amount",
+      "client": "Client",
+      "email": "Email",
+      "created": "Created",
+      "expires": "Expires",
+      "paidAt": "Paid At",
+      "notes": "Notes",
+      "payment": {
+        "title": "Payment Information",
+        "walletAddress": "Wallet Address",
+        "paymentLink": "Payment Link",
+        "transaction": "Transaction"
+      },
+      "actions": {
+        "back": "Back to Invoices",
+        "cancel": "Cancel Invoice",
+        "cancelling": "Cancelling..."
+      }
+    }
+  },
+  "wallets": {
+    "title": "Wallets",
+    "add": "Add Wallet",
+    "your": "Your Wallets",
+    "empty": "No wallets added yet",
+    "emptyDescription": "Add a Solana wallet to start receiving payments",
+    "primary": "Primary",
+    "setPrimary": "Set Primary",
+    "dialog": {
+      "title": "Add Solana Wallet",
+      "address": "Wallet Address",
+      "addressPlaceholder": "Enter your Solana wallet address",
+      "addressHint": "Must be a valid Solana address that supports USDC",
+      "label": "Label (optional)",
+      "labelPlaceholder": "e.g., Main Wallet",
+      "submit": "Add Wallet",
+      "submitting": "Adding..."
+    },
+    "info": {
+      "title": "Important Information",
+      "nonCustodial": "Non-custodial:",
+      "nonCustodialDesc": "Brelio never holds your funds. All payments go directly to your wallet.",
+      "usdc": "USDC on Solana:",
+      "usdcDesc": "Only USDC payments on the Solana blockchain are supported.",
+      "validation": "Address validation:",
+      "validationDesc": "Make sure your wallet supports USDC (SPL token) before adding it."
+    }
+  },
+  "settings": {
+    "title": "Settings",
+    "account": {
+      "title": "Account Information",
+      "email": "Email",
+      "companyName": "Company Name",
+      "country": "Country",
+      "subscription": "Subscription Plan",
+      "memberSince": "Member Since"
+    },
+    "quickLinks": {
+      "title": "Quick Links",
+      "manageWallets": "Manage Wallets"
+    },
+    "about": {
+      "title": "About Brelio",
+      "description": "Brelio is a non-custodial invoicing platform for receiving USDC payments on Solana.",
+      "version": "Version",
+      "support": "Support"
+    }
+  },
+  "payment": {
+    "title": "Payment",
+    "amount": "Amount Due",
+    "status": {
+      "pending": "Awaiting Payment",
+      "paid": "Payment Received",
+      "expired": "Invoice Expired",
+      "cancelled": "Invoice Cancelled"
+    },
+    "expires": "Expires in",
+    "expired": "Expired",
+    "instructions": {
+      "title": "How to Pay",
+      "step1": "Open your Solana wallet app",
+      "step2": "Scan the QR code or copy the address below",
+      "step3": "Send exactly the amount shown in USDC"
+    },
+    "walletAddress": "Wallet Address",
+    "important": {
+      "title": "Important",
+      "network": "Send only USDC on the Solana network",
+      "amount": "Send the exact amount shown above",
+      "time": "Payment must be received before expiry"
+    },
+    "checking": "Checking for payment...",
+    "notFound": "Invoice not found",
+    "thankYou": "Thank you for your payment!"
+  },
+  "language": {
+    "title": "Language",
+    "select": "Select Language"
+  },
+  "currency": {
+    "invoiceCurrency": "USDC",
+    "network": "Solana",
+    "allInvoicesUsdc": "All invoices are issued in USDC on the Solana network",
+    "stablePricing": "Stable pricing, predictable accounting, no volatility",
+    "solSubscription": "You may pay your subscription with SOL, but invoices are always USDC",
+    "whyUsdc": "USDC ensures stable pricing and predictable accounting for businesses"
+  }
+}

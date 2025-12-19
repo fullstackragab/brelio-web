@@ -1,0 +1,279 @@
+{
+  "common": {
+    "appName": "Brelio",
+    "loading": "جار التحميل...",
+    "save": "حفظ",
+    "cancel": "إلغاء",
+    "delete": "حذف",
+    "edit": "تعديل",
+    "copy": "نسخ",
+    "copied": "تم النسخ!",
+    "back": "رجوع",
+    "submit": "إرسال",
+    "search": "بحث",
+    "filter": "تصفية",
+    "all": "الكل",
+    "yes": "نعم",
+    "no": "لا",
+    "confirm": "تأكيد",
+    "error": "خطأ",
+    "success": "نجاح"
+  },
+  "nav": {
+    "dashboard": "لوحة التحكم",
+    "invoices": "الفواتير",
+    "settings": "الإعدادات",
+    "signOut": "تسجيل الخروج",
+    "signIn": "تسجيل الدخول",
+    "getStarted": "ابدأ الآن"
+  },
+  "landing": {
+    "hero": {
+      "title": "احصل على مدفوعات USDC",
+      "titleHighlight": "في أي مكان في العالم",
+      "description": "فواتير غير حاضنة للمستقلين والشركات. أرسل الفواتير، واستلم مدفوعات USDC على Solana، وتجنب متاعب البنوك.",
+      "cta": "أنشئ حساب مجاني",
+      "learnMore": "اعرف المزيد"
+    },
+    "features": {
+      "title": "لماذا تختار Brelio؟",
+      "nonCustodial": {
+        "title": "غير حاضن",
+        "description": "أموالك تذهب مباشرة إلى محفظتك. نحن لا نحتفظ أو نتحكم في أموالك أبداً."
+      },
+      "instant": {
+        "title": "مدفوعات فورية",
+        "description": "لا انتظار أياماً للتحويلات البنكية. مدفوعات USDC تُسوى في ثوانٍ على Solana."
+      },
+      "global": {
+        "title": "وصول عالمي",
+        "description": "اقبل المدفوعات من أي شخص، في أي مكان. لا قيود PayPal أو تجميد حسابات."
+      }
+    },
+    "howItWorks": {
+      "title": "كيف يعمل",
+      "step1": {
+        "title": "أضف محفظتك",
+        "description": "قم بتوصيل عنوان محفظة Solana الخاصة بك"
+      },
+      "step2": {
+        "title": "أنشئ فاتورة",
+        "description": "حدد المبلغ وتاريخ الانتهاء وتفاصيل العميل"
+      },
+      "step3": {
+        "title": "شارك الرابط",
+        "description": "أرسل رابط الدفع إلى عميلك"
+      },
+      "step4": {
+        "title": "احصل على المال",
+        "description": "استلم USDC مباشرة في محفظتك"
+      }
+    },
+    "cta": {
+      "title": "هل أنت مستعد للبدء؟",
+      "description": "أنشئ حسابك المجاني وابدأ في استلام مدفوعات USDC في دقائق."
+    },
+    "footer": {
+      "copyright": "© 2024 Brelio. جميع الحقوق محفوظة.",
+      "privacy": "الخصوصية",
+      "terms": "الشروط",
+      "contact": "اتصل بنا"
+    }
+  },
+  "auth": {
+    "login": {
+      "title": "مرحباً بعودتك",
+      "description": "تسجيل الدخول إلى حسابك",
+      "email": "البريد الإلكتروني",
+      "password": "كلمة المرور",
+      "submit": "تسجيل الدخول",
+      "submitting": "جار تسجيل الدخول...",
+      "noAccount": "ليس لديك حساب؟",
+      "signUp": "سجل الآن",
+      "welcomeBack": "مرحباً بعودتك!"
+    },
+    "register": {
+      "title": "إنشاء حساب",
+      "description": "ابدأ مع Brelio",
+      "email": "البريد الإلكتروني",
+      "password": "كلمة المرور",
+      "passwordHint": "8 أحرف على الأقل",
+      "confirmPassword": "تأكيد كلمة المرور",
+      "companyName": "اسم الشركة (اختياري)",
+      "companyPlaceholder": "اسم شركتك",
+      "country": "البلد (اختياري)",
+      "countryPlaceholder": "بلدك",
+      "submit": "إنشاء حساب",
+      "submitting": "جار الإنشاء...",
+      "hasAccount": "لديك حساب بالفعل؟",
+      "signIn": "تسجيل الدخول",
+      "successMessage": "تم إنشاء الحساب بنجاح!"
+    },
+    "errors": {
+      "invalidCredentials": "بريد إلكتروني أو كلمة مرور غير صالحة",
+      "emailExists": "البريد الإلكتروني موجود بالفعل",
+      "passwordMismatch": "كلمات المرور غير متطابقة",
+      "passwordTooShort": "يجب أن تكون كلمة المرور 8 أحرف على الأقل",
+      "registrationFailed": "فشل التسجيل"
+    }
+  },
+  "dashboard": {
+    "title": "لوحة التحكم",
+    "welcome": "مرحباً بعودتك",
+    "stats": {
+      "totalReceived": "إجمالي المستلم",
+      "pendingAmount": "المبلغ المعلق",
+      "pendingInvoices": "الفواتير المعلقة",
+      "paidInvoices": "الفواتير المدفوعة"
+    },
+    "recentInvoices": {
+      "title": "الفواتير الأخيرة",
+      "viewAll": "عرض الكل",
+      "empty": "لا توجد فواتير بعد",
+      "createFirst": "أنشئ فاتورتك الأولى"
+    }
+  },
+  "invoices": {
+    "title": "الفواتير",
+    "create": "إنشاء فاتورة",
+    "all": "جميع الفواتير",
+    "empty": "لم يتم العثور على فواتير",
+    "createFirst": "أنشئ فاتورتك الأولى",
+    "table": {
+      "title": "العنوان",
+      "client": "العميل",
+      "amount": "المبلغ",
+      "status": "الحالة",
+      "created": "تاريخ الإنشاء",
+      "expires": "تاريخ الانتهاء"
+    },
+    "status": {
+      "pending": "معلق",
+      "paid": "مدفوع",
+      "expired": "منتهي",
+      "cancelled": "ملغي"
+    },
+    "new": {
+      "title": "إنشاء فاتورة جديدة",
+      "form": {
+        "title": "عنوان الفاتورة",
+        "titlePlaceholder": "مثال: مشروع تصميم موقع",
+        "amount": "المبلغ (USDC)",
+        "wallet": "محفظة الاستلام",
+        "selectWallet": "اختر محفظة",
+        "noWallets": "لا توجد محافظ متاحة",
+        "addWalletFirst": "يرجى إضافة محفظة أولاً",
+        "clientName": "اسم العميل (اختياري)",
+        "clientEmail": "بريد العميل (اختياري)",
+        "expiresAt": "تاريخ الانتهاء",
+        "notes": "ملاحظات (اختياري)",
+        "notesPlaceholder": "تفاصيل إضافية لهذه الفاتورة",
+        "submit": "إنشاء فاتورة",
+        "submitting": "جار الإنشاء..."
+      }
+    },
+    "detail": {
+      "invoice": "فاتورة",
+      "details": "التفاصيل",
+      "amount": "المبلغ",
+      "client": "العميل",
+      "email": "البريد الإلكتروني",
+      "created": "تاريخ الإنشاء",
+      "expires": "تاريخ الانتهاء",
+      "paidAt": "تاريخ الدفع",
+      "notes": "ملاحظات",
+      "payment": {
+        "title": "معلومات الدفع",
+        "walletAddress": "عنوان المحفظة",
+        "paymentLink": "رابط الدفع",
+        "transaction": "المعاملة"
+      },
+      "actions": {
+        "back": "العودة للفواتير",
+        "cancel": "إلغاء الفاتورة",
+        "cancelling": "جار الإلغاء..."
+      }
+    }
+  },
+  "wallets": {
+    "title": "المحافظ",
+    "add": "إضافة محفظة",
+    "your": "محافظك",
+    "empty": "لم تتم إضافة محافظ بعد",
+    "emptyDescription": "أضف محفظة Solana لبدء استلام المدفوعات",
+    "primary": "رئيسي",
+    "setPrimary": "تعيين كرئيسي",
+    "dialog": {
+      "title": "إضافة محفظة Solana",
+      "address": "عنوان المحفظة",
+      "addressPlaceholder": "أدخل عنوان محفظة Solana الخاصة بك",
+      "addressHint": "يجب أن يكون عنوان Solana صالح يدعم USDC",
+      "label": "التسمية (اختياري)",
+      "labelPlaceholder": "مثال: المحفظة الرئيسية",
+      "submit": "إضافة محفظة",
+      "submitting": "جار الإضافة..."
+    },
+    "info": {
+      "title": "معلومات مهمة",
+      "nonCustodial": "غير حاضن:",
+      "nonCustodialDesc": "Brelio لا يحتفظ بأموالك أبداً. جميع المدفوعات تذهب مباشرة إلى محفظتك.",
+      "usdc": "USDC على Solana:",
+      "usdcDesc": "يتم دعم مدفوعات USDC على بلوكتشين Solana فقط.",
+      "validation": "التحقق من العنوان:",
+      "validationDesc": "تأكد من أن محفظتك تدعم USDC (رمز SPL) قبل إضافتها."
+    }
+  },
+  "settings": {
+    "title": "الإعدادات",
+    "account": {
+      "title": "معلومات الحساب",
+      "email": "البريد الإلكتروني",
+      "companyName": "اسم الشركة",
+      "country": "البلد",
+      "subscription": "خطة الاشتراك",
+      "memberSince": "عضو منذ"
+    },
+    "quickLinks": {
+      "title": "روابط سريعة",
+      "manageWallets": "إدارة المحافظ"
+    },
+    "about": {
+      "title": "حول Brelio",
+      "description": "Brelio هي منصة فواتير غير حاضنة لاستلام مدفوعات USDC على Solana.",
+      "version": "الإصدار",
+      "support": "الدعم"
+    }
+  },
+  "payment": {
+    "title": "الدفع",
+    "amount": "المبلغ المستحق",
+    "status": {
+      "pending": "في انتظار الدفع",
+      "paid": "تم استلام الدفع",
+      "expired": "انتهت صلاحية الفاتورة",
+      "cancelled": "تم إلغاء الفاتورة"
+    },
+    "expires": "ينتهي في",
+    "expired": "منتهي",
+    "instructions": {
+      "title": "كيفية الدفع",
+      "step1": "افتح تطبيق محفظة Solana الخاص بك",
+      "step2": "امسح رمز QR أو انسخ العنوان أدناه",
+      "step3": "أرسل المبلغ المحدد بالضبط بـ USDC"
+    },
+    "walletAddress": "عنوان المحفظة",
+    "important": {
+      "title": "مهم",
+      "network": "أرسل USDC فقط على شبكة Solana",
+      "amount": "أرسل المبلغ المحدد بالضبط أعلاه",
+      "time": "يجب استلام الدفع قبل انتهاء الصلاحية"
+    },
+    "checking": "جار التحقق من الدفع...",
+    "notFound": "لم يتم العثور على الفاتورة",
+    "thankYou": "شكراً لدفعك!"
+  },
+  "language": {
+    "title": "اللغة",
+    "select": "اختر اللغة"
+  }
+}

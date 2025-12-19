@@ -1,0 +1,279 @@
+{
+  "common": {
+    "appName": "Brelio",
+    "loading": "लोड हो रहा है...",
+    "save": "सहेजें",
+    "cancel": "रद्द करें",
+    "delete": "हटाएं",
+    "edit": "संपादित करें",
+    "copy": "कॉपी करें",
+    "copied": "कॉपी हो गया!",
+    "back": "वापस",
+    "submit": "सबमिट करें",
+    "search": "खोजें",
+    "filter": "फ़िल्टर",
+    "all": "सभी",
+    "yes": "हां",
+    "no": "नहीं",
+    "confirm": "पुष्टि करें",
+    "error": "त्रुटि",
+    "success": "सफलता"
+  },
+  "nav": {
+    "dashboard": "डैशबोर्ड",
+    "invoices": "इनवॉइस",
+    "settings": "सेटिंग्स",
+    "signOut": "साइन आउट",
+    "signIn": "साइन इन",
+    "getStarted": "शुरू करें"
+  },
+  "landing": {
+    "hero": {
+      "title": "USDC में भुगतान प्राप्त करें",
+      "titleHighlight": "दुनिया में कहीं भी",
+      "description": "फ्रीलांसरों और व्यवसायों के लिए नॉन-कस्टोडियल इनवॉइसिंग। इनवॉइस भेजें, Solana पर USDC भुगतान प्राप्त करें, और बैंकिंग परेशानियों से बचें।",
+      "cta": "मुफ्त खाता बनाएं",
+      "learnMore": "और जानें"
+    },
+    "features": {
+      "title": "Brelio क्यों चुनें?",
+      "nonCustodial": {
+        "title": "नॉन-कस्टोडियल",
+        "description": "आपके फंड सीधे आपके वॉलेट में जाते हैं। हम कभी भी आपके पैसे नहीं रखते या नियंत्रित नहीं करते।"
+      },
+      "instant": {
+        "title": "तत्काल भुगतान",
+        "description": "बैंक ट्रांसफर के लिए दिनों का इंतजार नहीं। USDC भुगतान Solana पर सेकंडों में सेटल होते हैं।"
+      },
+      "global": {
+        "title": "वैश्विक पहुंच",
+        "description": "कहीं से भी, किसी से भी भुगतान स्वीकार करें। कोई PayPal प्रतिबंध या खाता फ्रीज नहीं।"
+      }
+    },
+    "howItWorks": {
+      "title": "यह कैसे काम करता है",
+      "step1": {
+        "title": "अपना वॉलेट जोड़ें",
+        "description": "अपना Solana वॉलेट पता कनेक्ट करें"
+      },
+      "step2": {
+        "title": "इनवॉइस बनाएं",
+        "description": "राशि, समाप्ति और क्लाइंट विवरण सेट करें"
+      },
+      "step3": {
+        "title": "लिंक शेयर करें",
+        "description": "अपने क्लाइंट को भुगतान लिंक भेजें"
+      },
+      "step4": {
+        "title": "भुगतान प्राप्त करें",
+        "description": "सीधे अपने वॉलेट में USDC प्राप्त करें"
+      }
+    },
+    "cta": {
+      "title": "शुरू करने के लिए तैयार हैं?",
+      "description": "अपना मुफ्त खाता बनाएं और मिनटों में USDC भुगतान प्राप्त करना शुरू करें।"
+    },
+    "footer": {
+      "copyright": "© 2024 Brelio। सर्वाधिकार सुरक्षित।",
+      "privacy": "गोपनीयता",
+      "terms": "शर्तें",
+      "contact": "संपर्क"
+    }
+  },
+  "auth": {
+    "login": {
+      "title": "वापस स्वागत है",
+      "description": "अपने खाते में साइन इन करें",
+      "email": "ईमेल",
+      "password": "पासवर्ड",
+      "submit": "साइन इन",
+      "submitting": "साइन इन हो रहा है...",
+      "noAccount": "खाता नहीं है?",
+      "signUp": "साइन अप करें",
+      "welcomeBack": "वापस स्वागत है!"
+    },
+    "register": {
+      "title": "खाता बनाएं",
+      "description": "Brelio के साथ शुरू करें",
+      "email": "ईमेल",
+      "password": "पासवर्ड",
+      "passwordHint": "कम से कम 8 अक्षर",
+      "confirmPassword": "पासवर्ड की पुष्टि करें",
+      "companyName": "कंपनी का नाम (वैकल्पिक)",
+      "companyPlaceholder": "आपकी कंपनी का नाम",
+      "country": "देश (वैकल्पिक)",
+      "countryPlaceholder": "आपका देश",
+      "submit": "खाता बनाएं",
+      "submitting": "बना रहा है...",
+      "hasAccount": "पहले से खाता है?",
+      "signIn": "साइन इन करें",
+      "successMessage": "खाता सफलतापूर्वक बनाया गया!"
+    },
+    "errors": {
+      "invalidCredentials": "अमान्य ईमेल या पासवर्ड",
+      "emailExists": "ईमेल पहले से मौजूद है",
+      "passwordMismatch": "पासवर्ड मेल नहीं खाते",
+      "passwordTooShort": "पासवर्ड कम से कम 8 अक्षर का होना चाहिए",
+      "registrationFailed": "पंजीकरण विफल"
+    }
+  },
+  "dashboard": {
+    "title": "डैशबोर्ड",
+    "welcome": "वापस स्वागत है",
+    "stats": {
+      "totalReceived": "कुल प्राप्त",
+      "pendingAmount": "लंबित राशि",
+      "pendingInvoices": "लंबित इनवॉइस",
+      "paidInvoices": "भुगतान किए गए इनवॉइस"
+    },
+    "recentInvoices": {
+      "title": "हाल के इनवॉइस",
+      "viewAll": "सभी देखें",
+      "empty": "अभी तक कोई इनवॉइस नहीं",
+      "createFirst": "अपना पहला इनवॉइस बनाएं"
+    }
+  },
+  "invoices": {
+    "title": "इनवॉइस",
+    "create": "इनवॉइस बनाएं",
+    "all": "सभी इनवॉइस",
+    "empty": "कोई इनवॉइस नहीं मिला",
+    "createFirst": "अपना पहला इनवॉइस बनाएं",
+    "table": {
+      "title": "शीर्षक",
+      "client": "क्लाइंट",
+      "amount": "राशि",
+      "status": "स्थिति",
+      "created": "बनाया गया",
+      "expires": "समाप्त होता है"
+    },
+    "status": {
+      "pending": "लंबित",
+      "paid": "भुगतान किया गया",
+      "expired": "समाप्त",
+      "cancelled": "रद्द"
+    },
+    "new": {
+      "title": "नया इनवॉइस बनाएं",
+      "form": {
+        "title": "इनवॉइस शीर्षक",
+        "titlePlaceholder": "उदा., वेबसाइट डिज़ाइन प्रोजेक्ट",
+        "amount": "राशि (USDC)",
+        "wallet": "प्राप्त करने वाला वॉलेट",
+        "selectWallet": "वॉलेट चुनें",
+        "noWallets": "कोई वॉलेट उपलब्ध नहीं",
+        "addWalletFirst": "कृपया पहले वॉलेट जोड़ें",
+        "clientName": "क्लाइंट का नाम (वैकल्पिक)",
+        "clientEmail": "क्लाइंट ईमेल (वैकल्पिक)",
+        "expiresAt": "समाप्ति तिथि",
+        "notes": "नोट्स (वैकल्पिक)",
+        "notesPlaceholder": "इस इनवॉइस के लिए अतिरिक्त विवरण",
+        "submit": "इनवॉइस बनाएं",
+        "submitting": "बना रहा है..."
+      }
+    },
+    "detail": {
+      "invoice": "इनवॉइस",
+      "details": "विवरण",
+      "amount": "राशि",
+      "client": "क्लाइंट",
+      "email": "ईमेल",
+      "created": "बनाया गया",
+      "expires": "समाप्त होता है",
+      "paidAt": "भुगतान किया गया",
+      "notes": "नोट्स",
+      "payment": {
+        "title": "भुगतान जानकारी",
+        "walletAddress": "वॉलेट पता",
+        "paymentLink": "भुगतान लिंक",
+        "transaction": "लेनदेन"
+      },
+      "actions": {
+        "back": "इनवॉइस पर वापस",
+        "cancel": "इनवॉइस रद्द करें",
+        "cancelling": "रद्द हो रहा है..."
+      }
+    }
+  },
+  "wallets": {
+    "title": "वॉलेट",
+    "add": "वॉलेट जोड़ें",
+    "your": "आपके वॉलेट",
+    "empty": "अभी तक कोई वॉलेट नहीं जोड़ा गया",
+    "emptyDescription": "भुगतान प्राप्त करना शुरू करने के लिए Solana वॉलेट जोड़ें",
+    "primary": "प्राथमिक",
+    "setPrimary": "प्राथमिक सेट करें",
+    "dialog": {
+      "title": "Solana वॉलेट जोड़ें",
+      "address": "वॉलेट पता",
+      "addressPlaceholder": "अपना Solana वॉलेट पता दर्ज करें",
+      "addressHint": "USDC सपोर्ट करने वाला वैध Solana पता होना चाहिए",
+      "label": "लेबल (वैकल्पिक)",
+      "labelPlaceholder": "उदा., मुख्य वॉलेट",
+      "submit": "वॉलेट जोड़ें",
+      "submitting": "जोड़ रहा है..."
+    },
+    "info": {
+      "title": "महत्वपूर्ण जानकारी",
+      "nonCustodial": "नॉन-कस्टोडियल:",
+      "nonCustodialDesc": "Brelio कभी भी आपके फंड नहीं रखता। सभी भुगतान सीधे आपके वॉलेट में जाते हैं।",
+      "usdc": "Solana पर USDC:",
+      "usdcDesc": "केवल Solana ब्लॉकचेन पर USDC भुगतान समर्थित हैं।",
+      "validation": "पता सत्यापन:",
+      "validationDesc": "जोड़ने से पहले सुनिश्चित करें कि आपका वॉलेट USDC (SPL टोकन) सपोर्ट करता है।"
+    }
+  },
+  "settings": {
+    "title": "सेटिंग्स",
+    "account": {
+      "title": "खाता जानकारी",
+      "email": "ईमेल",
+      "companyName": "कंपनी का नाम",
+      "country": "देश",
+      "subscription": "सदस्यता योजना",
+      "memberSince": "सदस्य बने"
+    },
+    "quickLinks": {
+      "title": "त्वरित लिंक",
+      "manageWallets": "वॉलेट प्रबंधित करें"
+    },
+    "about": {
+      "title": "Brelio के बारे में",
+      "description": "Brelio Solana पर USDC भुगतान प्राप्त करने के लिए एक नॉन-कस्टोडियल इनवॉइसिंग प्लेटफॉर्म है।",
+      "version": "संस्करण",
+      "support": "सहायता"
+    }
+  },
+  "payment": {
+    "title": "भुगतान",
+    "amount": "देय राशि",
+    "status": {
+      "pending": "भुगतान की प्रतीक्षा",
+      "paid": "भुगतान प्राप्त",
+      "expired": "इनवॉइस समाप्त",
+      "cancelled": "इनवॉइस रद्द"
+    },
+    "expires": "में समाप्त",
+    "expired": "समाप्त",
+    "instructions": {
+      "title": "भुगतान कैसे करें",
+      "step1": "अपना Solana वॉलेट ऐप खोलें",
+      "step2": "QR कोड स्कैन करें या नीचे का पता कॉपी करें",
+      "step3": "USDC में दिखाई गई सटीक राशि भेजें"
+    },
+    "walletAddress": "वॉलेट पता",
+    "important": {
+      "title": "महत्वपूर्ण",
+      "network": "केवल Solana नेटवर्क पर USDC भेजें",
+      "amount": "ऊपर दिखाई गई सटीक राशि भेजें",
+      "time": "समाप्ति से पहले भुगतान प्राप्त होना चाहिए"
+    },
+    "checking": "भुगतान की जांच हो रही है...",
+    "notFound": "इनवॉइस नहीं मिला",
+    "thankYou": "आपके भुगतान के लिए धन्यवाद!"
+  },
+  "language": {
+    "title": "भाषा",
+    "select": "भाषा चुनें"
+  }
+}

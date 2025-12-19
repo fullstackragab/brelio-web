@@ -1,0 +1,279 @@
+{
+  "common": {
+    "appName": "Brelio",
+    "loading": "読み込み中...",
+    "save": "保存",
+    "cancel": "キャンセル",
+    "delete": "削除",
+    "edit": "編集",
+    "copy": "コピー",
+    "copied": "コピーしました！",
+    "back": "戻る",
+    "submit": "送信",
+    "search": "検索",
+    "filter": "フィルター",
+    "all": "すべて",
+    "yes": "はい",
+    "no": "いいえ",
+    "confirm": "確認",
+    "error": "エラー",
+    "success": "成功"
+  },
+  "nav": {
+    "dashboard": "ダッシュボード",
+    "invoices": "請求書",
+    "settings": "設定",
+    "signOut": "ログアウト",
+    "signIn": "ログイン",
+    "getStarted": "始める"
+  },
+  "landing": {
+    "hero": {
+      "title": "USDCで支払いを受け取る",
+      "titleHighlight": "世界中どこでも",
+      "description": "フリーランサーや企業向けのノンカストディアル請求書作成。請求書を送信し、SolanaでUSDC支払いを受け取り、銀行の煩わしさを避けましょう。",
+      "cta": "無料アカウントを作成",
+      "learnMore": "詳細を見る"
+    },
+    "features": {
+      "title": "なぜBrelioを選ぶのか？",
+      "nonCustodial": {
+        "title": "ノンカストディアル",
+        "description": "資金は直接あなたのウォレットに入ります。私たちはあなたのお金を保持したり管理したりしません。"
+      },
+      "instant": {
+        "title": "即時支払い",
+        "description": "銀行振込で何日も待つ必要はありません。USDCの支払いはSolanaで数秒で決済されます。"
+      },
+      "global": {
+        "title": "グローバルアクセス",
+        "description": "誰からでも、どこからでも支払いを受け付けます。PayPalの制限やアカウント凍結はありません。"
+      }
+    },
+    "howItWorks": {
+      "title": "仕組み",
+      "step1": {
+        "title": "ウォレットを追加",
+        "description": "Solanaウォレットアドレスを接続"
+      },
+      "step2": {
+        "title": "請求書を作成",
+        "description": "金額、有効期限、クライアント情報を設定"
+      },
+      "step3": {
+        "title": "リンクを共有",
+        "description": "クライアントに支払いリンクを送信"
+      },
+      "step4": {
+        "title": "支払いを受け取る",
+        "description": "ウォレットに直接USDCを受け取る"
+      }
+    },
+    "cta": {
+      "title": "始める準備はできましたか？",
+      "description": "無料アカウントを作成し、数分でUSDC支払いの受け取りを開始しましょう。"
+    },
+    "footer": {
+      "copyright": "© 2024 Brelio. All rights reserved.",
+      "privacy": "プライバシー",
+      "terms": "利用規約",
+      "contact": "お問い合わせ"
+    }
+  },
+  "auth": {
+    "login": {
+      "title": "おかえりなさい",
+      "description": "アカウントにログイン",
+      "email": "メールアドレス",
+      "password": "パスワード",
+      "submit": "ログイン",
+      "submitting": "ログイン中...",
+      "noAccount": "アカウントをお持ちでないですか？",
+      "signUp": "登録",
+      "welcomeBack": "おかえりなさい！"
+    },
+    "register": {
+      "title": "アカウント作成",
+      "description": "Brelioを始める",
+      "email": "メールアドレス",
+      "password": "パスワード",
+      "passwordHint": "8文字以上",
+      "confirmPassword": "パスワードを確認",
+      "companyName": "会社名（任意）",
+      "companyPlaceholder": "会社名",
+      "country": "国（任意）",
+      "countryPlaceholder": "お住まいの国",
+      "submit": "アカウント作成",
+      "submitting": "作成中...",
+      "hasAccount": "すでにアカウントをお持ちですか？",
+      "signIn": "ログイン",
+      "successMessage": "アカウントが正常に作成されました！"
+    },
+    "errors": {
+      "invalidCredentials": "メールアドレスまたはパスワードが無効です",
+      "emailExists": "メールアドレスは既に存在します",
+      "passwordMismatch": "パスワードが一致しません",
+      "passwordTooShort": "パスワードは8文字以上である必要があります",
+      "registrationFailed": "登録に失敗しました"
+    }
+  },
+  "dashboard": {
+    "title": "ダッシュボード",
+    "welcome": "おかえりなさい",
+    "stats": {
+      "totalReceived": "総受取額",
+      "pendingAmount": "保留中の金額",
+      "pendingInvoices": "保留中の請求書",
+      "paidInvoices": "支払済みの請求書"
+    },
+    "recentInvoices": {
+      "title": "最近の請求書",
+      "viewAll": "すべて表示",
+      "empty": "請求書はまだありません",
+      "createFirst": "最初の請求書を作成"
+    }
+  },
+  "invoices": {
+    "title": "請求書",
+    "create": "請求書を作成",
+    "all": "すべての請求書",
+    "empty": "請求書が見つかりません",
+    "createFirst": "最初の請求書を作成",
+    "table": {
+      "title": "タイトル",
+      "client": "クライアント",
+      "amount": "金額",
+      "status": "ステータス",
+      "created": "作成日",
+      "expires": "有効期限"
+    },
+    "status": {
+      "pending": "保留中",
+      "paid": "支払済み",
+      "expired": "期限切れ",
+      "cancelled": "キャンセル"
+    },
+    "new": {
+      "title": "新しい請求書を作成",
+      "form": {
+        "title": "請求書タイトル",
+        "titlePlaceholder": "例：ウェブデザインプロジェクト",
+        "amount": "金額（USDC）",
+        "wallet": "受取ウォレット",
+        "selectWallet": "ウォレットを選択",
+        "noWallets": "利用可能なウォレットがありません",
+        "addWalletFirst": "最初にウォレットを追加してください",
+        "clientName": "クライアント名（任意）",
+        "clientEmail": "クライアントメール（任意）",
+        "expiresAt": "有効期限",
+        "notes": "メモ（任意）",
+        "notesPlaceholder": "この請求書の追加詳細",
+        "submit": "請求書を作成",
+        "submitting": "作成中..."
+      }
+    },
+    "detail": {
+      "invoice": "請求書",
+      "details": "詳細",
+      "amount": "金額",
+      "client": "クライアント",
+      "email": "メール",
+      "created": "作成日",
+      "expires": "有効期限",
+      "paidAt": "支払日",
+      "notes": "メモ",
+      "payment": {
+        "title": "支払い情報",
+        "walletAddress": "ウォレットアドレス",
+        "paymentLink": "支払いリンク",
+        "transaction": "トランザクション"
+      },
+      "actions": {
+        "back": "請求書に戻る",
+        "cancel": "請求書をキャンセル",
+        "cancelling": "キャンセル中..."
+      }
+    }
+  },
+  "wallets": {
+    "title": "ウォレット",
+    "add": "ウォレットを追加",
+    "your": "あなたのウォレット",
+    "empty": "ウォレットはまだ追加されていません",
+    "emptyDescription": "支払いの受け取りを開始するにはSolanaウォレットを追加してください",
+    "primary": "プライマリ",
+    "setPrimary": "プライマリに設定",
+    "dialog": {
+      "title": "Solanaウォレットを追加",
+      "address": "ウォレットアドレス",
+      "addressPlaceholder": "Solanaウォレットアドレスを入力",
+      "addressHint": "USDCをサポートする有効なSolanaアドレスである必要があります",
+      "label": "ラベル（任意）",
+      "labelPlaceholder": "例：メインウォレット",
+      "submit": "ウォレットを追加",
+      "submitting": "追加中..."
+    },
+    "info": {
+      "title": "重要な情報",
+      "nonCustodial": "ノンカストディアル：",
+      "nonCustodialDesc": "Brelioはあなたの資金を保持しません。すべての支払いは直接あなたのウォレットに入ります。",
+      "usdc": "SolanaのUSDC：",
+      "usdcDesc": "Solanaブロックチェーン上のUSDC支払いのみサポートされています。",
+      "validation": "アドレス検証：",
+      "validationDesc": "追加する前にウォレットがUSDC（SPLトークン）をサポートしていることを確認してください。"
+    }
+  },
+  "settings": {
+    "title": "設定",
+    "account": {
+      "title": "アカウント情報",
+      "email": "メールアドレス",
+      "companyName": "会社名",
+      "country": "国",
+      "subscription": "サブスクリプションプラン",
+      "memberSince": "登録日"
+    },
+    "quickLinks": {
+      "title": "クイックリンク",
+      "manageWallets": "ウォレット管理"
+    },
+    "about": {
+      "title": "Brelioについて",
+      "description": "BrelioはSolana上でUSDC支払いを受け取るためのノンカストディアル請求書プラットフォームです。",
+      "version": "バージョン",
+      "support": "サポート"
+    }
+  },
+  "payment": {
+    "title": "支払い",
+    "amount": "支払額",
+    "status": {
+      "pending": "支払い待ち",
+      "paid": "支払い受領",
+      "expired": "請求書期限切れ",
+      "cancelled": "請求書キャンセル"
+    },
+    "expires": "有効期限",
+    "expired": "期限切れ",
+    "instructions": {
+      "title": "支払い方法",
+      "step1": "Solanaウォレットアプリを開く",
+      "step2": "QRコードをスキャンするか、下のアドレスをコピー",
+      "step3": "表示された正確な金額をUSDCで送金"
+    },
+    "walletAddress": "ウォレットアドレス",
+    "important": {
+      "title": "重要",
+      "network": "SolanaネットワークでのみUSDCを送金してください",
+      "amount": "上記に表示された正確な金額を送金してください",
+      "time": "有効期限前に支払いを受け取る必要があります"
+    },
+    "checking": "支払いを確認中...",
+    "notFound": "請求書が見つかりません",
+    "thankYou": "お支払いありがとうございます！"
+  },
+  "language": {
+    "title": "言語",
+    "select": "言語を選択"
+  }
+}

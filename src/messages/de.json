@@ -1,0 +1,279 @@
+{
+  "common": {
+    "appName": "Brelio",
+    "loading": "Wird geladen...",
+    "save": "Speichern",
+    "cancel": "Abbrechen",
+    "delete": "Löschen",
+    "edit": "Bearbeiten",
+    "copy": "Kopieren",
+    "copied": "Kopiert!",
+    "back": "Zurück",
+    "submit": "Absenden",
+    "search": "Suchen",
+    "filter": "Filtern",
+    "all": "Alle",
+    "yes": "Ja",
+    "no": "Nein",
+    "confirm": "Bestätigen",
+    "error": "Fehler",
+    "success": "Erfolg"
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "invoices": "Rechnungen",
+    "settings": "Einstellungen",
+    "signOut": "Abmelden",
+    "signIn": "Anmelden",
+    "getStarted": "Loslegen"
+  },
+  "landing": {
+    "hero": {
+      "title": "Erhalten Sie USDC-Zahlungen",
+      "titleHighlight": "Überall auf der Welt",
+      "description": "Nicht-verwahrende Rechnungsstellung für Freiberufler und Unternehmen. Senden Sie Rechnungen, empfangen Sie USDC-Zahlungen auf Solana und umgehen Sie Bankprobleme.",
+      "cta": "Kostenloses Konto erstellen",
+      "learnMore": "Mehr erfahren"
+    },
+    "features": {
+      "title": "Warum Brelio wählen?",
+      "nonCustodial": {
+        "title": "Nicht-verwahrend",
+        "description": "Ihre Gelder gehen direkt in Ihre Wallet. Wir halten oder kontrollieren Ihr Geld niemals."
+      },
+      "instant": {
+        "title": "Sofortzahlungen",
+        "description": "Kein tagelangres Warten auf Banküberweisungen. USDC-Zahlungen werden in Sekunden auf Solana abgewickelt."
+      },
+      "global": {
+        "title": "Globaler Zugang",
+        "description": "Akzeptieren Sie Zahlungen von jedem, überall. Keine PayPal-Einschränkungen oder Kontosperrungen."
+      }
+    },
+    "howItWorks": {
+      "title": "So funktioniert es",
+      "step1": {
+        "title": "Wallet hinzufügen",
+        "description": "Verbinden Sie Ihre Solana-Wallet-Adresse"
+      },
+      "step2": {
+        "title": "Rechnung erstellen",
+        "description": "Legen Sie Betrag, Ablauf und Kundendaten fest"
+      },
+      "step3": {
+        "title": "Link teilen",
+        "description": "Senden Sie den Zahlungslink an Ihren Kunden"
+      },
+      "step4": {
+        "title": "Bezahlt werden",
+        "description": "Erhalten Sie USDC direkt in Ihrer Wallet"
+      }
+    },
+    "cta": {
+      "title": "Bereit loszulegen?",
+      "description": "Erstellen Sie Ihr kostenloses Konto und beginnen Sie in Minuten, USDC-Zahlungen zu empfangen."
+    },
+    "footer": {
+      "copyright": "© 2024 Brelio. Alle Rechte vorbehalten.",
+      "privacy": "Datenschutz",
+      "terms": "AGB",
+      "contact": "Kontakt"
+    }
+  },
+  "auth": {
+    "login": {
+      "title": "Willkommen zurück",
+      "description": "Melden Sie sich bei Ihrem Konto an",
+      "email": "E-Mail",
+      "password": "Passwort",
+      "submit": "Anmelden",
+      "submitting": "Anmeldung läuft...",
+      "noAccount": "Noch kein Konto?",
+      "signUp": "Registrieren",
+      "welcomeBack": "Willkommen zurück!"
+    },
+    "register": {
+      "title": "Konto erstellen",
+      "description": "Starten Sie mit Brelio",
+      "email": "E-Mail",
+      "password": "Passwort",
+      "passwordHint": "Mindestens 8 Zeichen",
+      "confirmPassword": "Passwort bestätigen",
+      "companyName": "Firmenname (optional)",
+      "companyPlaceholder": "Ihr Firmenname",
+      "country": "Land (optional)",
+      "countryPlaceholder": "Ihr Land",
+      "submit": "Konto erstellen",
+      "submitting": "Wird erstellt...",
+      "hasAccount": "Haben Sie bereits ein Konto?",
+      "signIn": "Anmelden",
+      "successMessage": "Konto erfolgreich erstellt!"
+    },
+    "errors": {
+      "invalidCredentials": "Ungültige E-Mail oder Passwort",
+      "emailExists": "E-Mail existiert bereits",
+      "passwordMismatch": "Passwörter stimmen nicht überein",
+      "passwordTooShort": "Passwort muss mindestens 8 Zeichen lang sein",
+      "registrationFailed": "Registrierung fehlgeschlagen"
+    }
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "welcome": "Willkommen zurück",
+    "stats": {
+      "totalReceived": "Gesamt erhalten",
+      "pendingAmount": "Ausstehender Betrag",
+      "pendingInvoices": "Ausstehende Rechnungen",
+      "paidInvoices": "Bezahlte Rechnungen"
+    },
+    "recentInvoices": {
+      "title": "Letzte Rechnungen",
+      "viewAll": "Alle anzeigen",
+      "empty": "Noch keine Rechnungen",
+      "createFirst": "Erstellen Sie Ihre erste Rechnung"
+    }
+  },
+  "invoices": {
+    "title": "Rechnungen",
+    "create": "Rechnung erstellen",
+    "all": "Alle Rechnungen",
+    "empty": "Keine Rechnungen gefunden",
+    "createFirst": "Erstellen Sie Ihre erste Rechnung",
+    "table": {
+      "title": "Titel",
+      "client": "Kunde",
+      "amount": "Betrag",
+      "status": "Status",
+      "created": "Erstellt",
+      "expires": "Läuft ab"
+    },
+    "status": {
+      "pending": "Ausstehend",
+      "paid": "Bezahlt",
+      "expired": "Abgelaufen",
+      "cancelled": "Storniert"
+    },
+    "new": {
+      "title": "Neue Rechnung erstellen",
+      "form": {
+        "title": "Rechnungstitel",
+        "titlePlaceholder": "z.B. Webdesign-Projekt",
+        "amount": "Betrag (USDC)",
+        "wallet": "Empfangs-Wallet",
+        "selectWallet": "Wallet auswählen",
+        "noWallets": "Keine Wallets verfügbar",
+        "addWalletFirst": "Bitte fügen Sie zuerst eine Wallet hinzu",
+        "clientName": "Kundenname (optional)",
+        "clientEmail": "Kunden-E-Mail (optional)",
+        "expiresAt": "Läuft ab am",
+        "notes": "Notizen (optional)",
+        "notesPlaceholder": "Zusätzliche Details für diese Rechnung",
+        "submit": "Rechnung erstellen",
+        "submitting": "Wird erstellt..."
+      }
+    },
+    "detail": {
+      "invoice": "Rechnung",
+      "details": "Details",
+      "amount": "Betrag",
+      "client": "Kunde",
+      "email": "E-Mail",
+      "created": "Erstellt",
+      "expires": "Läuft ab",
+      "paidAt": "Bezahlt am",
+      "notes": "Notizen",
+      "payment": {
+        "title": "Zahlungsinformationen",
+        "walletAddress": "Wallet-Adresse",
+        "paymentLink": "Zahlungslink",
+        "transaction": "Transaktion"
+      },
+      "actions": {
+        "back": "Zurück zu Rechnungen",
+        "cancel": "Rechnung stornieren",
+        "cancelling": "Wird storniert..."
+      }
+    }
+  },
+  "wallets": {
+    "title": "Wallets",
+    "add": "Wallet hinzufügen",
+    "your": "Ihre Wallets",
+    "empty": "Noch keine Wallets hinzugefügt",
+    "emptyDescription": "Fügen Sie eine Solana-Wallet hinzu, um Zahlungen zu empfangen",
+    "primary": "Primär",
+    "setPrimary": "Als primär festlegen",
+    "dialog": {
+      "title": "Solana-Wallet hinzufügen",
+      "address": "Wallet-Adresse",
+      "addressPlaceholder": "Geben Sie Ihre Solana-Wallet-Adresse ein",
+      "addressHint": "Muss eine gültige Solana-Adresse sein, die USDC unterstützt",
+      "label": "Bezeichnung (optional)",
+      "labelPlaceholder": "z.B. Haupt-Wallet",
+      "submit": "Wallet hinzufügen",
+      "submitting": "Wird hinzugefügt..."
+    },
+    "info": {
+      "title": "Wichtige Informationen",
+      "nonCustodial": "Nicht-verwahrend:",
+      "nonCustodialDesc": "Brelio hält Ihre Gelder niemals. Alle Zahlungen gehen direkt in Ihre Wallet.",
+      "usdc": "USDC auf Solana:",
+      "usdcDesc": "Nur USDC-Zahlungen auf der Solana-Blockchain werden unterstützt.",
+      "validation": "Adressvalidierung:",
+      "validationDesc": "Stellen Sie sicher, dass Ihre Wallet USDC (SPL-Token) unterstützt, bevor Sie sie hinzufügen."
+    }
+  },
+  "settings": {
+    "title": "Einstellungen",
+    "account": {
+      "title": "Kontoinformationen",
+      "email": "E-Mail",
+      "companyName": "Firmenname",
+      "country": "Land",
+      "subscription": "Abonnement",
+      "memberSince": "Mitglied seit"
+    },
+    "quickLinks": {
+      "title": "Schnellzugriff",
+      "manageWallets": "Wallets verwalten"
+    },
+    "about": {
+      "title": "Über Brelio",
+      "description": "Brelio ist eine nicht-verwahrende Rechnungsplattform für den Empfang von USDC-Zahlungen auf Solana.",
+      "version": "Version",
+      "support": "Support"
+    }
+  },
+  "payment": {
+    "title": "Zahlung",
+    "amount": "Fälliger Betrag",
+    "status": {
+      "pending": "Warten auf Zahlung",
+      "paid": "Zahlung erhalten",
+      "expired": "Rechnung abgelaufen",
+      "cancelled": "Rechnung storniert"
+    },
+    "expires": "Läuft ab in",
+    "expired": "Abgelaufen",
+    "instructions": {
+      "title": "So bezahlen Sie",
+      "step1": "Öffnen Sie Ihre Solana-Wallet-App",
+      "step2": "Scannen Sie den QR-Code oder kopieren Sie die Adresse unten",
+      "step3": "Senden Sie genau den angezeigten Betrag in USDC"
+    },
+    "walletAddress": "Wallet-Adresse",
+    "important": {
+      "title": "Wichtig",
+      "network": "Senden Sie nur USDC im Solana-Netzwerk",
+      "amount": "Senden Sie genau den oben angezeigten Betrag",
+      "time": "Zahlung muss vor Ablauf eingehen"
+    },
+    "checking": "Prüfe auf Zahlung...",
+    "notFound": "Rechnung nicht gefunden",
+    "thankYou": "Vielen Dank für Ihre Zahlung!"
+  },
+  "language": {
+    "title": "Sprache",
+    "select": "Sprache auswählen"
+  }
+}

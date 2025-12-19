@@ -1,0 +1,279 @@
+{
+  "common": {
+    "appName": "Brelio",
+    "loading": "로딩 중...",
+    "save": "저장",
+    "cancel": "취소",
+    "delete": "삭제",
+    "edit": "편집",
+    "copy": "복사",
+    "copied": "복사됨!",
+    "back": "뒤로",
+    "submit": "제출",
+    "search": "검색",
+    "filter": "필터",
+    "all": "전체",
+    "yes": "예",
+    "no": "아니오",
+    "confirm": "확인",
+    "error": "오류",
+    "success": "성공"
+  },
+  "nav": {
+    "dashboard": "대시보드",
+    "invoices": "인보이스",
+    "settings": "설정",
+    "signOut": "로그아웃",
+    "signIn": "로그인",
+    "getStarted": "시작하기"
+  },
+  "landing": {
+    "hero": {
+      "title": "USDC로 결제 받기",
+      "titleHighlight": "전 세계 어디서나",
+      "description": "프리랜서와 기업을 위한 비수탁 인보이스 시스템. 인보이스를 보내고, Solana에서 USDC 결제를 받고, 은행 번거로움을 피하세요.",
+      "cta": "무료 계정 만들기",
+      "learnMore": "더 알아보기"
+    },
+    "features": {
+      "title": "왜 Brelio를 선택해야 할까요?",
+      "nonCustodial": {
+        "title": "비수탁",
+        "description": "자금이 직접 귀하의 지갑으로 들어갑니다. 저희는 귀하의 돈을 보관하거나 통제하지 않습니다."
+      },
+      "instant": {
+        "title": "즉시 결제",
+        "description": "은행 송금을 며칠씩 기다릴 필요가 없습니다. USDC 결제는 Solana에서 몇 초 만에 정산됩니다."
+      },
+      "global": {
+        "title": "글로벌 접근",
+        "description": "누구에게서나, 어디서나 결제를 받으세요. PayPal 제한이나 계정 동결이 없습니다."
+      }
+    },
+    "howItWorks": {
+      "title": "작동 방식",
+      "step1": {
+        "title": "지갑 추가",
+        "description": "Solana 지갑 주소 연결"
+      },
+      "step2": {
+        "title": "인보이스 생성",
+        "description": "금액, 만료일, 클라이언트 정보 설정"
+      },
+      "step3": {
+        "title": "링크 공유",
+        "description": "클라이언트에게 결제 링크 전송"
+      },
+      "step4": {
+        "title": "결제 받기",
+        "description": "지갑으로 직접 USDC 수령"
+      }
+    },
+    "cta": {
+      "title": "시작할 준비가 되셨나요?",
+      "description": "무료 계정을 만들고 몇 분 안에 USDC 결제를 받기 시작하세요."
+    },
+    "footer": {
+      "copyright": "© 2024 Brelio. All rights reserved.",
+      "privacy": "개인정보처리방침",
+      "terms": "이용약관",
+      "contact": "문의"
+    }
+  },
+  "auth": {
+    "login": {
+      "title": "다시 오신 것을 환영합니다",
+      "description": "계정에 로그인하세요",
+      "email": "이메일",
+      "password": "비밀번호",
+      "submit": "로그인",
+      "submitting": "로그인 중...",
+      "noAccount": "계정이 없으신가요?",
+      "signUp": "가입하기",
+      "welcomeBack": "다시 오신 것을 환영합니다!"
+    },
+    "register": {
+      "title": "계정 만들기",
+      "description": "Brelio 시작하기",
+      "email": "이메일",
+      "password": "비밀번호",
+      "passwordHint": "최소 8자",
+      "confirmPassword": "비밀번호 확인",
+      "companyName": "회사명 (선택)",
+      "companyPlaceholder": "회사명",
+      "country": "국가 (선택)",
+      "countryPlaceholder": "귀하의 국가",
+      "submit": "계정 만들기",
+      "submitting": "생성 중...",
+      "hasAccount": "이미 계정이 있으신가요?",
+      "signIn": "로그인",
+      "successMessage": "계정이 성공적으로 생성되었습니다!"
+    },
+    "errors": {
+      "invalidCredentials": "잘못된 이메일 또는 비밀번호",
+      "emailExists": "이메일이 이미 존재합니다",
+      "passwordMismatch": "비밀번호가 일치하지 않습니다",
+      "passwordTooShort": "비밀번호는 최소 8자 이상이어야 합니다",
+      "registrationFailed": "가입 실패"
+    }
+  },
+  "dashboard": {
+    "title": "대시보드",
+    "welcome": "다시 오신 것을 환영합니다",
+    "stats": {
+      "totalReceived": "총 수령액",
+      "pendingAmount": "대기 중인 금액",
+      "pendingInvoices": "대기 중인 인보이스",
+      "paidInvoices": "결제된 인보이스"
+    },
+    "recentInvoices": {
+      "title": "최근 인보이스",
+      "viewAll": "전체 보기",
+      "empty": "아직 인보이스가 없습니다",
+      "createFirst": "첫 번째 인보이스 만들기"
+    }
+  },
+  "invoices": {
+    "title": "인보이스",
+    "create": "인보이스 만들기",
+    "all": "모든 인보이스",
+    "empty": "인보이스를 찾을 수 없습니다",
+    "createFirst": "첫 번째 인보이스 만들기",
+    "table": {
+      "title": "제목",
+      "client": "클라이언트",
+      "amount": "금액",
+      "status": "상태",
+      "created": "생성일",
+      "expires": "만료일"
+    },
+    "status": {
+      "pending": "대기 중",
+      "paid": "결제됨",
+      "expired": "만료됨",
+      "cancelled": "취소됨"
+    },
+    "new": {
+      "title": "새 인보이스 만들기",
+      "form": {
+        "title": "인보이스 제목",
+        "titlePlaceholder": "예: 웹 디자인 프로젝트",
+        "amount": "금액 (USDC)",
+        "wallet": "수령 지갑",
+        "selectWallet": "지갑 선택",
+        "noWallets": "사용 가능한 지갑이 없습니다",
+        "addWalletFirst": "먼저 지갑을 추가해 주세요",
+        "clientName": "클라이언트 이름 (선택)",
+        "clientEmail": "클라이언트 이메일 (선택)",
+        "expiresAt": "만료일",
+        "notes": "메모 (선택)",
+        "notesPlaceholder": "이 인보이스의 추가 세부 정보",
+        "submit": "인보이스 만들기",
+        "submitting": "생성 중..."
+      }
+    },
+    "detail": {
+      "invoice": "인보이스",
+      "details": "세부 정보",
+      "amount": "금액",
+      "client": "클라이언트",
+      "email": "이메일",
+      "created": "생성일",
+      "expires": "만료일",
+      "paidAt": "결제일",
+      "notes": "메모",
+      "payment": {
+        "title": "결제 정보",
+        "walletAddress": "지갑 주소",
+        "paymentLink": "결제 링크",
+        "transaction": "트랜잭션"
+      },
+      "actions": {
+        "back": "인보이스로 돌아가기",
+        "cancel": "인보이스 취소",
+        "cancelling": "취소 중..."
+      }
+    }
+  },
+  "wallets": {
+    "title": "지갑",
+    "add": "지갑 추가",
+    "your": "내 지갑",
+    "empty": "추가된 지갑이 없습니다",
+    "emptyDescription": "결제를 받으려면 Solana 지갑을 추가하세요",
+    "primary": "기본",
+    "setPrimary": "기본으로 설정",
+    "dialog": {
+      "title": "Solana 지갑 추가",
+      "address": "지갑 주소",
+      "addressPlaceholder": "Solana 지갑 주소 입력",
+      "addressHint": "USDC를 지원하는 유효한 Solana 주소여야 합니다",
+      "label": "라벨 (선택)",
+      "labelPlaceholder": "예: 메인 지갑",
+      "submit": "지갑 추가",
+      "submitting": "추가 중..."
+    },
+    "info": {
+      "title": "중요 정보",
+      "nonCustodial": "비수탁:",
+      "nonCustodialDesc": "Brelio는 귀하의 자금을 보관하지 않습니다. 모든 결제는 직접 귀하의 지갑으로 들어갑니다.",
+      "usdc": "Solana의 USDC:",
+      "usdcDesc": "Solana 블록체인의 USDC 결제만 지원됩니다.",
+      "validation": "주소 검증:",
+      "validationDesc": "추가하기 전에 지갑이 USDC(SPL 토큰)를 지원하는지 확인하세요."
+    }
+  },
+  "settings": {
+    "title": "설정",
+    "account": {
+      "title": "계정 정보",
+      "email": "이메일",
+      "companyName": "회사명",
+      "country": "국가",
+      "subscription": "구독 플랜",
+      "memberSince": "가입일"
+    },
+    "quickLinks": {
+      "title": "빠른 링크",
+      "manageWallets": "지갑 관리"
+    },
+    "about": {
+      "title": "Brelio 소개",
+      "description": "Brelio는 Solana에서 USDC 결제를 받기 위한 비수탁 인보이스 플랫폼입니다.",
+      "version": "버전",
+      "support": "지원"
+    }
+  },
+  "payment": {
+    "title": "결제",
+    "amount": "결제 금액",
+    "status": {
+      "pending": "결제 대기 중",
+      "paid": "결제 완료",
+      "expired": "인보이스 만료",
+      "cancelled": "인보이스 취소됨"
+    },
+    "expires": "만료까지",
+    "expired": "만료됨",
+    "instructions": {
+      "title": "결제 방법",
+      "step1": "Solana 지갑 앱 열기",
+      "step2": "QR 코드를 스캔하거나 아래 주소 복사",
+      "step3": "표시된 정확한 금액을 USDC로 전송"
+    },
+    "walletAddress": "지갑 주소",
+    "important": {
+      "title": "중요",
+      "network": "Solana 네트워크에서만 USDC 전송",
+      "amount": "위에 표시된 정확한 금액 전송",
+      "time": "만료 전에 결제가 수신되어야 합니다"
+    },
+    "checking": "결제 확인 중...",
+    "notFound": "인보이스를 찾을 수 없습니다",
+    "thankYou": "결제해 주셔서 감사합니다!"
+  },
+  "language": {
+    "title": "언어",
+    "select": "언어 선택"
+  }
+}

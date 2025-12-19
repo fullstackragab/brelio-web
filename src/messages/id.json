@@ -1,0 +1,279 @@
+{
+  "common": {
+    "appName": "Brelio",
+    "loading": "Memuat...",
+    "save": "Simpan",
+    "cancel": "Batal",
+    "delete": "Hapus",
+    "edit": "Edit",
+    "copy": "Salin",
+    "copied": "Disalin!",
+    "back": "Kembali",
+    "submit": "Kirim",
+    "search": "Cari",
+    "filter": "Filter",
+    "all": "Semua",
+    "yes": "Ya",
+    "no": "Tidak",
+    "confirm": "Konfirmasi",
+    "error": "Error",
+    "success": "Berhasil"
+  },
+  "nav": {
+    "dashboard": "Dasbor",
+    "invoices": "Faktur",
+    "settings": "Pengaturan",
+    "signOut": "Keluar",
+    "signIn": "Masuk",
+    "getStarted": "Mulai"
+  },
+  "landing": {
+    "hero": {
+      "title": "Terima Pembayaran USDC",
+      "titleHighlight": "Di Mana Saja di Dunia",
+      "description": "Faktur non-kustodian untuk freelancer dan bisnis. Kirim faktur, terima pembayaran USDC di Solana, dan hindari masalah perbankan.",
+      "cta": "Buat Akun Gratis",
+      "learnMore": "Pelajari Lebih Lanjut"
+    },
+    "features": {
+      "title": "Mengapa Memilih Brelio?",
+      "nonCustodial": {
+        "title": "Non-Kustodian",
+        "description": "Dana Anda langsung masuk ke dompet Anda. Kami tidak pernah menyimpan atau mengontrol uang Anda."
+      },
+      "instant": {
+        "title": "Pembayaran Instan",
+        "description": "Tidak perlu menunggu berhari-hari untuk transfer bank. Pembayaran USDC diselesaikan dalam hitungan detik di Solana."
+      },
+      "global": {
+        "title": "Akses Global",
+        "description": "Terima pembayaran dari siapa saja, di mana saja. Tanpa batasan PayPal atau pembekuan akun."
+      }
+    },
+    "howItWorks": {
+      "title": "Cara Kerjanya",
+      "step1": {
+        "title": "Tambah Dompet",
+        "description": "Hubungkan alamat dompet Solana Anda"
+      },
+      "step2": {
+        "title": "Buat Faktur",
+        "description": "Atur jumlah, kedaluwarsa, dan detail klien"
+      },
+      "step3": {
+        "title": "Bagikan Link",
+        "description": "Kirim link pembayaran ke klien Anda"
+      },
+      "step4": {
+        "title": "Terima Pembayaran",
+        "description": "Terima USDC langsung ke dompet Anda"
+      }
+    },
+    "cta": {
+      "title": "Siap untuk Memulai?",
+      "description": "Buat akun gratis Anda dan mulai menerima pembayaran USDC dalam hitungan menit."
+    },
+    "footer": {
+      "copyright": "© 2024 Brelio. Hak cipta dilindungi.",
+      "privacy": "Privasi",
+      "terms": "Ketentuan",
+      "contact": "Kontak"
+    }
+  },
+  "auth": {
+    "login": {
+      "title": "Selamat datang kembali",
+      "description": "Masuk ke akun Anda",
+      "email": "Email",
+      "password": "Kata Sandi",
+      "submit": "Masuk",
+      "submitting": "Sedang masuk...",
+      "noAccount": "Belum punya akun?",
+      "signUp": "Daftar",
+      "welcomeBack": "Selamat datang kembali!"
+    },
+    "register": {
+      "title": "Buat Akun",
+      "description": "Mulai dengan Brelio",
+      "email": "Email",
+      "password": "Kata Sandi",
+      "passwordHint": "Minimal 8 karakter",
+      "confirmPassword": "Konfirmasi Kata Sandi",
+      "companyName": "Nama Perusahaan (opsional)",
+      "companyPlaceholder": "Nama perusahaan Anda",
+      "country": "Negara (opsional)",
+      "countryPlaceholder": "Negara Anda",
+      "submit": "Buat Akun",
+      "submitting": "Membuat...",
+      "hasAccount": "Sudah punya akun?",
+      "signIn": "Masuk",
+      "successMessage": "Akun berhasil dibuat!"
+    },
+    "errors": {
+      "invalidCredentials": "Email atau kata sandi tidak valid",
+      "emailExists": "Email sudah ada",
+      "passwordMismatch": "Kata sandi tidak cocok",
+      "passwordTooShort": "Kata sandi harus minimal 8 karakter",
+      "registrationFailed": "Pendaftaran gagal"
+    }
+  },
+  "dashboard": {
+    "title": "Dasbor",
+    "welcome": "Selamat datang kembali",
+    "stats": {
+      "totalReceived": "Total Diterima",
+      "pendingAmount": "Jumlah Tertunda",
+      "pendingInvoices": "Faktur Tertunda",
+      "paidInvoices": "Faktur Terbayar"
+    },
+    "recentInvoices": {
+      "title": "Faktur Terbaru",
+      "viewAll": "Lihat Semua",
+      "empty": "Belum ada faktur",
+      "createFirst": "Buat faktur pertama Anda"
+    }
+  },
+  "invoices": {
+    "title": "Faktur",
+    "create": "Buat Faktur",
+    "all": "Semua Faktur",
+    "empty": "Faktur tidak ditemukan",
+    "createFirst": "Buat faktur pertama Anda",
+    "table": {
+      "title": "Judul",
+      "client": "Klien",
+      "amount": "Jumlah",
+      "status": "Status",
+      "created": "Dibuat",
+      "expires": "Kedaluwarsa"
+    },
+    "status": {
+      "pending": "Tertunda",
+      "paid": "Terbayar",
+      "expired": "Kedaluwarsa",
+      "cancelled": "Dibatalkan"
+    },
+    "new": {
+      "title": "Buat Faktur Baru",
+      "form": {
+        "title": "Judul Faktur",
+        "titlePlaceholder": "mis., Proyek Desain Website",
+        "amount": "Jumlah (USDC)",
+        "wallet": "Dompet Penerima",
+        "selectWallet": "Pilih dompet",
+        "noWallets": "Tidak ada dompet tersedia",
+        "addWalletFirst": "Silakan tambahkan dompet terlebih dahulu",
+        "clientName": "Nama Klien (opsional)",
+        "clientEmail": "Email Klien (opsional)",
+        "expiresAt": "Kedaluwarsa Pada",
+        "notes": "Catatan (opsional)",
+        "notesPlaceholder": "Detail tambahan untuk faktur ini",
+        "submit": "Buat Faktur",
+        "submitting": "Membuat..."
+      }
+    },
+    "detail": {
+      "invoice": "Faktur",
+      "details": "Detail",
+      "amount": "Jumlah",
+      "client": "Klien",
+      "email": "Email",
+      "created": "Dibuat",
+      "expires": "Kedaluwarsa",
+      "paidAt": "Dibayar Pada",
+      "notes": "Catatan",
+      "payment": {
+        "title": "Informasi Pembayaran",
+        "walletAddress": "Alamat Dompet",
+        "paymentLink": "Link Pembayaran",
+        "transaction": "Transaksi"
+      },
+      "actions": {
+        "back": "Kembali ke Faktur",
+        "cancel": "Batalkan Faktur",
+        "cancelling": "Membatalkan..."
+      }
+    }
+  },
+  "wallets": {
+    "title": "Dompet",
+    "add": "Tambah Dompet",
+    "your": "Dompet Anda",
+    "empty": "Belum ada dompet ditambahkan",
+    "emptyDescription": "Tambahkan dompet Solana untuk mulai menerima pembayaran",
+    "primary": "Utama",
+    "setPrimary": "Atur sebagai Utama",
+    "dialog": {
+      "title": "Tambah Dompet Solana",
+      "address": "Alamat Dompet",
+      "addressPlaceholder": "Masukkan alamat dompet Solana Anda",
+      "addressHint": "Harus alamat Solana valid yang mendukung USDC",
+      "label": "Label (opsional)",
+      "labelPlaceholder": "mis., Dompet Utama",
+      "submit": "Tambah Dompet",
+      "submitting": "Menambahkan..."
+    },
+    "info": {
+      "title": "Informasi Penting",
+      "nonCustodial": "Non-kustodian:",
+      "nonCustodialDesc": "Brelio tidak pernah menyimpan dana Anda. Semua pembayaran langsung masuk ke dompet Anda.",
+      "usdc": "USDC di Solana:",
+      "usdcDesc": "Hanya pembayaran USDC di blockchain Solana yang didukung.",
+      "validation": "Validasi alamat:",
+      "validationDesc": "Pastikan dompet Anda mendukung USDC (token SPL) sebelum menambahkannya."
+    }
+  },
+  "settings": {
+    "title": "Pengaturan",
+    "account": {
+      "title": "Informasi Akun",
+      "email": "Email",
+      "companyName": "Nama Perusahaan",
+      "country": "Negara",
+      "subscription": "Paket Langganan",
+      "memberSince": "Anggota Sejak"
+    },
+    "quickLinks": {
+      "title": "Link Cepat",
+      "manageWallets": "Kelola Dompet"
+    },
+    "about": {
+      "title": "Tentang Brelio",
+      "description": "Brelio adalah platform faktur non-kustodian untuk menerima pembayaran USDC di Solana.",
+      "version": "Versi",
+      "support": "Dukungan"
+    }
+  },
+  "payment": {
+    "title": "Pembayaran",
+    "amount": "Jumlah Terutang",
+    "status": {
+      "pending": "Menunggu Pembayaran",
+      "paid": "Pembayaran Diterima",
+      "expired": "Faktur Kedaluwarsa",
+      "cancelled": "Faktur Dibatalkan"
+    },
+    "expires": "Kedaluwarsa dalam",
+    "expired": "Kedaluwarsa",
+    "instructions": {
+      "title": "Cara Membayar",
+      "step1": "Buka aplikasi dompet Solana Anda",
+      "step2": "Pindai kode QR atau salin alamat di bawah",
+      "step3": "Kirim jumlah yang tepat dalam USDC"
+    },
+    "walletAddress": "Alamat Dompet",
+    "important": {
+      "title": "Penting",
+      "network": "Kirim hanya USDC di jaringan Solana",
+      "amount": "Kirim jumlah yang tepat seperti yang ditampilkan di atas",
+      "time": "Pembayaran harus diterima sebelum kedaluwarsa"
+    },
+    "checking": "Memeriksa pembayaran...",
+    "notFound": "Faktur tidak ditemukan",
+    "thankYou": "Terima kasih atas pembayaran Anda!"
+  },
+  "language": {
+    "title": "Bahasa",
+    "select": "Pilih Bahasa"
+  }
+}
