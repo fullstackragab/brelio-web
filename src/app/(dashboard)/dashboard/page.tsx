@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from 'react';
 import Link from 'next/link';
+import { useTranslations } from 'next-intl';
 import { dashboardApi } from '@/lib/api';
 import { DashboardStats } from '@/types';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
@@ -10,6 +11,7 @@ import { Skeleton } from '@/components/ui/skeleton';
 import { format } from 'date-fns';
 
 export default function DashboardPage() {
+  const t = useTranslations();
   const [stats, setStats] = useState<DashboardStats | null>(null);
   const [loading, setLoading] = useState(true);
 
@@ -31,7 +33,7 @@ export default function DashboardPage() {
   if (loading) {
     return (
       <div className="space-y-6">
-        <h1 className="text-2xl font-bold">Dashboard</h1>
+        <h1 className="text-2xl font-bold">{t('dashboard.title')}</h1>
         <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-4">
           {[...Array(4)].map((_, i) => (
             <Card key={i}>
@@ -50,14 +52,14 @@ export default function DashboardPage() {
 
   return (
     <div className="space-y-6">
-      <h1 className="text-2xl font-bold">Dashboard</h1>
+      <h1 className="text-2xl font-bold">{t('dashboard.title')}</h1>
 
       {/* Stats Cards */}
       <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-4">
         <Card>
           <CardHeader className="pb-2">
             <CardTitle className="text-sm font-medium text-gray-500">
-              Total Received
+              {t('dashboard.stats.totalReceived')}
             </CardTitle>
           </CardHeader>
           <CardContent>
@@ -71,7 +73,7 @@ export default function DashboardPage() {
         <Card>
           <CardHeader className="pb-2">
             <CardTitle className="text-sm font-medium text-gray-500">
-              Total Invoices
+              {t('invoices.title')}
             </CardTitle>
           </CardHeader>
           <CardContent>
@@ -82,7 +84,7 @@ export default function DashboardPage() {
         <Card>
           <CardHeader className="pb-2">
             <CardTitle className="text-sm font-medium text-gray-500">
-              Pending
+              {t('dashboard.stats.pendingInvoices')}
             </CardTitle>
           </CardHeader>
           <CardContent>
@@ -95,7 +97,7 @@ export default function DashboardPage() {
         <Card>
           <CardHeader className="pb-2">
             <CardTitle className="text-sm font-medium text-gray-500">
-              Paid
+              {t('dashboard.stats.paidInvoices')}
             </CardTitle>
           </CardHeader>
           <CardContent>
@@ -109,7 +111,7 @@ export default function DashboardPage() {
       {/* Recent Invoices */}
       <Card>
         <CardHeader>
-          <CardTitle>Recent Invoices</CardTitle>
+          <CardTitle>{t('dashboard.recentInvoices.title')}</CardTitle>
         </CardHeader>
         <CardContent>
           {stats?.recentInvoices && stats.recentInvoices.length > 0 ? (
@@ -139,7 +141,7 @@ export default function DashboardPage() {
                           : 'destructive'
                       }
                     >
-                      {invoice.status}
+                      {t(`invoices.status.${invoice.status.toLowerCase()}`)}
                     </Badge>
                   </div>
                 </Link>
@@ -147,12 +149,12 @@ export default function DashboardPage() {
             </div>
           ) : (
             <div className="text-center py-8 text-gray-500">
-              <p>No invoices yet</p>
+              <p>{t('dashboard.recentInvoices.empty')}</p>
               <Link
                 href="/invoices/new"
                 className="text-blue-600 hover:underline"
               >
-                Create your first invoice
+                {t('dashboard.recentInvoices.createFirst')}
               </Link>
             </div>
           )}

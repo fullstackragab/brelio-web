@@ -2,6 +2,7 @@
 
 import { useState, useEffect } from 'react';
 import Link from 'next/link';
+import { useTranslations } from 'next-intl';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
@@ -12,6 +13,7 @@ import { Plan } from '@/types';
 import { PlanComparisonTable } from '@/components/plan-comparison-table';
 
 export default function PricingPage() {
+  const t = useTranslations();
   const [plans, setPlans] = useState<Plan[]>([]);
   const [loading, setLoading] = useState(true);
   const [billingCycle, setBillingCycle] = useState<'monthly' | 'yearly'>('monthly');
@@ -56,37 +58,37 @@ export default function PricingPage() {
   const getFeaturesList = (plan: Plan) => {
     const features = [];
     features.push({
-      name: plan.isUnlimited ? 'Unlimited invoices' : `Up to ${plan.invoiceLimit} invoices/month`,
+      name: plan.isUnlimited ? t('pricing.features.unlimited') : `${plan.invoiceLimit} ${t('pricing.features.weightedInvoices')}`,
       included: true,
     });
-    features.push({ name: 'USDC invoices on Solana', included: true });
-    features.push({ name: 'Pay subscription with SOL', included: plan.features.sol });
-    features.push({ name: 'Custom branding', included: plan.features.customBranding });
-    features.push({ name: 'Auto payment confirmation', included: plan.features.autoConfirmation });
-    features.push({ name: 'Email notifications', included: plan.features.emailNotifications });
-    features.push({ name: 'CSV export', included: plan.features.csvExport });
-    features.push({ name: 'Multi-wallet support', included: plan.features.multiWallet });
-    features.push({ name: 'Webhooks & API', included: plan.features.webhooksApi });
-    features.push({ name: 'Invoice metadata', included: plan.features.invoiceMetadata });
-    features.push({ name: 'Advanced analytics', included: plan.features.advancedAnalytics });
-    features.push({ name: 'Multi-user access', included: plan.features.multiUser });
-    features.push({ name: 'Multiple organizations', included: plan.features.multiOrg });
-    features.push({ name: 'Team roles & permissions', included: plan.features.teamRoles });
-    features.push({ name: 'Auto reminders', included: plan.features.autoReminders });
-    features.push({ name: 'SLA guarantee', included: plan.features.sla });
-    features.push({ name: 'Custom integrations', included: plan.features.customIntegrations });
+    features.push({ name: t('pricing.features.usdcInvoices'), included: true });
+    features.push({ name: t('pricing.features.solSubscription'), included: plan.features.sol });
+    features.push({ name: t('pricing.features.customBranding'), included: plan.features.customBranding });
+    features.push({ name: t('pricing.features.autoConfirmation'), included: plan.features.autoConfirmation });
+    features.push({ name: t('pricing.features.emailNotifications'), included: plan.features.emailNotifications });
+    features.push({ name: t('pricing.features.csvExport'), included: plan.features.csvExport });
+    features.push({ name: t('pricing.features.multiWallet'), included: plan.features.multiWallet });
+    features.push({ name: t('pricing.features.webhooksApi'), included: plan.features.webhooksApi });
+    features.push({ name: t('pricing.features.invoiceMetadata'), included: plan.features.invoiceMetadata });
+    features.push({ name: t('pricing.features.advancedAnalytics'), included: plan.features.advancedAnalytics });
+    features.push({ name: t('pricing.features.multiUser'), included: plan.features.multiUser });
+    features.push({ name: t('pricing.features.multiOrg'), included: plan.features.multiOrg });
+    features.push({ name: t('pricing.features.teamRoles'), included: plan.features.teamRoles });
+    features.push({ name: t('pricing.features.autoReminders'), included: plan.features.autoReminders });
+    features.push({ name: t('pricing.features.slaGuarantee'), included: plan.features.sla });
+    features.push({ name: t('pricing.features.customIntegrations'), included: plan.features.customIntegrations });
     return features;
   };
 
   const getSupportLabel = (level: string) => {
     const labels: Record<string, string> = {
-      community: 'Community support',
-      email: 'Email support',
-      priority: 'Priority support',
-      dedicated: 'Dedicated support',
-      account_manager: 'Account manager',
+      community: t('pricing.support.community'),
+      email: t('pricing.support.email'),
+      priority: t('pricing.support.priority'),
+      dedicated: t('pricing.support.dedicated'),
+      account_manager: t('pricing.support.accountManager'),
     };
-    return labels[level] || 'Support';
+    return labels[level] || t('pricing.support.community');
   };
 
   return (
@@ -96,15 +98,15 @@ export default function PricingPage() {
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex justify-between items-center h-16">
             <Link href="/" className="text-xl font-bold text-gray-900">
-              Brelio
+              {t('common.appName')}
             </Link>
             <div className="flex items-center gap-4">
               <LanguageSwitcher />
               <Link href="/login">
-                <Button variant="ghost">Sign In</Button>
+                <Button variant="ghost">{t('nav.signIn')}</Button>
               </Link>
               <Link href="/register">
-                <Button>Get Started</Button>
+                <Button>{t('nav.getStarted')}</Button>
               </Link>
             </div>
           </div>
@@ -116,10 +118,10 @@ export default function PricingPage() {
         <section className="py-16 sm:py-20">
           <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
             <h1 className="text-4xl sm:text-5xl font-bold text-gray-900 mb-4">
-              Simple pricing. Pay in USDC.
+              {t('pricing.title')}
             </h1>
             <p className="text-xl text-gray-600 mb-8 max-w-2xl mx-auto">
-              No payment fees. No percentage cuts. Just a flat subscription.
+              {t('pricing.subtitle')}
             </p>
 
             {/* Billing Toggle */}
@@ -132,7 +134,7 @@ export default function PricingPage() {
                     : 'bg-gray-100 text-gray-600 hover:bg-gray-200'
                 }`}
               >
-                Monthly
+                {t('pricing.monthly')}
               </button>
               <button
                 onClick={() => setBillingCycle('yearly')}
@@ -142,8 +144,8 @@ export default function PricingPage() {
                     : 'bg-gray-100 text-gray-600 hover:bg-gray-200'
                 }`}
               >
-                Yearly
-                <Badge className="ml-2 bg-green-100 text-green-800">Save 2 months</Badge>
+                {t('pricing.yearly')}
+                <Badge className="ml-2 bg-green-100 text-green-800">{t('pricing.saveTwoMonths')}</Badge>
               </button>
             </div>
           </div>
@@ -186,7 +188,7 @@ export default function PricingPage() {
                         <div className="absolute -top-3 left-1/2 transform -translate-x-1/2">
                           <Badge className="bg-purple-600 text-white px-3 py-1">
                             <Zap className="w-3 h-3 mr-1" />
-                            Most Popular
+                            {t('pricing.mostPopular')}
                           </Badge>
                         </div>
                       )}
@@ -202,7 +204,7 @@ export default function PricingPage() {
                           )}
                         </CardTitle>
                         <CardDescription className="text-sm">
-                          {plan.isCustom ? 'Contact sales for pricing' : billingCycle === 'yearly' ? 'per year' : 'per month'}
+                          {plan.isCustom ? t('pricing.contactSales') : billingCycle === 'yearly' ? t('pricing.perYear') : t('pricing.perMonth')}
                         </CardDescription>
                       </CardHeader>
                       <CardContent className="flex-1 pt-6">
@@ -228,7 +230,7 @@ export default function PricingPage() {
                       <CardFooter>
                         <Link href={plan.isCustom ? '/contact' : '/register'} className="w-full">
                           <Button className="w-full" variant={isPopular ? 'default' : 'outline'}>
-                            {plan.isCustom ? 'Contact Sales' : 'Get Started'}
+                            {plan.isCustom ? t('pricing.contactSales') : t('pricing.getStarted')}
                           </Button>
                         </Link>
                       </CardFooter>
@@ -243,9 +245,9 @@ export default function PricingPage() {
         {/* Feature Comparison Table */}
         <section className="py-20 bg-gray-50">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <h2 className="text-3xl font-bold text-center mb-4">Compare Plans</h2>
+            <h2 className="text-3xl font-bold text-center mb-4">{t('pricing.comparePlans')}</h2>
             <p className="text-gray-600 text-center mb-12 max-w-2xl mx-auto">
-              See all features side by side to find the perfect plan for your business.
+              {t('pricing.compareSubtitle')}
             </p>
             <PlanComparisonTable plans={plans} />
           </div>
@@ -254,48 +256,48 @@ export default function PricingPage() {
         {/* FAQ Section */}
         <section className="py-20">
           <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
-            <h2 className="text-3xl font-bold text-center mb-12">Frequently Asked Questions</h2>
+            <h2 className="text-3xl font-bold text-center mb-12">{t('pricing.faq.title')}</h2>
             <div className="space-y-6">
               <div className="bg-white p-6 rounded-xl shadow-sm">
-                <h3 className="font-semibold text-lg mb-2">Do you take a cut of my payments?</h3>
+                <h3 className="font-semibold text-lg mb-2">{t('pricing.faq.q1')}</h3>
                 <p className="text-gray-600">
-                  No. We charge a flat subscription fee. Your payments go directly to your wallet - we never touch them.
+                  {t('pricing.faq.a1')}
                 </p>
               </div>
               <div className="bg-white p-6 rounded-xl shadow-sm">
-                <h3 className="font-semibold text-lg mb-2">What currencies can I accept for invoices?</h3>
+                <h3 className="font-semibold text-lg mb-2">{t('pricing.faq.q2')}</h3>
                 <p className="text-gray-600">
-                  All invoices are issued in USDC on the Solana network. This ensures stable pricing, predictable accounting, and eliminates volatility for your business.
+                  {t('pricing.faq.a2')}
                 </p>
               </div>
               <div className="bg-white p-6 rounded-xl shadow-sm">
-                <h3 className="font-semibold text-lg mb-2">Can I pay my subscription in SOL?</h3>
+                <h3 className="font-semibold text-lg mb-2">{t('pricing.faq.q3')}</h3>
                 <p className="text-gray-600">
-                  Yes, on Basic plan and above. SOL payments are converted to USDC internally. Note that SOL is only for subscription payments - all invoices remain USDC.
+                  {t('pricing.faq.a3')}
                 </p>
               </div>
               <div className="bg-white p-6 rounded-xl shadow-sm">
-                <h3 className="font-semibold text-lg mb-2">Why USDC only for invoices?</h3>
+                <h3 className="font-semibold text-lg mb-2">{t('pricing.faq.q4')}</h3>
                 <p className="text-gray-600">
-                  USDC provides stable pricing and predictable accounting. Your clients pay exactly what you invoice, with no volatility or FX issues. This makes bookkeeping and reporting simple.
+                  {t('pricing.faq.a4')}
                 </p>
               </div>
               <div className="bg-white p-6 rounded-xl shadow-sm">
-                <h3 className="font-semibold text-lg mb-2">What happens if I exceed my invoice limit?</h3>
+                <h3 className="font-semibold text-lg mb-2">{t('pricing.faq.q5')}</h3>
                 <p className="text-gray-600">
-                  We&apos;ll notify you and suggest upgrading. We won&apos;t cut you off mid-month - you can continue using the service until the billing cycle ends.
+                  {t('pricing.faq.a5')}
                 </p>
               </div>
               <div className="bg-white p-6 rounded-xl shadow-sm">
-                <h3 className="font-semibold text-lg mb-2">Can I cancel anytime?</h3>
+                <h3 className="font-semibold text-lg mb-2">{t('pricing.faq.q6')}</h3>
                 <p className="text-gray-600">
-                  Yes. You can cancel your subscription at any time. You&apos;ll continue to have access until the end of your current billing period.
+                  {t('pricing.faq.a6')}
                 </p>
               </div>
               <div className="bg-white p-6 rounded-xl shadow-sm">
-                <h3 className="font-semibold text-lg mb-2">Is there a free trial?</h3>
+                <h3 className="font-semibold text-lg mb-2">{t('pricing.faq.q7')}</h3>
                 <p className="text-gray-600">
-                  We offer a free tier with up to 10 invoices per month. This allows you to test the platform before committing to a paid plan.
+                  {t('pricing.faq.a7')}
                 </p>
               </div>
             </div>
@@ -306,14 +308,14 @@ export default function PricingPage() {
         <section className="py-20 bg-blue-600">
           <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
             <h2 className="text-3xl font-bold text-white mb-4">
-              Ready to get paid in USDC?
+              {t('pricing.cta.title')}
             </h2>
             <p className="text-blue-100 mb-8">
-              Start invoicing in minutes. No credit card required.
+              {t('pricing.cta.subtitle')}
             </p>
             <Link href="/register">
               <Button size="lg" variant="secondary">
-                Start Invoicing Free
+                {t('pricing.cta.button')}
               </Button>
             </Link>
           </div>
@@ -325,12 +327,12 @@ export default function PricingPage() {
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col md:flex-row justify-between items-center gap-4">
             <p className="text-gray-600 text-sm">
-              &copy; 2024 Brelio. All rights reserved.
+              {t('landing.footer.copyright')}
             </p>
             <div className="flex gap-6 text-sm text-gray-600">
-              <a href="#" className="hover:text-gray-900">Privacy</a>
-              <a href="#" className="hover:text-gray-900">Terms</a>
-              <a href="#" className="hover:text-gray-900">Contact</a>
+              <a href="#" className="hover:text-gray-900">{t('landing.footer.privacy')}</a>
+              <a href="#" className="hover:text-gray-900">{t('landing.footer.terms')}</a>
+              <a href="#" className="hover:text-gray-900">{t('landing.footer.contact')}</a>
             </div>
           </div>
         </div>

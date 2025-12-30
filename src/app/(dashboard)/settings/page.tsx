@@ -1,6 +1,7 @@
 'use client';
 
 import { useAuthStore } from '@/lib/auth-store';
+import { useTranslations } from 'next-intl';
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
 import { Separator } from '@/components/ui/separator';
@@ -11,6 +12,7 @@ import { ArrowRight, Wallet, CreditCard, Key, Webhook } from 'lucide-react';
 
 export default function SettingsPage() {
   const { user } = useAuthStore();
+  const t = useTranslations();
 
   const getPlanBadgeColor = (plan: string) => {
     const colors: Record<string, string> = {
@@ -26,37 +28,37 @@ export default function SettingsPage() {
 
   return (
     <div className="space-y-6">
-      <h1 className="text-2xl font-bold">Settings</h1>
+      <h1 className="text-2xl font-bold">{t('settings.title')}</h1>
 
       <Card>
         <CardHeader>
-          <CardTitle>Account Information</CardTitle>
+          <CardTitle>{t('settings.account.title')}</CardTitle>
         </CardHeader>
         <CardContent className="space-y-4">
           <div className="flex justify-between">
-            <span className="text-gray-500">Email</span>
+            <span className="text-gray-500">{t('settings.account.email')}</span>
             <span>{user?.email}</span>
           </div>
           <Separator />
           <div className="flex justify-between">
-            <span className="text-gray-500">Company Name</span>
+            <span className="text-gray-500">{t('settings.account.companyName')}</span>
             <span>{user?.companyName || '-'}</span>
           </div>
           <Separator />
           <div className="flex justify-between">
-            <span className="text-gray-500">Country</span>
+            <span className="text-gray-500">{t('settings.account.country')}</span>
             <span>{user?.country || '-'}</span>
           </div>
           <Separator />
           <div className="flex justify-between items-center">
-            <span className="text-gray-500">Subscription Plan</span>
+            <span className="text-gray-500">{t('settings.account.subscription')}</span>
             <div className="flex items-center gap-2">
               <Badge className={getPlanBadgeColor(user?.subscriptionPlan || 'free')}>
                 {user?.subscriptionPlan || 'Free'}
               </Badge>
               <Link href="/settings/subscription">
                 <Button variant="ghost" size="sm" className="h-6 px-2 text-xs">
-                  Manage
+                  {t('subscription.changePlan')}
                   <ArrowRight className="w-3 h-3 ml-1" />
                 </Button>
               </Link>
@@ -64,7 +66,7 @@ export default function SettingsPage() {
           </div>
           <Separator />
           <div className="flex justify-between">
-            <span className="text-gray-500">Member Since</span>
+            <span className="text-gray-500">{t('settings.account.memberSince')}</span>
             <span>
               {user?.createdAt
                 ? format(new Date(user.createdAt), 'MMMM d, yyyy')
@@ -76,41 +78,41 @@ export default function SettingsPage() {
 
       <Card>
         <CardHeader>
-          <CardTitle>Quick Links</CardTitle>
-          <CardDescription>Manage your account settings</CardDescription>
+          <CardTitle>{t('settings.quickLinks.title')}</CardTitle>
+          <CardDescription>{t('settings.quickLinks.title')}</CardDescription>
         </CardHeader>
         <CardContent className="space-y-2">
           <Link href="/settings/wallets">
             <Button variant="outline" className="w-full justify-start">
               <Wallet className="w-4 h-4 mr-2" />
-              Manage Wallets
+              {t('settings.quickLinks.manageWallets')}
               <ArrowRight className="w-4 h-4 ml-auto" />
             </Button>
           </Link>
           <Link href="/settings/subscription">
             <Button variant="outline" className="w-full justify-start">
               <CreditCard className="w-4 h-4 mr-2" />
-              Subscription & Billing
+              {t('subscription.title')}
               <ArrowRight className="w-4 h-4 ml-auto" />
             </Button>
           </Link>
           <Link href="/settings/api-keys">
             <Button variant="outline" className="w-full justify-start">
               <Key className="w-4 h-4 mr-2" />
-              API Keys
+              {t('apiKeys.title')}
               <ArrowRight className="w-4 h-4 ml-auto" />
             </Button>
           </Link>
           <Link href="/settings/webhooks">
             <Button variant="outline" className="w-full justify-start">
               <Webhook className="w-4 h-4 mr-2" />
-              Webhooks
+              {t('webhooks.title')}
               <ArrowRight className="w-4 h-4 ml-auto" />
             </Button>
           </Link>
           <Link href="/pricing">
             <Button variant="outline" className="w-full justify-start">
-              View All Plans
+              {t('subscription.viewPlans')}
               <ArrowRight className="w-4 h-4 ml-auto" />
             </Button>
           </Link>
@@ -119,18 +121,17 @@ export default function SettingsPage() {
 
       <Card>
         <CardHeader>
-          <CardTitle>About Brelio</CardTitle>
+          <CardTitle>{t('settings.about.title')}</CardTitle>
         </CardHeader>
         <CardContent className="text-sm text-gray-600 space-y-2">
           <p>
-            Brelio is a non-custodial invoicing platform for receiving USDC
-            payments on Solana.
+            {t('settings.about.description')}
           </p>
           <p>
-            <strong>Version:</strong> 1.0.0
+            <strong>{t('settings.about.version')}:</strong> 1.0.0
           </p>
           <p>
-            <strong>Support:</strong> support@brelio.io
+            <strong>{t('settings.about.support')}:</strong> support@brelio.io
           </p>
         </CardContent>
       </Card>

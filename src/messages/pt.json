@@ -31,7 +31,7 @@
     "hero": {
       "title": "Receba pagamentos em USDC",
       "titleHighlight": "Em qualquer lugar do mundo",
-      "description": "Faturamento não-custodial para freelancers e empresas. Envie faturas, receba pagamentos USDC na Solana e evite dores de cabeça bancárias.",
+      "description": "Faturamento não-custodial para freelancers e empresas. Envie faturas, receba pagamentos USDC instantaneamente e evite dores de cabeça bancárias.",
       "cta": "Criar conta grátis",
       "learnMore": "Saiba mais"
     },
@@ -43,7 +43,7 @@
       },
       "instant": {
         "title": "Pagamentos instantâneos",
-        "description": "Sem esperar dias por transferências bancárias. Pagamentos USDC são liquidados em segundos na Solana."
+        "description": "Sem esperar dias por transferências bancárias. Pagamentos USDC são liquidados em segundos."
       },
       "global": {
         "title": "Acesso global",
@@ -54,7 +54,7 @@
       "title": "Como funciona",
       "step1": {
         "title": "Adicione sua carteira",
-        "description": "Conecte o endereço da sua carteira Solana"
+        "description": "Conecte sua carteira de dólares digitais"
       },
       "step2": {
         "title": "Crie uma fatura",
@@ -200,14 +200,14 @@
     "add": "Adicionar carteira",
     "your": "Suas carteiras",
     "empty": "Nenhuma carteira adicionada",
-    "emptyDescription": "Adicione uma carteira Solana para começar a receber pagamentos",
+    "emptyDescription": "Adicione uma carteira de dólares digitais para começar a receber pagamentos",
     "primary": "Principal",
     "setPrimary": "Definir como principal",
     "dialog": {
-      "title": "Adicionar carteira Solana",
+      "title": "Adicionar Carteira de Dólares Digitais",
       "address": "Endereço da carteira",
-      "addressPlaceholder": "Digite o endereço da sua carteira Solana",
-      "addressHint": "Deve ser um endereço Solana válido que suporte USDC",
+      "addressPlaceholder": "Digite o endereço da sua carteira",
+      "addressHint": "Deve ser um endereço válido que suporte USDC",
       "label": "Rótulo (opcional)",
       "labelPlaceholder": "ex., Carteira principal",
       "submit": "Adicionar carteira",
@@ -217,10 +217,10 @@
       "title": "Informações importantes",
       "nonCustodial": "Não-custodial:",
       "nonCustodialDesc": "Brelio nunca retém seus fundos. Todos os pagamentos vão diretamente para sua carteira.",
-      "usdc": "USDC na Solana:",
-      "usdcDesc": "Apenas pagamentos USDC na blockchain Solana são suportados.",
+      "usdc": "USDC (Dólares Digitais):",
+      "usdcDesc": "Apenas pagamentos USDC são suportados.",
       "validation": "Validação de endereço:",
-      "validationDesc": "Certifique-se de que sua carteira suporta USDC (token SPL) antes de adicioná-la."
+      "validationDesc": "Certifique-se de que sua carteira suporta USDC antes de adicioná-la."
     }
   },
   "settings": {
@@ -239,7 +239,7 @@
     },
     "about": {
       "title": "Sobre Brelio",
-      "description": "Brelio é uma plataforma de faturamento não-custodial para receber pagamentos USDC na Solana.",
+      "description": "Brelio é uma plataforma de faturamento não-custodial para receber pagamentos USDC.",
       "version": "Versão",
       "support": "Suporte"
     }
@@ -257,14 +257,14 @@
     "expired": "Expirada",
     "instructions": {
       "title": "Como pagar",
-      "step1": "Abra seu aplicativo de carteira Solana",
+      "step1": "Abra seu aplicativo de carteira de dólares digitais",
       "step2": "Escaneie o código QR ou copie o endereço abaixo",
       "step3": "Envie o valor exato mostrado em USDC"
     },
     "walletAddress": "Endereço da carteira",
     "important": {
       "title": "Importante",
-      "network": "Envie apenas USDC na rede Solana",
+      "network": "Envie apenas USDC (dólares digitais)",
       "amount": "Envie o valor exato mostrado acima",
       "time": "O pagamento deve ser recebido antes do vencimento"
     },
@@ -275,5 +275,108 @@
   "language": {
     "title": "Idioma",
     "select": "Selecionar idioma"
+  },
+  "currency": {
+    "invoiceCurrency": "USDC",
+    "network": "Liquidação Instantânea",
+    "allInvoicesUsdc": "Todas as faturas são emitidas em USDC",
+    "stablePricing": "Preços estáveis, contabilidade previsível, sem volatilidade",
+    "solSubscription": "Você pode pagar a assinatura com SOL, mas as faturas são sempre em USDC",
+    "whyUsdc": "USDC garante preços estáveis e contabilidade previsível para empresas"
+  },
+  "pricing": {
+    "title": "Preços simples. Pague em USDC.",
+    "subtitle": "Sem taxas de pagamento. Sem cortes percentuais. Apenas uma assinatura fixa.",
+    "monthly": "Mensal",
+    "yearly": "Anual",
+    "saveTwoMonths": "Economize 2 meses",
+    "perMonth": "/mês",
+    "perYear": "/ano",
+    "getStarted": "Começar",
+    "contactSales": "Contatar vendas",
+    "mostPopular": "Mais popular",
+    "comparePlans": "Comparar planos",
+    "compareSubtitle": "Veja todos os recursos lado a lado para encontrar o plano perfeito para o seu negócio.",
+    "features": {
+      "weightedInvoices": "Faturas mensais",
+      "unlimited": "Ilimitado",
+      "usdcInvoices": "Faturas USDC (dólares digitais)",
+      "solSubscription": "Pagar assinatura com SOL",
+      "customBranding": "Branding personalizado",
+      "autoConfirmation": "Confirmação automática de pagamento",
+      "emailNotifications": "Notificações por e-mail",
+      "csvExport": "Exportação CSV",
+      "multiWallet": "Suporte multi-carteira",
+      "webhooksApi": "Webhooks & API",
+      "invoiceMetadata": "Metadados de fatura",
+      "advancedAnalytics": "Análises avançadas",
+      "multiUser": "Acesso multi-usuário",
+      "multiOrg": "Múltiplas organizações",
+      "teamRoles": "Funções e permissões da equipe",
+      "autoReminders": "Lembretes automáticos",
+      "slaGuarantee": "Garantia SLA",
+      "customIntegrations": "Integrações personalizadas",
+      "dedicatedSupport": "Suporte dedicado"
+    },
+    "support": {
+      "community": "Suporte da comunidade",
+      "email": "Suporte por e-mail",
+      "priority": "Suporte prioritário",
+      "dedicated": "Suporte dedicado",
+      "accountManager": "Gerente de conta"
+    },
+    "faq": {
+      "title": "Perguntas frequentes",
+      "q1": "Vocês ficam com uma parte dos meus pagamentos?",
+      "a1": "Não. Cobramos uma taxa de assinatura fixa. Seus pagamentos vão diretamente para sua carteira - nunca os tocamos.",
+      "q2": "Quais moedas posso aceitar para faturas?",
+      "a2": "Todas as faturas são emitidas em USDC. Isso garante preços estáveis, contabilidade previsível e elimina a volatilidade para o seu negócio.",
+      "q3": "Posso pagar minha assinatura em SOL?",
+      "a3": "Sim, no plano Basic e superiores. Pagamentos em SOL são convertidos internamente para USDC. Note que SOL é apenas para pagamentos de assinatura - todas as faturas permanecem em USDC.",
+      "q4": "Por que apenas USDC para faturas?",
+      "a4": "USDC fornece preços estáveis e contabilidade previsível. Seus clientes pagam exatamente o que você fatura, sem volatilidade ou problemas de câmbio.",
+      "q5": "O que acontece se eu exceder meu limite de faturas?",
+      "a5": "Iremos notificá-lo e sugerir um upgrade. Não cortaremos seu serviço no meio do mês.",
+      "q6": "Posso cancelar a qualquer momento?",
+      "a6": "Sim. Você pode cancelar sua assinatura a qualquer momento. Você continuará tendo acesso até o final do período de faturamento atual.",
+      "q7": "Existe um período de teste gratuito?",
+      "a7": "Oferecemos um nível gratuito com até 10 faturas por mês. Isso permite que você teste a plataforma antes de se comprometer com um plano pago."
+    },
+    "cta": {
+      "title": "Pronto para receber pagamentos em USDC?",
+      "subtitle": "Comece a faturar em minutos. Não é necessário cartão de crédito.",
+      "button": "Comece a faturar grátis"
+    }
+  },
+  "subscription": {
+    "title": "Assinatura e faturamento",
+    "currentPlan": "Plano atual",
+    "billingCycle": "Ciclo de faturamento",
+    "nextBilling": "Próxima data de faturamento",
+    "usage": "Uso este mês",
+    "invoicesUsed": "faturas usadas",
+    "of": "de",
+    "unlimited": "ilimitado",
+    "upgrade": "Fazer upgrade do plano",
+    "downgrade": "Fazer downgrade do plano",
+    "cancel": "Cancelar assinatura",
+    "cancelConfirm": "Tem certeza de que deseja cancelar sua assinatura?",
+    "cancelled": "Assinatura cancelada",
+    "reactivate": "Reativar assinatura",
+    "changePlan": "Alterar plano",
+    "viewPlans": "Ver todos os planos",
+    "status": {
+      "active": "Ativa",
+      "cancelled": "Cancelada",
+      "expired": "Expirada",
+      "pastDue": "Atrasada",
+      "trialing": "Teste"
+    }
+  },
+  "apiKeys": {
+    "title": "Chaves API"
+  },
+  "webhooks": {
+    "title": "Webhooks"
   }
 }

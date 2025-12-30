@@ -31,7 +31,7 @@
     "hero": {
       "title": "USDC로 결제 받기",
       "titleHighlight": "전 세계 어디서나",
-      "description": "프리랜서와 기업을 위한 비수탁 인보이스 시스템. 인보이스를 보내고, Solana에서 USDC 결제를 받고, 은행 번거로움을 피하세요.",
+      "description": "프리랜서와 기업을 위한 비수탁 인보이스 시스템. 인보이스를 보내고, USDC 결제를 즉시 받고, 은행 번거로움을 피하세요.",
       "cta": "무료 계정 만들기",
       "learnMore": "더 알아보기"
     },
@@ -43,7 +43,7 @@
       },
       "instant": {
         "title": "즉시 결제",
-        "description": "은행 송금을 며칠씩 기다릴 필요가 없습니다. USDC 결제는 Solana에서 몇 초 만에 정산됩니다."
+        "description": "은행 송금을 며칠씩 기다릴 필요가 없습니다. USDC 결제는 몇 초 만에 정산됩니다."
       },
       "global": {
         "title": "글로벌 접근",
@@ -54,7 +54,7 @@
       "title": "작동 방식",
       "step1": {
         "title": "지갑 추가",
-        "description": "Solana 지갑 주소 연결"
+        "description": "디지털 달러 지갑 연결"
       },
       "step2": {
         "title": "인보이스 생성",
@@ -200,14 +200,14 @@
     "add": "지갑 추가",
     "your": "내 지갑",
     "empty": "추가된 지갑이 없습니다",
-    "emptyDescription": "결제를 받으려면 Solana 지갑을 추가하세요",
+    "emptyDescription": "결제를 받으려면 디지털 달러 지갑을 추가하세요",
     "primary": "기본",
     "setPrimary": "기본으로 설정",
     "dialog": {
-      "title": "Solana 지갑 추가",
+      "title": "디지털 달러 지갑 추가",
       "address": "지갑 주소",
-      "addressPlaceholder": "Solana 지갑 주소 입력",
-      "addressHint": "USDC를 지원하는 유효한 Solana 주소여야 합니다",
+      "addressPlaceholder": "지갑 주소 입력",
+      "addressHint": "USDC를 지원하는 유효한 주소여야 합니다",
       "label": "라벨 (선택)",
       "labelPlaceholder": "예: 메인 지갑",
       "submit": "지갑 추가",
@@ -217,10 +217,10 @@
       "title": "중요 정보",
       "nonCustodial": "비수탁:",
       "nonCustodialDesc": "Brelio는 귀하의 자금을 보관하지 않습니다. 모든 결제는 직접 귀하의 지갑으로 들어갑니다.",
-      "usdc": "Solana의 USDC:",
-      "usdcDesc": "Solana 블록체인의 USDC 결제만 지원됩니다.",
+      "usdc": "USDC (디지털 달러):",
+      "usdcDesc": "USDC 결제만 지원됩니다.",
       "validation": "주소 검증:",
-      "validationDesc": "추가하기 전에 지갑이 USDC(SPL 토큰)를 지원하는지 확인하세요."
+      "validationDesc": "추가하기 전에 지갑이 USDC를 지원하는지 확인하세요."
     }
   },
   "settings": {
@@ -239,7 +239,7 @@
     },
     "about": {
       "title": "Brelio 소개",
-      "description": "Brelio는 Solana에서 USDC 결제를 받기 위한 비수탁 인보이스 플랫폼입니다.",
+      "description": "Brelio는 USDC 결제를 받기 위한 비수탁 인보이스 플랫폼입니다.",
       "version": "버전",
       "support": "지원"
     }
@@ -257,14 +257,14 @@
     "expired": "만료됨",
     "instructions": {
       "title": "결제 방법",
-      "step1": "Solana 지갑 앱 열기",
+      "step1": "디지털 달러 지갑 앱 열기",
       "step2": "QR 코드를 스캔하거나 아래 주소 복사",
       "step3": "표시된 정확한 금액을 USDC로 전송"
     },
     "walletAddress": "지갑 주소",
     "important": {
       "title": "중요",
-      "network": "Solana 네트워크에서만 USDC 전송",
+      "network": "USDC만 전송 (디지털 달러)",
       "amount": "위에 표시된 정확한 금액 전송",
       "time": "만료 전에 결제가 수신되어야 합니다"
     },
@@ -275,5 +275,108 @@
   "language": {
     "title": "언어",
     "select": "언어 선택"
+  },
+  "currency": {
+    "invoiceCurrency": "USDC",
+    "network": "즉시 정산",
+    "allInvoicesUsdc": "모든 인보이스는 USDC로 발행됩니다",
+    "stablePricing": "안정적인 가격, 예측 가능한 회계, 변동성 없음",
+    "solSubscription": "구독료는 SOL로 결제할 수 있지만, 인보이스는 항상 USDC입니다",
+    "whyUsdc": "USDC는 기업을 위한 안정적인 가격과 예측 가능한 회계를 보장합니다"
+  },
+  "pricing": {
+    "title": "간단한 가격 정책. USDC로 결제.",
+    "subtitle": "결제 수수료 없음. 퍼센트 수수료 없음. 고정 구독료만.",
+    "monthly": "월간",
+    "yearly": "연간",
+    "saveTwoMonths": "2개월 절약",
+    "perMonth": "/월",
+    "perYear": "/년",
+    "getStarted": "시작하기",
+    "contactSales": "영업팀 문의",
+    "mostPopular": "가장 인기",
+    "comparePlans": "플랜 비교",
+    "compareSubtitle": "모든 기능을 비교하여 비즈니스에 완벽한 플랜을 찾으세요.",
+    "features": {
+      "weightedInvoices": "월간 인보이스",
+      "unlimited": "무제한",
+      "usdcInvoices": "USDC 인보이스 (디지털 달러)",
+      "solSubscription": "SOL로 구독료 결제",
+      "customBranding": "커스텀 브랜딩",
+      "autoConfirmation": "자동 결제 확인",
+      "emailNotifications": "이메일 알림",
+      "csvExport": "CSV 내보내기",
+      "multiWallet": "멀티월렛 지원",
+      "webhooksApi": "Webhooks & API",
+      "invoiceMetadata": "인보이스 메타데이터",
+      "advancedAnalytics": "고급 분석",
+      "multiUser": "다중 사용자 액세스",
+      "multiOrg": "다중 조직",
+      "teamRoles": "팀 역할 및 권한",
+      "autoReminders": "자동 리마인더",
+      "slaGuarantee": "SLA 보장",
+      "customIntegrations": "커스텀 통합",
+      "dedicatedSupport": "전담 지원"
+    },
+    "support": {
+      "community": "커뮤니티 지원",
+      "email": "이메일 지원",
+      "priority": "우선 지원",
+      "dedicated": "전담 지원",
+      "accountManager": "어카운트 매니저"
+    },
+    "faq": {
+      "title": "자주 묻는 질문",
+      "q1": "결제에서 수수료를 가져가나요?",
+      "a1": "아니요. 고정 구독료만 청구합니다. 결제는 귀하의 지갑으로 직접 들어갑니다 - 저희가 만지지 않습니다.",
+      "q2": "인보이스에 어떤 통화를 사용할 수 있나요?",
+      "a2": "모든 인보이스는 USDC로 발행됩니다. 이는 안정적인 가격, 예측 가능한 회계를 보장하고 비즈니스의 변동성을 제거합니다.",
+      "q3": "구독료를 SOL로 결제할 수 있나요?",
+      "a3": "예, Basic 플랜 이상에서 가능합니다. SOL 결제는 내부적으로 USDC로 변환됩니다. SOL은 구독료 결제에만 사용되며 모든 인보이스는 USDC로 유지됩니다.",
+      "q4": "왜 인보이스는 USDC만 사용하나요?",
+      "a4": "USDC는 안정적인 가격과 예측 가능한 회계를 제공합니다. 고객은 청구한 금액을 정확히 결제하며 변동성이나 환율 문제가 없습니다.",
+      "q5": "인보이스 한도를 초과하면 어떻게 되나요?",
+      "a5": "알려드리고 업그레이드를 권장합니다. 월 중에 서비스를 중단하지 않습니다.",
+      "q6": "언제든지 취소할 수 있나요?",
+      "a6": "예. 언제든지 구독을 취소할 수 있습니다. 현재 청구 기간이 끝날 때까지 액세스가 유지됩니다.",
+      "q7": "무료 체험이 있나요?",
+      "a7": "월 10개 인보이스까지 무료 티어를 제공합니다. 유료 플랜을 결정하기 전에 플랫폼을 테스트할 수 있습니다."
+    },
+    "cta": {
+      "title": "USDC로 결제 받을 준비가 되셨나요?",
+      "subtitle": "몇 분 만에 인보이스 발행을 시작하세요. 신용카드 필요 없음.",
+      "button": "무료로 인보이스 발행 시작"
+    }
+  },
+  "subscription": {
+    "title": "구독 및 결제",
+    "currentPlan": "현재 플랜",
+    "billingCycle": "결제 주기",
+    "nextBilling": "다음 결제일",
+    "usage": "이번 달 사용량",
+    "invoicesUsed": "인보이스 사용",
+    "of": "/",
+    "unlimited": "무제한",
+    "upgrade": "플랜 업그레이드",
+    "downgrade": "플랜 다운그레이드",
+    "cancel": "구독 취소",
+    "cancelConfirm": "구독을 취소하시겠습니까?",
+    "cancelled": "구독이 취소되었습니다",
+    "reactivate": "구독 재활성화",
+    "changePlan": "플랜 변경",
+    "viewPlans": "모든 플랜 보기",
+    "status": {
+      "active": "활성",
+      "cancelled": "취소됨",
+      "expired": "만료됨",
+      "pastDue": "연체",
+      "trialing": "체험"
+    }
+  },
+  "apiKeys": {
+    "title": "API 키"
+  },
+  "webhooks": {
+    "title": "웹훅"
   }
 }

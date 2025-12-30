@@ -31,7 +31,7 @@
     "hero": {
       "title": "USDCで支払いを受け取る",
       "titleHighlight": "世界中どこでも",
-      "description": "フリーランサーや企業向けのノンカストディアル請求書作成。請求書を送信し、SolanaでUSDC支払いを受け取り、銀行の煩わしさを避けましょう。",
+      "description": "フリーランサーや企業向けのノンカストディアル請求書作成。請求書を送信し、USDC支払いを即座に受け取り、銀行の煩わしさを避けましょう。",
       "cta": "無料アカウントを作成",
       "learnMore": "詳細を見る"
     },
@@ -43,7 +43,7 @@
       },
       "instant": {
         "title": "即時支払い",
-        "description": "銀行振込で何日も待つ必要はありません。USDCの支払いはSolanaで数秒で決済されます。"
+        "description": "銀行振込で何日も待つ必要はありません。USDCの支払いは数秒で決済されます。"
       },
       "global": {
         "title": "グローバルアクセス",
@@ -54,7 +54,7 @@
       "title": "仕組み",
       "step1": {
         "title": "ウォレットを追加",
-        "description": "Solanaウォレットアドレスを接続"
+        "description": "デジタルドルウォレットを接続"
       },
       "step2": {
         "title": "請求書を作成",
@@ -200,14 +200,14 @@
     "add": "ウォレットを追加",
     "your": "あなたのウォレット",
     "empty": "ウォレットはまだ追加されていません",
-    "emptyDescription": "支払いの受け取りを開始するにはSolanaウォレットを追加してください",
+    "emptyDescription": "支払いの受け取りを開始するにはデジタルドルウォレットを追加してください",
     "primary": "プライマリ",
     "setPrimary": "プライマリに設定",
     "dialog": {
-      "title": "Solanaウォレットを追加",
+      "title": "デジタルドルウォレットを追加",
       "address": "ウォレットアドレス",
-      "addressPlaceholder": "Solanaウォレットアドレスを入力",
-      "addressHint": "USDCをサポートする有効なSolanaアドレスである必要があります",
+      "addressPlaceholder": "ウォレットアドレスを入力",
+      "addressHint": "USDCをサポートする有効なアドレスである必要があります",
       "label": "ラベル（任意）",
       "labelPlaceholder": "例：メインウォレット",
       "submit": "ウォレットを追加",
@@ -217,10 +217,10 @@
       "title": "重要な情報",
       "nonCustodial": "ノンカストディアル：",
       "nonCustodialDesc": "Brelioはあなたの資金を保持しません。すべての支払いは直接あなたのウォレットに入ります。",
-      "usdc": "SolanaのUSDC：",
-      "usdcDesc": "Solanaブロックチェーン上のUSDC支払いのみサポートされています。",
+      "usdc": "USDC（デジタルドル）：",
+      "usdcDesc": "USDC支払いのみサポートされています。",
       "validation": "アドレス検証：",
-      "validationDesc": "追加する前にウォレットがUSDC（SPLトークン）をサポートしていることを確認してください。"
+      "validationDesc": "追加する前にウォレットがUSDCをサポートしていることを確認してください。"
     }
   },
   "settings": {
@@ -239,7 +239,7 @@
     },
     "about": {
       "title": "Brelioについて",
-      "description": "BrelioはSolana上でUSDC支払いを受け取るためのノンカストディアル請求書プラットフォームです。",
+      "description": "BrelioはUSDC支払いを受け取るためのノンカストディアル請求書プラットフォームです。",
       "version": "バージョン",
       "support": "サポート"
     }
@@ -257,14 +257,14 @@
     "expired": "期限切れ",
     "instructions": {
       "title": "支払い方法",
-      "step1": "Solanaウォレットアプリを開く",
+      "step1": "デジタルドルウォレットアプリを開く",
       "step2": "QRコードをスキャンするか、下のアドレスをコピー",
       "step3": "表示された正確な金額をUSDCで送金"
     },
     "walletAddress": "ウォレットアドレス",
     "important": {
       "title": "重要",
-      "network": "SolanaネットワークでのみUSDCを送金してください",
+      "network": "USDCのみ送金してください（デジタルドル）",
       "amount": "上記に表示された正確な金額を送金してください",
       "time": "有効期限前に支払いを受け取る必要があります"
     },
@@ -275,5 +275,108 @@
   "language": {
     "title": "言語",
     "select": "言語を選択"
+  },
+  "currency": {
+    "invoiceCurrency": "USDC",
+    "network": "即時決済",
+    "allInvoicesUsdc": "すべての請求書はUSDCで発行されます",
+    "stablePricing": "安定した価格設定、予測可能な会計、ボラティリティなし",
+    "solSubscription": "サブスクリプションはSOLで支払えますが、請求書は常にUSDCです",
+    "whyUsdc": "USDCは企業に安定した価格設定と予測可能な会計を保証します"
+  },
+  "pricing": {
+    "title": "シンプルな料金体系。USDCで支払い。",
+    "subtitle": "支払い手数料なし。パーセンテージカットなし。固定サブスクリプションのみ。",
+    "monthly": "月額",
+    "yearly": "年額",
+    "saveTwoMonths": "2ヶ月分お得",
+    "perMonth": "/月",
+    "perYear": "/年",
+    "getStarted": "始める",
+    "contactSales": "営業に連絡",
+    "mostPopular": "最も人気",
+    "comparePlans": "プランを比較",
+    "compareSubtitle": "すべての機能を並べて見て、ビジネスに最適なプランを見つけてください。",
+    "features": {
+      "weightedInvoices": "月間請求書",
+      "unlimited": "無制限",
+      "usdcInvoices": "USDC請求書（デジタルドル）",
+      "solSubscription": "SOLでサブスクリプション支払い",
+      "customBranding": "カスタムブランディング",
+      "autoConfirmation": "自動支払い確認",
+      "emailNotifications": "メール通知",
+      "csvExport": "CSVエクスポート",
+      "multiWallet": "マルチウォレット対応",
+      "webhooksApi": "Webhooks & API",
+      "invoiceMetadata": "請求書メタデータ",
+      "advancedAnalytics": "高度な分析",
+      "multiUser": "マルチユーザーアクセス",
+      "multiOrg": "複数組織",
+      "teamRoles": "チームロールと権限",
+      "autoReminders": "自動リマインダー",
+      "slaGuarantee": "SLA保証",
+      "customIntegrations": "カスタム統合",
+      "dedicatedSupport": "専任サポート"
+    },
+    "support": {
+      "community": "コミュニティサポート",
+      "email": "メールサポート",
+      "priority": "優先サポート",
+      "dedicated": "専任サポート",
+      "accountManager": "アカウントマネージャー"
+    },
+    "faq": {
+      "title": "よくある質問",
+      "q1": "支払いから手数料を取りますか？",
+      "a1": "いいえ。固定のサブスクリプション料金のみです。お支払いは直接ウォレットに届きます - 私たちが触れることはありません。",
+      "q2": "請求書にはどの通貨を使えますか？",
+      "a2": "すべての請求書はUSDCで発行されます。これにより、安定した価格設定、予測可能な会計が保証され、ビジネスのボラティリティが排除されます。",
+      "q3": "サブスクリプションをSOLで支払えますか？",
+      "a3": "はい、Basicプラン以上で可能です。SOL支払いは内部でUSDCに変換されます。SOLはサブスクリプション支払いのみで、すべての請求書はUSDCのままです。",
+      "q4": "なぜ請求書はUSDCのみですか？",
+      "a4": "USDCは安定した価格設定と予測可能な会計を提供します。クライアントは請求額を正確に支払い、ボラティリティやFX問題がありません。",
+      "q5": "請求書の上限を超えたらどうなりますか？",
+      "a5": "通知してアップグレードをお勧めします。月の途中でサービスを停止することはありません。",
+      "q6": "いつでもキャンセルできますか？",
+      "a6": "はい。いつでもサブスクリプションをキャンセルできます。現在の請求期間の終わりまでアクセスが続きます。",
+      "q7": "無料トライアルはありますか？",
+      "a7": "月10件までの請求書が無料のプランを提供しています。有料プランに決める前にプラットフォームをテストできます。"
+    },
+    "cta": {
+      "title": "USDCで支払いを受け取る準備はできましたか？",
+      "subtitle": "数分で請求書作成を開始。クレジットカード不要。",
+      "button": "無料で請求書作成を開始"
+    }
+  },
+  "subscription": {
+    "title": "サブスクリプションと請求",
+    "currentPlan": "現在のプラン",
+    "billingCycle": "請求サイクル",
+    "nextBilling": "次回請求日",
+    "usage": "今月の使用状況",
+    "invoicesUsed": "請求書使用",
+    "of": "/",
+    "unlimited": "無制限",
+    "upgrade": "プランをアップグレード",
+    "downgrade": "プランをダウングレード",
+    "cancel": "サブスクリプションをキャンセル",
+    "cancelConfirm": "サブスクリプションをキャンセルしてもよろしいですか？",
+    "cancelled": "サブスクリプションがキャンセルされました",
+    "reactivate": "サブスクリプションを再有効化",
+    "changePlan": "プランを変更",
+    "viewPlans": "すべてのプランを見る",
+    "status": {
+      "active": "アクティブ",
+      "cancelled": "キャンセル済み",
+      "expired": "期限切れ",
+      "pastDue": "支払い遅延",
+      "trialing": "トライアル"
+    }
+  },
+  "apiKeys": {
+    "title": "APIキー"
+  },
+  "webhooks": {
+    "title": "Webhook"
   }
 }

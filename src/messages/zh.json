@@ -31,7 +31,7 @@
     "hero": {
       "title": "接收USDC付款",
       "titleHighlight": "全球无界",
-      "description": "为自由职业者和企业提供非托管发票服务。发送发票，在Solana上接收USDC付款，告别银行烦恼。",
+      "description": "为自由职业者和企业提供非托管发票服务。发送发票，即时接收USDC付款，告别银行烦恼。",
       "cta": "免费创建账户",
       "learnMore": "了解更多"
     },
@@ -43,7 +43,7 @@
       },
       "instant": {
         "title": "即时支付",
-        "description": "无需等待数天的银行转账。USDC支付在Solana上秒级结算。"
+        "description": "无需等待数天的银行转账。USDC支付秒级结算。"
       },
       "global": {
         "title": "全球访问",
@@ -54,7 +54,7 @@
       "title": "工作原理",
       "step1": {
         "title": "添加钱包",
-        "description": "连接您的Solana钱包地址"
+        "description": "连接您的数字美元钱包"
       },
       "step2": {
         "title": "创建发票",
@@ -200,14 +200,14 @@
     "add": "添加钱包",
     "your": "您的钱包",
     "empty": "尚未添加钱包",
-    "emptyDescription": "添加Solana钱包以开始接收付款",
+    "emptyDescription": "添加数字美元钱包以开始接收付款",
     "primary": "主要",
     "setPrimary": "设为主要",
     "dialog": {
-      "title": "添加Solana钱包",
+      "title": "添加数字美元钱包",
       "address": "钱包地址",
-      "addressPlaceholder": "输入您的Solana钱包地址",
-      "addressHint": "必须是支持USDC的有效Solana地址",
+      "addressPlaceholder": "输入您的钱包地址",
+      "addressHint": "必须是支持USDC的有效地址",
       "label": "标签（可选）",
       "labelPlaceholder": "例如：主钱包",
       "submit": "添加钱包",
@@ -217,10 +217,10 @@
       "title": "重要信息",
       "nonCustodial": "非托管：",
       "nonCustodialDesc": "Brelio从不持有您的资金。所有付款直接进入您的钱包。",
-      "usdc": "Solana上的USDC：",
-      "usdcDesc": "仅支持Solana区块链上的USDC支付。",
+      "usdc": "USDC（数字美元）：",
+      "usdcDesc": "仅支持USDC支付。",
       "validation": "地址验证：",
-      "validationDesc": "添加前请确保您的钱包支持USDC（SPL代币）。"
+      "validationDesc": "添加前请确保您的钱包支持USDC。"
     }
   },
   "settings": {
@@ -239,7 +239,7 @@
     },
     "about": {
       "title": "关于Brelio",
-      "description": "Brelio是一个非托管发票平台，用于在Solana上接收USDC付款。",
+      "description": "Brelio是一个非托管发票平台，用于接收USDC付款。",
       "version": "版本",
       "support": "支持"
     }
@@ -257,14 +257,14 @@
     "expired": "已过期",
     "instructions": {
       "title": "如何付款",
-      "step1": "打开您的Solana钱包应用",
+      "step1": "打开您的数字美元钱包应用",
       "step2": "扫描二维码或复制下面的地址",
       "step3": "发送显示的确切USDC金额"
     },
     "walletAddress": "钱包地址",
     "important": {
       "title": "重要",
-      "network": "仅在Solana网络上发送USDC",
+      "network": "仅发送USDC（数字美元）",
       "amount": "发送上面显示的确切金额",
       "time": "必须在到期前收到付款"
     },
@@ -275,5 +275,108 @@
   "language": {
     "title": "语言",
     "select": "选择语言"
+  },
+  "currency": {
+    "invoiceCurrency": "USDC",
+    "network": "即时结算",
+    "allInvoicesUsdc": "所有发票均以USDC发行",
+    "stablePricing": "稳定定价，可预测的会计，无波动性",
+    "solSubscription": "您可以用SOL支付订阅，但发票始终为USDC",
+    "whyUsdc": "USDC为企业确保稳定定价和可预测的会计"
+  },
+  "pricing": {
+    "title": "简单定价。用USDC支付。",
+    "subtitle": "无支付费用。无百分比抽成。只需固定订阅。",
+    "monthly": "月付",
+    "yearly": "年付",
+    "saveTwoMonths": "节省2个月",
+    "perMonth": "/月",
+    "perYear": "/年",
+    "getStarted": "开始使用",
+    "contactSales": "联系销售",
+    "mostPopular": "最受欢迎",
+    "comparePlans": "比较计划",
+    "compareSubtitle": "并排查看所有功能，为您的业务找到完美计划。",
+    "features": {
+      "weightedInvoices": "月度发票",
+      "unlimited": "无限制",
+      "usdcInvoices": "USDC发票（数字美元）",
+      "solSubscription": "用SOL支付订阅",
+      "customBranding": "自定义品牌",
+      "autoConfirmation": "自动付款确认",
+      "emailNotifications": "邮件通知",
+      "csvExport": "CSV导出",
+      "multiWallet": "多钱包支持",
+      "webhooksApi": "Webhooks & API",
+      "invoiceMetadata": "发票元数据",
+      "advancedAnalytics": "高级分析",
+      "multiUser": "多用户访问",
+      "multiOrg": "多组织",
+      "teamRoles": "团队角色和权限",
+      "autoReminders": "自动提醒",
+      "slaGuarantee": "SLA保证",
+      "customIntegrations": "自定义集成",
+      "dedicatedSupport": "专属支持"
+    },
+    "support": {
+      "community": "社区支持",
+      "email": "邮件支持",
+      "priority": "优先支持",
+      "dedicated": "专属支持",
+      "accountManager": "客户经理"
+    },
+    "faq": {
+      "title": "常见问题",
+      "q1": "你们会从我的付款中抽成吗？",
+      "a1": "不会。我们收取固定订阅费。您的付款直接进入您的钱包——我们从不触碰。",
+      "q2": "发票可以接受哪些货币？",
+      "a2": "所有发票均以USDC发行。这确保了稳定定价、可预测的会计，并消除了业务的波动性。",
+      "q3": "我可以用SOL支付订阅吗？",
+      "a3": "可以，在Basic计划及以上。SOL付款会内部转换为USDC。请注意，SOL仅用于订阅付款——所有发票仍为USDC。",
+      "q4": "为什么发票只用USDC？",
+      "a4": "USDC提供稳定定价和可预测的会计。您的客户支付的正是您开具的金额，没有波动或汇率问题。",
+      "q5": "如果我超过发票限额会怎样？",
+      "a5": "我们会通知您并建议升级。我们不会在月中中断您的服务。",
+      "q6": "我可以随时取消吗？",
+      "a6": "可以。您可以随时取消订阅。您将继续访问直到当前计费周期结束。",
+      "q7": "有免费试用吗？",
+      "a7": "我们提供每月最多10张发票的免费层。这让您在承诺付费计划之前测试平台。"
+    },
+    "cta": {
+      "title": "准备好接收USDC付款了吗？",
+      "subtitle": "几分钟内开始开票。无需信用卡。",
+      "button": "免费开始开票"
+    }
+  },
+  "subscription": {
+    "title": "订阅与计费",
+    "currentPlan": "当前计划",
+    "billingCycle": "计费周期",
+    "nextBilling": "下次计费日期",
+    "usage": "本月使用量",
+    "invoicesUsed": "已用发票",
+    "of": "/",
+    "unlimited": "无限制",
+    "upgrade": "升级计划",
+    "downgrade": "降级计划",
+    "cancel": "取消订阅",
+    "cancelConfirm": "您确定要取消订阅吗？",
+    "cancelled": "订阅已取消",
+    "reactivate": "重新激活订阅",
+    "changePlan": "更改计划",
+    "viewPlans": "查看所有计划",
+    "status": {
+      "active": "活跃",
+      "cancelled": "已取消",
+      "expired": "已过期",
+      "pastDue": "逾期",
+      "trialing": "试用"
+    }
+  },
+  "apiKeys": {
+    "title": "API密钥"
+  },
+  "webhooks": {
+    "title": "Webhook"
   }
 }

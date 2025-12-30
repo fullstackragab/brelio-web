@@ -31,7 +31,7 @@
     "hero": {
       "title": "Erhalten Sie USDC-Zahlungen",
       "titleHighlight": "Überall auf der Welt",
-      "description": "Nicht-verwahrende Rechnungsstellung für Freiberufler und Unternehmen. Senden Sie Rechnungen, empfangen Sie USDC-Zahlungen auf Solana und umgehen Sie Bankprobleme.",
+      "description": "Nicht-verwahrende Rechnungsstellung für Freiberufler und Unternehmen. Senden Sie Rechnungen, empfangen Sie USDC-Zahlungen sofort und umgehen Sie Bankprobleme.",
       "cta": "Kostenloses Konto erstellen",
       "learnMore": "Mehr erfahren"
     },
@@ -43,7 +43,7 @@
       },
       "instant": {
         "title": "Sofortzahlungen",
-        "description": "Kein tagelangres Warten auf Banküberweisungen. USDC-Zahlungen werden in Sekunden auf Solana abgewickelt."
+        "description": "Kein tagelangres Warten auf Banküberweisungen. USDC-Zahlungen werden in Sekunden abgewickelt."
       },
       "global": {
         "title": "Globaler Zugang",
@@ -54,7 +54,7 @@
       "title": "So funktioniert es",
       "step1": {
         "title": "Wallet hinzufügen",
-        "description": "Verbinden Sie Ihre Solana-Wallet-Adresse"
+        "description": "Verbinden Sie Ihr Digital-Dollar-Wallet"
       },
       "step2": {
         "title": "Rechnung erstellen",
@@ -200,14 +200,14 @@
     "add": "Wallet hinzufügen",
     "your": "Ihre Wallets",
     "empty": "Noch keine Wallets hinzugefügt",
-    "emptyDescription": "Fügen Sie eine Solana-Wallet hinzu, um Zahlungen zu empfangen",
+    "emptyDescription": "Fügen Sie ein Digital-Dollar-Wallet hinzu, um Zahlungen zu empfangen",
     "primary": "Primär",
     "setPrimary": "Als primär festlegen",
     "dialog": {
-      "title": "Solana-Wallet hinzufügen",
+      "title": "Digital-Dollar-Wallet hinzufügen",
       "address": "Wallet-Adresse",
-      "addressPlaceholder": "Geben Sie Ihre Solana-Wallet-Adresse ein",
-      "addressHint": "Muss eine gültige Solana-Adresse sein, die USDC unterstützt",
+      "addressPlaceholder": "Geben Sie Ihre Wallet-Adresse ein",
+      "addressHint": "Muss eine gültige Wallet-Adresse sein, die USDC unterstützt",
       "label": "Bezeichnung (optional)",
       "labelPlaceholder": "z.B. Haupt-Wallet",
       "submit": "Wallet hinzufügen",
@@ -217,10 +217,10 @@
       "title": "Wichtige Informationen",
       "nonCustodial": "Nicht-verwahrend:",
       "nonCustodialDesc": "Brelio hält Ihre Gelder niemals. Alle Zahlungen gehen direkt in Ihre Wallet.",
-      "usdc": "USDC auf Solana:",
-      "usdcDesc": "Nur USDC-Zahlungen auf der Solana-Blockchain werden unterstützt.",
+      "usdc": "USDC (Digitale Dollar):",
+      "usdcDesc": "Nur USDC-Zahlungen werden unterstützt.",
       "validation": "Adressvalidierung:",
-      "validationDesc": "Stellen Sie sicher, dass Ihre Wallet USDC (SPL-Token) unterstützt, bevor Sie sie hinzufügen."
+      "validationDesc": "Stellen Sie sicher, dass Ihre Wallet USDC unterstützt, bevor Sie sie hinzufügen."
     }
   },
   "settings": {
@@ -239,7 +239,7 @@
     },
     "about": {
       "title": "Über Brelio",
-      "description": "Brelio ist eine nicht-verwahrende Rechnungsplattform für den Empfang von USDC-Zahlungen auf Solana.",
+      "description": "Brelio ist eine nicht-verwahrende Rechnungsplattform für den Empfang von USDC-Zahlungen.",
       "version": "Version",
       "support": "Support"
     }
@@ -257,14 +257,14 @@
     "expired": "Abgelaufen",
     "instructions": {
       "title": "So bezahlen Sie",
-      "step1": "Öffnen Sie Ihre Solana-Wallet-App",
+      "step1": "Öffnen Sie Ihre Digital-Dollar-Wallet-App",
       "step2": "Scannen Sie den QR-Code oder kopieren Sie die Adresse unten",
       "step3": "Senden Sie genau den angezeigten Betrag in USDC"
     },
     "walletAddress": "Wallet-Adresse",
     "important": {
       "title": "Wichtig",
-      "network": "Senden Sie nur USDC im Solana-Netzwerk",
+      "network": "Senden Sie nur USDC (digitale Dollar)",
       "amount": "Senden Sie genau den oben angezeigten Betrag",
       "time": "Zahlung muss vor Ablauf eingehen"
     },
@@ -275,5 +275,108 @@
   "language": {
     "title": "Sprache",
     "select": "Sprache auswählen"
+  },
+  "currency": {
+    "invoiceCurrency": "USDC",
+    "network": "Sofortabwicklung",
+    "allInvoicesUsdc": "Alle Rechnungen werden in USDC ausgestellt",
+    "stablePricing": "Stabile Preise, vorhersehbare Buchhaltung, keine Volatilität",
+    "solSubscription": "Sie können Ihr Abonnement mit SOL bezahlen, aber Rechnungen sind immer in USDC",
+    "whyUsdc": "USDC gewährleistet stabile Preise und vorhersehbare Buchhaltung für Unternehmen"
+  },
+  "pricing": {
+    "title": "Einfache Preise. Zahlen Sie in USDC.",
+    "subtitle": "Keine Zahlungsgebühren. Keine Prozentabzüge. Nur ein Pauschalbeitrag.",
+    "monthly": "Monatlich",
+    "yearly": "Jährlich",
+    "saveTwoMonths": "2 Monate sparen",
+    "perMonth": "pro Monat",
+    "perYear": "pro Jahr",
+    "getStarted": "Loslegen",
+    "contactSales": "Vertrieb kontaktieren",
+    "mostPopular": "Am beliebtesten",
+    "comparePlans": "Pläne vergleichen",
+    "compareSubtitle": "Sehen Sie alle Funktionen nebeneinander, um den perfekten Plan für Ihr Unternehmen zu finden.",
+    "features": {
+      "weightedInvoices": "Monatliche Rechnungen",
+      "unlimited": "Unbegrenzt",
+      "usdcInvoices": "USDC-Rechnungen (digitale Dollar)",
+      "solSubscription": "Abonnement mit SOL bezahlen",
+      "customBranding": "Eigenes Branding",
+      "autoConfirmation": "Automatische Zahlungsbestätigung",
+      "emailNotifications": "E-Mail-Benachrichtigungen",
+      "csvExport": "CSV-Export",
+      "multiWallet": "Multi-Wallet-Unterstützung",
+      "webhooksApi": "Webhooks & API",
+      "invoiceMetadata": "Rechnungsmetadaten",
+      "advancedAnalytics": "Erweiterte Analysen",
+      "multiUser": "Mehrbenutzerzugang",
+      "multiOrg": "Mehrere Organisationen",
+      "teamRoles": "Teamrollen & Berechtigungen",
+      "autoReminders": "Automatische Erinnerungen",
+      "slaGuarantee": "SLA-Garantie",
+      "customIntegrations": "Benutzerdefinierte Integrationen",
+      "dedicatedSupport": "Dedizierter Support"
+    },
+    "support": {
+      "community": "Community-Support",
+      "email": "E-Mail-Support",
+      "priority": "Prioritäts-Support",
+      "dedicated": "Dedizierter Support",
+      "accountManager": "Account Manager"
+    },
+    "faq": {
+      "title": "Häufig gestellte Fragen",
+      "q1": "Nehmen Sie einen Anteil meiner Zahlungen?",
+      "a1": "Nein. Wir berechnen eine pauschale Abonnementgebühr. Ihre Zahlungen gehen direkt in Ihre Wallet - wir berühren sie nie.",
+      "q2": "Welche Währungen kann ich für Rechnungen akzeptieren?",
+      "a2": "Alle Rechnungen werden in USDC ausgestellt. Dies gewährleistet stabile Preise, vorhersehbare Buchhaltung und eliminiert Volatilität für Ihr Unternehmen.",
+      "q3": "Kann ich mein Abonnement mit SOL bezahlen?",
+      "a3": "Ja, ab dem Basic-Plan. SOL-Zahlungen werden intern in USDC umgewandelt. Beachten Sie, dass SOL nur für Abonnementzahlungen gilt - alle Rechnungen bleiben in USDC.",
+      "q4": "Warum nur USDC für Rechnungen?",
+      "a4": "USDC bietet stabile Preise und vorhersehbare Buchhaltung. Ihre Kunden zahlen genau das, was Sie in Rechnung stellen, ohne Volatilität oder Wechselkursprobleme. Das macht Buchhaltung und Berichterstattung einfach.",
+      "q5": "Was passiert, wenn ich mein Rechnungslimit überschreite?",
+      "a5": "Wir benachrichtigen Sie und schlagen ein Upgrade vor. Wir unterbrechen Ihren Service nicht mitten im Monat - Sie können bis zum Ende des Abrechnungszeitraums weitermachen.",
+      "q6": "Kann ich jederzeit kündigen?",
+      "a6": "Ja. Sie können Ihr Abonnement jederzeit kündigen. Sie haben weiterhin Zugang bis zum Ende Ihres aktuellen Abrechnungszeitraums.",
+      "q7": "Gibt es eine kostenlose Testversion?",
+      "a7": "Wir bieten eine kostenlose Stufe mit bis zu 10 Rechnungen pro Monat. So können Sie die Plattform testen, bevor Sie sich für einen kostenpflichtigen Plan entscheiden."
+    },
+    "cta": {
+      "title": "Bereit, in USDC bezahlt zu werden?",
+      "subtitle": "Starten Sie die Rechnungsstellung in Minuten. Keine Kreditkarte erforderlich.",
+      "button": "Kostenlos mit Rechnungsstellung beginnen"
+    }
+  },
+  "subscription": {
+    "title": "Abonnement & Abrechnung",
+    "currentPlan": "Aktueller Plan",
+    "billingCycle": "Abrechnungszyklus",
+    "nextBilling": "Nächstes Abrechnungsdatum",
+    "usage": "Nutzung diesen Monat",
+    "invoicesUsed": "Rechnungen verwendet",
+    "of": "von",
+    "unlimited": "unbegrenzt",
+    "upgrade": "Plan upgraden",
+    "downgrade": "Plan downgraden",
+    "cancel": "Abonnement kündigen",
+    "cancelConfirm": "Sind Sie sicher, dass Sie Ihr Abonnement kündigen möchten?",
+    "cancelled": "Abonnement gekündigt",
+    "reactivate": "Abonnement reaktivieren",
+    "changePlan": "Plan ändern",
+    "viewPlans": "Alle Pläne anzeigen",
+    "status": {
+      "active": "Aktiv",
+      "cancelled": "Gekündigt",
+      "expired": "Abgelaufen",
+      "pastDue": "Überfällig",
+      "trialing": "Testversion"
+    }
+  },
+  "apiKeys": {
+    "title": "API-Schlüssel"
+  },
+  "webhooks": {
+    "title": "Webhooks"
   }
 }

@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from 'react';
 import { useParams } from 'next/navigation';
+import { useTranslations } from 'next-intl';
 import { payApi } from '@/lib/api';
 import { PublicInvoice } from '@/types';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
@@ -13,6 +14,7 @@ import { QRCodeSVG } from 'qrcode.react';
 import { differenceInSeconds } from 'date-fns';
 
 export default function PaymentPage() {
+  const t = useTranslations();
   const params = useParams();
   const shortCode = params.shortCode as string;
 
@@ -115,7 +117,7 @@ export default function PaymentPage() {
       <div className="min-h-screen flex items-center justify-center bg-gray-50 px-4">
         <Card className="w-full max-w-md text-center">
           <CardContent className="py-12">
-            <p className="text-gray-500">{error}</p>
+            <p className="text-gray-500">{t('payment.notFound')}</p>
           </CardContent>
         </Card>
       </div>
@@ -141,12 +143,12 @@ export default function PaymentPage() {
               }
               className="text-sm"
             >
-              {isPaid ? 'Paid' : isExpired ? 'Expired' : 'Awaiting Payment'}
+              {isPaid ? t('payment.status.paid') : isExpired ? t('payment.status.expired') : t('payment.status.pending')}
             </Badge>
           </div>
           <CardTitle className="text-xl">{invoice.title}</CardTitle>
           {invoice.clientName && (
-            <p className="text-gray-500">For: {invoice.clientName}</p>
+            <p className="text-gray-500">{invoice.clientName}</p>
           )}
         </CardHeader>
         <CardContent className="space-y-6">
@@ -155,7 +157,7 @@ export default function PaymentPage() {
             <p className="text-4xl font-bold">
               ${invoice.amount.toFixed(2)}
             </p>
-            <p className="text-gray-500">{invoice.currency} on Solana</p>
+            <p className="text-gray-500">{invoice.currency} {t('currency.network')}</p>
           </div>
 
           {isPending && !isExpired && (
@@ -171,7 +173,7 @@ export default function PaymentPage() {
 
               {/* Countdown */}
               <div className="text-center">
-                <p className="text-sm text-gray-500">Expires in</p>
+                <p className="text-sm text-gray-500">{t('payment.expires')}</p>
                 <p className="text-lg font-mono font-bold text-orange-600">
                   {formatTimeLeft(timeLeft)}
                 </p>
@@ -180,7 +182,7 @@ export default function PaymentPage() {
               {/* Wallet Address */}
               <div className="space-y-2">
                 <p className="text-sm text-gray-500 text-center">
-                  Send USDC to this Solana address:
+                  {t('payment.walletAddress')}:
                 </p>
                 <div className="flex items-center gap-2">
                   <code className="text-xs bg-gray-100 px-3 py-2 rounded flex-1 overflow-hidden text-ellipsis text-center">
@@ -192,16 +194,15 @@ export default function PaymentPage() {
                   className="w-full"
                   onClick={copyWalletAddress}
                 >
-                  Copy Address
+                  {t('common.copy')}
                 </Button>
               </div>
 
               {/* Instructions */}
               <div className="text-xs text-gray-500 text-center space-y-1">
-                <p>1. Open your Solana wallet app</p>
-                <p>2. Scan the QR code or paste the address</p>
-                <p>3. Send exactly ${invoice.amount.toFixed(2)} USDC</p>
-                <p>4. Payment will be confirmed automatically</p>
+                <p>1. {t('payment.instructions.step1')}</p>
+                <p>2. {t('payment.instructions.step2')}</p>
+                <p>3. {t('payment.instructions.step3')}</p>
               </div>
             </>
           )}
@@ -224,10 +225,10 @@ export default function PaymentPage() {
                 </svg>
               </div>
               <p className="text-lg font-medium text-green-600">
-                Payment Received!
+                {t('payment.status.paid')}
               </p>
               <p className="text-gray-500 text-sm mt-1">
-                Thank you for your payment.
+                {t('payment.thankYou')}
               </p>
             </div>
           )}
@@ -250,10 +251,7 @@ export default function PaymentPage() {
                 </svg>
               </div>
               <p className="text-lg font-medium text-red-600">
-                Invoice Expired
-              </p>
-              <p className="text-gray-500 text-sm mt-1">
-                Please contact the sender for a new invoice.
+                {t('payment.status.expired')}
               </p>
             </div>
           )}

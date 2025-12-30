@@ -31,7 +31,7 @@
     "hero": {
       "title": "Get Paid in USDC",
       "titleHighlight": "Anywhere in the World",
-      "description": "Non-custodial invoicing for freelancers and businesses. Send invoices, receive USDC payments on Solana, and skip the banking headaches.",
+      "description": "Non-custodial invoicing for freelancers and businesses. Send invoices, receive USDC payments instantly, and skip the banking headaches.",
       "cta": "Create Free Account",
       "learnMore": "Learn More"
     },
@@ -43,7 +43,7 @@
       },
       "instant": {
         "title": "Instant Payments",
-        "description": "No waiting days for bank transfers. USDC payments settle in seconds on Solana."
+        "description": "No waiting days for bank transfers. USDC payments settle in seconds."
       },
       "global": {
         "title": "Global Access",
@@ -54,7 +54,7 @@
       "title": "How It Works",
       "step1": {
         "title": "Add Your Wallet",
-        "description": "Connect your Solana wallet address"
+        "description": "Connect your digital dollar wallet"
       },
       "step2": {
         "title": "Create Invoice",
@@ -200,14 +200,14 @@
     "add": "Add Wallet",
     "your": "Your Wallets",
     "empty": "No wallets added yet",
-    "emptyDescription": "Add a Solana wallet to start receiving payments",
+    "emptyDescription": "Add a digital dollar wallet to start receiving payments",
     "primary": "Primary",
     "setPrimary": "Set Primary",
     "dialog": {
-      "title": "Add Solana Wallet",
+      "title": "Add Digital Dollar Wallet",
       "address": "Wallet Address",
-      "addressPlaceholder": "Enter your Solana wallet address",
-      "addressHint": "Must be a valid Solana address that supports USDC",
+      "addressPlaceholder": "Enter your wallet address",
+      "addressHint": "Must be a valid wallet address that supports USDC",
       "label": "Label (optional)",
       "labelPlaceholder": "e.g., Main Wallet",
       "submit": "Add Wallet",
@@ -217,10 +217,10 @@
       "title": "Important Information",
       "nonCustodial": "Non-custodial:",
       "nonCustodialDesc": "Brelio never holds your funds. All payments go directly to your wallet.",
-      "usdc": "USDC on Solana:",
-      "usdcDesc": "Only USDC payments on the Solana blockchain are supported.",
+      "usdc": "USDC (Digital Dollars):",
+      "usdcDesc": "Only USDC payments are supported.",
       "validation": "Address validation:",
-      "validationDesc": "Make sure your wallet supports USDC (SPL token) before adding it."
+      "validationDesc": "Make sure your wallet supports USDC before adding it."
     }
   },
   "settings": {
@@ -239,7 +239,7 @@
     },
     "about": {
       "title": "About Brelio",
-      "description": "Brelio is a non-custodial invoicing platform for receiving USDC payments on Solana.",
+      "description": "Brelio is a non-custodial invoicing platform for receiving USDC payments.",
       "version": "Version",
       "support": "Support"
     }
@@ -257,14 +257,14 @@
     "expired": "Expired",
     "instructions": {
       "title": "How to Pay",
-      "step1": "Open your Solana wallet app",
+      "step1": "Open your digital dollar wallet app",
       "step2": "Scan the QR code or copy the address below",
       "step3": "Send exactly the amount shown in USDC"
     },
     "walletAddress": "Wallet Address",
     "important": {
       "title": "Important",
-      "network": "Send only USDC on the Solana network",
+      "network": "Send only USDC (digital dollars)",
       "amount": "Send the exact amount shown above",
       "time": "Payment must be received before expiry"
     },
@@ -278,10 +278,105 @@
   },
   "currency": {
     "invoiceCurrency": "USDC",
-    "network": "Solana",
-    "allInvoicesUsdc": "All invoices are issued in USDC on the Solana network",
+    "network": "Instant Settlement",
+    "allInvoicesUsdc": "All invoices are issued in USDC",
     "stablePricing": "Stable pricing, predictable accounting, no volatility",
     "solSubscription": "You may pay your subscription with SOL, but invoices are always USDC",
     "whyUsdc": "USDC ensures stable pricing and predictable accounting for businesses"
+  },
+  "pricing": {
+    "title": "Simple pricing. Pay in USDC.",
+    "subtitle": "No payment fees. No percentage cuts. Just a flat subscription.",
+    "monthly": "Monthly",
+    "yearly": "Yearly",
+    "saveTwoMonths": "Save 2 months",
+    "perMonth": "per month",
+    "perYear": "per year",
+    "getStarted": "Get Started",
+    "contactSales": "Contact Sales",
+    "mostPopular": "Most Popular",
+    "comparePlans": "Compare Plans",
+    "compareSubtitle": "See all features side by side to find the perfect plan for your business.",
+    "features": {
+      "weightedInvoices": "Monthly invoices",
+      "unlimited": "Unlimited",
+      "usdcInvoices": "USDC invoices (digital dollars)",
+      "solSubscription": "Pay subscription with SOL",
+      "customBranding": "Custom branding",
+      "autoConfirmation": "Auto payment confirmation",
+      "emailNotifications": "Email notifications",
+      "csvExport": "CSV export",
+      "multiWallet": "Multi-wallet support",
+      "webhooksApi": "Webhooks & API",
+      "invoiceMetadata": "Invoice metadata",
+      "advancedAnalytics": "Advanced analytics",
+      "multiUser": "Multi-user access",
+      "multiOrg": "Multiple organizations",
+      "teamRoles": "Team roles & permissions",
+      "autoReminders": "Auto reminders",
+      "slaGuarantee": "SLA guarantee",
+      "customIntegrations": "Custom integrations",
+      "dedicatedSupport": "Dedicated support"
+    },
+    "support": {
+      "community": "Community support",
+      "email": "Email support",
+      "priority": "Priority support",
+      "dedicated": "Dedicated support",
+      "accountManager": "Account manager"
+    },
+    "faq": {
+      "title": "Frequently Asked Questions",
+      "q1": "Do you take a cut of my payments?",
+      "a1": "No. We charge a flat subscription fee. Your payments go directly to your wallet - we never touch them.",
+      "q2": "What currencies can I accept for invoices?",
+      "a2": "All invoices are issued in USDC. This ensures stable pricing, predictable accounting, and eliminates volatility for your business.",
+      "q3": "Can I pay my subscription in SOL?",
+      "a3": "Yes, on Basic plan and above. SOL payments are converted to USDC internally. Note that SOL is only for subscription payments - all invoices remain USDC.",
+      "q4": "Why USDC only for invoices?",
+      "a4": "USDC provides stable pricing and predictable accounting. Your clients pay exactly what you invoice, with no volatility or FX issues. This makes bookkeeping and reporting simple.",
+      "q5": "What happens if I exceed my invoice limit?",
+      "a5": "We'll notify you and suggest upgrading. We won't cut you off mid-month - you can continue using the service until the billing cycle ends.",
+      "q6": "Can I cancel anytime?",
+      "a6": "Yes. You can cancel your subscription at any time. You'll continue to have access until the end of your current billing period.",
+      "q7": "Is there a free trial?",
+      "a7": "We offer a free tier with up to 10 invoices per month. This allows you to test the platform before committing to a paid plan."
+    },
+    "cta": {
+      "title": "Ready to get paid in USDC?",
+      "subtitle": "Start invoicing in minutes. No credit card required.",
+      "button": "Start Invoicing Free"
+    }
+  },
+  "subscription": {
+    "title": "Subscription & Billing",
+    "currentPlan": "Current Plan",
+    "billingCycle": "Billing Cycle",
+    "nextBilling": "Next Billing Date",
+    "usage": "Usage This Month",
+    "invoicesUsed": "invoices used",
+    "of": "of",
+    "unlimited": "unlimited",
+    "upgrade": "Upgrade Plan",
+    "downgrade": "Downgrade Plan",
+    "cancel": "Cancel Subscription",
+    "cancelConfirm": "Are you sure you want to cancel your subscription?",
+    "cancelled": "Subscription cancelled",
+    "reactivate": "Reactivate Subscription",
+    "changePlan": "Change Plan",
+    "viewPlans": "View All Plans",
+    "status": {
+      "active": "Active",
+      "cancelled": "Cancelled",
+      "expired": "Expired",
+      "pastDue": "Past Due",
+      "trialing": "Trial"
+    }
+  },
+  "apiKeys": {
+    "title": "API Keys"
+  },
+  "webhooks": {
+    "title": "Webhooks"
   }
 }

@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from 'react';
 import { useRouter } from 'next/navigation';
+import { useTranslations } from 'next-intl';
 import { invoiceApi, walletApi } from '@/lib/api';
 import { Wallet } from '@/types';
 import { Button } from '@/components/ui/button';
@@ -20,6 +21,7 @@ import { toast } from 'sonner';
 import Link from 'next/link';
 
 export default function NewInvoicePage() {
+  const t = useTranslations();
   const router = useRouter();
   const [loading, setLoading] = useState(false);
   const [wallets, setWallets] = useState<Wallet[]>([]);
@@ -90,20 +92,20 @@ export default function NewInvoicePage() {
   };
 
   if (loadingWallets) {
-    return <div>Loading...</div>;
+    return <div>{t('common.loading')}</div>;
   }
 
   if (wallets.length === 0) {
     return (
       <div className="space-y-6">
-        <h1 className="text-2xl font-bold">Create Invoice</h1>
+        <h1 className="text-2xl font-bold">{t('invoices.new.title')}</h1>
         <Card>
           <CardContent className="py-8 text-center">
             <p className="text-gray-500 mb-4">
-              You need to add a wallet before creating invoices.
+              {t('invoices.new.form.addWalletFirst')}
             </p>
             <Link href="/settings/wallets">
-              <Button>Add Wallet</Button>
+              <Button>{t('wallets.add')}</Button>
             </Link>
           </CardContent>
         </Card>
@@ -113,20 +115,20 @@ export default function NewInvoicePage() {
 
   return (
     <div className="space-y-6">
-      <h1 className="text-2xl font-bold">Create Invoice</h1>
+      <h1 className="text-2xl font-bold">{t('invoices.new.title')}</h1>
 
       <Card>
         <CardHeader>
-          <CardTitle>Invoice Details</CardTitle>
+          <CardTitle>{t('invoices.detail.details')}</CardTitle>
         </CardHeader>
         <CardContent>
           <form onSubmit={handleSubmit} className="space-y-6">
             <div className="grid gap-6 md:grid-cols-2">
               <div className="space-y-2">
-                <Label htmlFor="title">Invoice Title *</Label>
+                <Label htmlFor="title">{t('invoices.new.form.title')} *</Label>
                 <Input
                   id="title"
-                  placeholder="e.g., Web Design Services"
+                  placeholder={t('invoices.new.form.titlePlaceholder')}
                   value={title}
                   onChange={(e) => setTitle(e.target.value)}
                   required
@@ -134,7 +136,7 @@ export default function NewInvoicePage() {
               </div>
 
               <div className="space-y-2">
-                <Label htmlFor="amount">Amount (USDC) *</Label>
+                <Label htmlFor="amount">{t('invoices.new.form.amount')} *</Label>
                 <Input
                   id="amount"
                   type="number"
@@ -146,21 +148,21 @@ export default function NewInvoicePage() {
                   required
                 />
                 <p className="text-xs text-muted-foreground">
-                  All invoices are issued in USDC on Solana
+                  {t('currency.allInvoicesUsdc')}
                 </p>
               </div>
 
               <div className="space-y-2">
-                <Label htmlFor="wallet">Wallet *</Label>
+                <Label htmlFor="wallet">{t('invoices.new.form.wallet')} *</Label>
                 <Select value={walletId} onValueChange={setWalletId}>
                   <SelectTrigger>
-                    <SelectValue placeholder="Select wallet" />
+                    <SelectValue placeholder={t('invoices.new.form.selectWallet')} />
                   </SelectTrigger>
                   <SelectContent>
                     {wallets.map((wallet) => (
                       <SelectItem key={wallet.id} value={wallet.id}>
                         {wallet.label || wallet.address.slice(0, 8) + '...'}{' '}
-                        {wallet.isPrimary && '(Primary)'}
+                        {wallet.isPrimary && `(${t('wallets.primary')})`}
                       </SelectItem>
                     ))}
                   </SelectContent>
@@ -168,7 +170,7 @@ export default function NewInvoicePage() {
               </div>
 
               <div className="space-y-2">
-                <Label htmlFor="expiration">Expires In *</Label>
+                <Label htmlFor="expiration">{t('invoices.new.form.expiresAt')} *</Label>
                 <Select value={expirationHours} onValueChange={setExpirationHours}>
                   <SelectTrigger>
                     <SelectValue />
@@ -184,21 +186,21 @@ export default function NewInvoicePage() {
               </div>
 
               <div className="space-y-2">
-                <Label htmlFor="clientName">Client Name</Label>
+                <Label htmlFor="clientName">{t('invoices.new.form.clientName')}</Label>
                 <Input
                   id="clientName"
-                  placeholder="Client name (optional)"
+                  placeholder={t('invoices.new.form.clientName')}
                   value={clientName}
                   onChange={(e) => setClientName(e.target.value)}
                 />
               </div>
 
               <div className="space-y-2">
-                <Label htmlFor="clientEmail">Client Email</Label>
+                <Label htmlFor="clientEmail">{t('invoices.new.form.clientEmail')}</Label>
                 <Input
                   id="clientEmail"
                   type="email"
-                  placeholder="client@example.com (optional)"
+                  placeholder={t('invoices.new.form.clientEmail')}
                   value={clientEmail}
                   onChange={(e) => setClientEmail(e.target.value)}
                 />
@@ -206,10 +208,10 @@ export default function NewInvoicePage() {
             </div>
 
             <div className="space-y-2">
-              <Label htmlFor="notes">Notes</Label>
+              <Label htmlFor="notes">{t('invoices.new.form.notes')}</Label>
               <Textarea
                 id="notes"
-                placeholder="Additional notes for the invoice (optional)"
+                placeholder={t('invoices.new.form.notesPlaceholder')}
                 value={notes}
                 onChange={(e) => setNotes(e.target.value)}
                 rows={3}
@@ -218,14 +220,14 @@ export default function NewInvoicePage() {
 
             <div className="flex gap-4">
               <Button type="submit" disabled={loading}>
-                {loading ? 'Creating...' : 'Create Invoice'}
+                {loading ? t('invoices.new.form.submitting') : t('invoices.new.form.submit')}
               </Button>
               <Button
                 type="button"
                 variant="outline"
                 onClick={() => router.back()}
               >
-                Cancel
+                {t('common.cancel')}
               </Button>
             </div>
           </form>

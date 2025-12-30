@@ -2,6 +2,7 @@
 
 import { useState, useEffect } from 'react';
 import Link from 'next/link';
+import { useTranslations } from 'next-intl';
 import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
@@ -23,6 +24,7 @@ import { toast } from 'sonner';
 import { Check, AlertCircle, ArrowRight, ArrowLeft } from 'lucide-react';
 
 export default function SubscriptionPage() {
+  const t = useTranslations();
   const [currentSubscription, setCurrentSubscription] = useState<CurrentSubscription | null>(null);
   const [plans, setPlans] = useState<Plan[]>([]);
   const [loading, setLoading] = useState(true);
@@ -114,7 +116,7 @@ export default function SubscriptionPage() {
           <Link href="/settings">
             <Button variant="ghost" size="sm">
               <ArrowLeft className="w-4 h-4 mr-2" />
-              Back to Settings
+              {t('common.back')}
             </Button>
           </Link>
         </div>
@@ -131,12 +133,12 @@ export default function SubscriptionPage() {
         <Link href="/settings">
           <Button variant="ghost" size="sm">
             <ArrowLeft className="w-4 h-4 mr-2" />
-            Back to Settings
+            {t('common.back')}
           </Button>
         </Link>
       </div>
 
-      <h1 className="text-2xl font-bold">Subscription</h1>
+      <h1 className="text-2xl font-bold">{t('subscription.title')}</h1>
 
       {/* Current Plan Card */}
       <Card>
@@ -144,7 +146,7 @@ export default function SubscriptionPage() {
           <div className="flex items-center justify-between">
             <div>
               <CardTitle className="flex items-center gap-2">
-                Current Plan
+                {t('subscription.currentPlan')}
                 <Badge variant={currentSubscription?.status === 'active' ? 'default' : 'secondary'}>
                   {currentSubscription?.planName || 'Free'}
                 </Badge>
@@ -152,13 +154,13 @@ export default function SubscriptionPage() {
               <CardDescription>
                 {currentSubscription?.subscriptionId
                   ? `${currentSubscription.amount} ${currentSubscription.currency}/${currentSubscription.billingCycle}`
-                  : 'Free tier - Up to 10 invoices/month'}
+                  : `Free tier - 10 ${t('pricing.features.weightedInvoices')}`}
               </CardDescription>
             </div>
             {currentSubscription?.status === 'cancelled' && (
               <Badge variant="destructive" className="flex items-center gap-1">
                 <AlertCircle className="w-3 h-3" />
-                Cancelled
+                {t('subscription.status.cancelled')}
               </Badge>
             )}
           </div>
@@ -167,9 +169,9 @@ export default function SubscriptionPage() {
           {/* Usage */}
           <div>
             <div className="flex justify-between text-sm mb-2">
-              <span className="text-gray-600">Invoices this month</span>
+              <span className="text-gray-600">{t('subscription.usage')}</span>
               <span className="font-medium">
-                {currentSubscription?.invoicesUsedThisMonth || 0} / {currentSubscription?.isUnlimited ? 'Unlimited' : currentSubscription?.invoiceLimit || 10}
+                {currentSubscription?.invoicesUsedThisMonth || 0} / {currentSubscription?.isUnlimited ? t('subscription.unlimited') : currentSubscription?.invoiceLimit || 10}
               </span>
             </div>
             {!currentSubscription?.isUnlimited && (
@@ -182,47 +184,47 @@ export default function SubscriptionPage() {
           {/* Billing Period */}
           {currentSubscription?.subscriptionId && currentSubscription.currentPeriodEnd && (
             <div className="flex justify-between text-sm">
-              <span className="text-gray-600">Current period ends</span>
+              <span className="text-gray-600">{t('subscription.nextBilling')}</span>
               <span>{format(new Date(currentSubscription.currentPeriodEnd), 'MMMM d, yyyy')}</span>
             </div>
           )}
 
           {/* Features */}
           <div className="pt-2">
-            <h4 className="font-medium mb-3">Included features</h4>
+            <h4 className="font-medium mb-3">{t('pricing.features.usdcInvoices')}</h4>
             <div className="grid grid-cols-2 gap-2 text-sm">
               <div className="flex items-center gap-2">
                 <Check className="w-4 h-4 text-green-600" />
-                <span>USDC payments</span>
+                <span>{t('pricing.features.usdcInvoices')}</span>
               </div>
               {currentSubscription?.features.sol && (
                 <div className="flex items-center gap-2">
                   <Check className="w-4 h-4 text-green-600" />
-                  <span>SOL payments</span>
+                  <span>{t('pricing.features.solSubscription')}</span>
                 </div>
               )}
               {currentSubscription?.features.customBranding && (
                 <div className="flex items-center gap-2">
                   <Check className="w-4 h-4 text-green-600" />
-                  <span>Custom branding</span>
+                  <span>{t('pricing.features.customBranding')}</span>
                 </div>
               )}
               {currentSubscription?.features.webhooksApi && (
                 <div className="flex items-center gap-2">
                   <Check className="w-4 h-4 text-green-600" />
-                  <span>API access</span>
+                  <span>{t('pricing.features.webhooksApi')}</span>
                 </div>
               )}
               {currentSubscription?.features.multiWallet && (
                 <div className="flex items-center gap-2">
                   <Check className="w-4 h-4 text-green-600" />
-                  <span>Multi-wallet</span>
+                  <span>{t('pricing.features.multiWallet')}</span>
                 </div>
               )}
               {currentSubscription?.features.advancedAnalytics && (
                 <div className="flex items-center gap-2">
                   <Check className="w-4 h-4 text-green-600" />
-                  <span>Analytics</span>
+                  <span>{t('pricing.features.advancedAnalytics')}</span>
                 </div>
               )}
             </div>
@@ -231,7 +233,7 @@ export default function SubscriptionPage() {
         {currentSubscription?.subscriptionId && currentSubscription.status === 'active' && (
           <CardFooter>
             <Button variant="outline" onClick={() => setCancelDialogOpen(true)}>
-              Cancel Subscription
+              {t('subscription.cancel')}
             </Button>
           </CardFooter>
         )}
@@ -240,9 +242,9 @@ export default function SubscriptionPage() {
       {/* Available Plans */}
       <Card>
         <CardHeader>
-          <CardTitle>Available Plans</CardTitle>
+          <CardTitle>{t('subscription.viewPlans')}</CardTitle>
           <CardDescription>
-            Upgrade to unlock more features and higher limits
+            {t('pricing.compareSubtitle')}
           </CardDescription>
         </CardHeader>
         <CardContent>
@@ -261,28 +263,28 @@ export default function SubscriptionPage() {
                   <div>
                     <div className="flex items-center gap-2">
                       <h4 className="font-medium">{plan.name}</h4>
-                      {isCurrent && <Badge variant="secondary">Current</Badge>}
+                      {isCurrent && <Badge variant="secondary">{t('subscription.currentPlan')}</Badge>}
                     </div>
                     <p className="text-sm text-gray-600">{plan.targetAudience}</p>
                     <p className="text-sm font-medium mt-1">
-                      {plan.isCustom ? 'Custom pricing' : `${plan.priceMonthly} ${plan.currency}/month`}
+                      {plan.isCustom ? t('pricing.contactSales') : `${plan.priceMonthly} ${plan.currency}${t('pricing.perMonth')}`}
                     </p>
                   </div>
                   <div>
                     {isCurrent ? (
                       <Button disabled variant="outline">
-                        Current Plan
+                        {t('subscription.currentPlan')}
                       </Button>
                     ) : plan.isCustom ? (
                       <Link href="/contact">
-                        <Button variant="outline">Contact Sales</Button>
+                        <Button variant="outline">{t('pricing.contactSales')}</Button>
                       </Link>
                     ) : (
                       <Button
                         onClick={() => openUpgradeDialog(plan)}
                         variant={isDowngrade ? 'outline' : 'default'}
                       >
-                        {isDowngrade ? 'Downgrade' : 'Upgrade'}
+                        {isDowngrade ? t('subscription.downgrade') : t('subscription.upgrade')}
                         <ArrowRight className="w-4 h-4 ml-2" />
                       </Button>
                     )}
@@ -299,7 +301,7 @@ export default function SubscriptionPage() {
         <DialogContent>
           <DialogHeader>
             <DialogTitle>
-              {currentSubscription?.subscriptionId ? 'Change' : 'Subscribe to'} {selectedPlan?.name}
+              {currentSubscription?.subscriptionId ? t('subscription.changePlan') : t('pricing.getStarted')} - {selectedPlan?.name}
             </DialogTitle>
             <DialogDescription>
               {selectedPlan?.description}
@@ -308,14 +310,14 @@ export default function SubscriptionPage() {
 
           <div className="space-y-4 py-4">
             <div className="space-y-2">
-              <label className="text-sm font-medium">Billing Cycle</label>
+              <label className="text-sm font-medium">{t('subscription.billingCycle')}</label>
               <div className="flex gap-2">
                 <Button
                   variant={billingCycle === 'monthly' ? 'default' : 'outline'}
                   onClick={() => setBillingCycle('monthly')}
                   className="flex-1"
                 >
-                  Monthly
+                  {t('pricing.monthly')}
                   <span className="ml-2 text-sm opacity-80">
                     {selectedPlan?.priceMonthly} {selectedPlan?.currency}
                   </span>
@@ -325,14 +327,14 @@ export default function SubscriptionPage() {
                   onClick={() => setBillingCycle('yearly')}
                   className="flex-1"
                 >
-                  Yearly
+                  {t('pricing.yearly')}
                   <span className="ml-2 text-sm opacity-80">
                     {selectedPlan?.priceYearly} {selectedPlan?.currency}
                   </span>
                 </Button>
               </div>
               {billingCycle === 'yearly' && (
-                <p className="text-sm text-green-600">Save 2 months with yearly billing!</p>
+                <p className="text-sm text-green-600">{t('pricing.saveTwoMonths')}</p>
               )}
             </div>
 
@@ -340,27 +342,21 @@ export default function SubscriptionPage() {
 
             <div className="text-sm text-gray-600">
               <p>
-                You will be charged{' '}
                 <strong>
                   {billingCycle === 'yearly' ? selectedPlan?.priceYearly : selectedPlan?.priceMonthly}{' '}
                   {selectedPlan?.currency}
                 </strong>{' '}
-                {billingCycle === 'yearly' ? 'annually' : 'monthly'}.
+                {billingCycle === 'yearly' ? t('pricing.perYear') : t('pricing.perMonth')}
               </p>
-              {currentSubscription?.subscriptionId && (
-                <p className="mt-2">
-                  Your current subscription will be cancelled and replaced with the new plan.
-                </p>
-              )}
             </div>
           </div>
 
           <DialogFooter>
             <Button variant="outline" onClick={() => setUpgradeDialogOpen(false)}>
-              Cancel
+              {t('common.cancel')}
             </Button>
             <Button onClick={handleUpgrade} disabled={processing}>
-              {processing ? 'Processing...' : 'Confirm'}
+              {processing ? t('common.loading') : t('common.confirm')}
             </Button>
           </DialogFooter>
         </DialogContent>
@@ -370,30 +366,28 @@ export default function SubscriptionPage() {
       <Dialog open={cancelDialogOpen} onOpenChange={setCancelDialogOpen}>
         <DialogContent>
           <DialogHeader>
-            <DialogTitle>Cancel Subscription</DialogTitle>
+            <DialogTitle>{t('subscription.cancel')}</DialogTitle>
             <DialogDescription>
-              Are you sure you want to cancel your subscription? You will lose access to premium features at the end of your current billing period.
+              {t('subscription.cancelConfirm')}
             </DialogDescription>
           </DialogHeader>
 
           <div className="py-4">
             <div className="p-4 bg-amber-50 border border-amber-200 rounded-lg">
               <p className="text-sm text-amber-800">
-                Your subscription will remain active until{' '}
                 {currentSubscription?.currentPeriodEnd
                   ? format(new Date(currentSubscription.currentPeriodEnd), 'MMMM d, yyyy')
-                  : 'the end of your billing period'}
-                . After that, you&apos;ll be moved to the free tier.
+                  : ''}
               </p>
             </div>
           </div>
 
           <DialogFooter>
             <Button variant="outline" onClick={() => setCancelDialogOpen(false)}>
-              Keep Subscription
+              {t('subscription.reactivate')}
             </Button>
             <Button variant="destructive" onClick={handleCancel} disabled={processing}>
-              {processing ? 'Processing...' : 'Cancel Subscription'}
+              {processing ? t('common.loading') : t('subscription.cancel')}
             </Button>
           </DialogFooter>
         </DialogContent>

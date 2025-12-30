@@ -31,7 +31,7 @@
     "hero": {
       "title": "Nhận thanh toán USDC",
       "titleHighlight": "Ở bất kỳ đâu trên thế giới",
-      "description": "Hóa đơn không lưu ký cho freelancer và doanh nghiệp. Gửi hóa đơn, nhận thanh toán USDC trên Solana và tránh rắc rối ngân hàng.",
+      "description": "Hóa đơn không lưu ký cho freelancer và doanh nghiệp. Gửi hóa đơn, nhận thanh toán USDC ngay lập tức và tránh rắc rối ngân hàng.",
       "cta": "Tạo tài khoản miễn phí",
       "learnMore": "Tìm hiểu thêm"
     },
@@ -43,7 +43,7 @@
       },
       "instant": {
         "title": "Thanh toán tức thì",
-        "description": "Không cần chờ đợi nhiều ngày cho chuyển khoản ngân hàng. Thanh toán USDC được xử lý trong vài giây trên Solana."
+        "description": "Không cần chờ đợi nhiều ngày cho chuyển khoản ngân hàng. Thanh toán USDC được xử lý trong vài giây."
       },
       "global": {
         "title": "Truy cập toàn cầu",
@@ -54,7 +54,7 @@
       "title": "Cách hoạt động",
       "step1": {
         "title": "Thêm ví của bạn",
-        "description": "Kết nối địa chỉ ví Solana của bạn"
+        "description": "Kết nối ví đô la kỹ thuật số của bạn"
       },
       "step2": {
         "title": "Tạo hóa đơn",
@@ -200,14 +200,14 @@
     "add": "Thêm ví",
     "your": "Ví của bạn",
     "empty": "Chưa thêm ví nào",
-    "emptyDescription": "Thêm ví Solana để bắt đầu nhận thanh toán",
+    "emptyDescription": "Thêm ví đô la kỹ thuật số để bắt đầu nhận thanh toán",
     "primary": "Chính",
     "setPrimary": "Đặt làm chính",
     "dialog": {
-      "title": "Thêm ví Solana",
+      "title": "Thêm Ví Đô La Kỹ Thuật Số",
       "address": "Địa chỉ ví",
-      "addressPlaceholder": "Nhập địa chỉ ví Solana của bạn",
-      "addressHint": "Phải là địa chỉ Solana hợp lệ hỗ trợ USDC",
+      "addressPlaceholder": "Nhập địa chỉ ví của bạn",
+      "addressHint": "Phải là địa chỉ hợp lệ hỗ trợ USDC",
       "label": "Nhãn (tùy chọn)",
       "labelPlaceholder": "vd., Ví chính",
       "submit": "Thêm ví",
@@ -217,10 +217,10 @@
       "title": "Thông tin quan trọng",
       "nonCustodial": "Không lưu ký:",
       "nonCustodialDesc": "Brelio không bao giờ giữ tiền của bạn. Tất cả thanh toán đi thẳng vào ví của bạn.",
-      "usdc": "USDC trên Solana:",
-      "usdcDesc": "Chỉ hỗ trợ thanh toán USDC trên blockchain Solana.",
+      "usdc": "USDC (Đô La Kỹ Thuật Số):",
+      "usdcDesc": "Chỉ hỗ trợ thanh toán USDC.",
       "validation": "Xác thực địa chỉ:",
-      "validationDesc": "Đảm bảo ví của bạn hỗ trợ USDC (token SPL) trước khi thêm."
+      "validationDesc": "Đảm bảo ví của bạn hỗ trợ USDC trước khi thêm."
     }
   },
   "settings": {
@@ -239,7 +239,7 @@
     },
     "about": {
       "title": "Về Brelio",
-      "description": "Brelio là nền tảng hóa đơn không lưu ký để nhận thanh toán USDC trên Solana.",
+      "description": "Brelio là nền tảng hóa đơn không lưu ký để nhận thanh toán USDC.",
       "version": "Phiên bản",
       "support": "Hỗ trợ"
     }
@@ -257,14 +257,14 @@
     "expired": "Hết hạn",
     "instructions": {
       "title": "Cách thanh toán",
-      "step1": "Mở ứng dụng ví Solana của bạn",
+      "step1": "Mở ứng dụng ví đô la kỹ thuật số của bạn",
       "step2": "Quét mã QR hoặc sao chép địa chỉ bên dưới",
       "step3": "Gửi đúng số tiền hiển thị bằng USDC"
     },
     "walletAddress": "Địa chỉ ví",
     "important": {
       "title": "Quan trọng",
-      "network": "Chỉ gửi USDC trên mạng Solana",
+      "network": "Chỉ gửi USDC (đô la kỹ thuật số)",
       "amount": "Gửi đúng số tiền hiển thị ở trên",
       "time": "Thanh toán phải được nhận trước khi hết hạn"
     },
@@ -275,5 +275,108 @@
   "language": {
     "title": "Ngôn ngữ",
     "select": "Chọn ngôn ngữ"
+  },
+  "currency": {
+    "invoiceCurrency": "USDC",
+    "network": "Thanh Toán Tức Thì",
+    "allInvoicesUsdc": "Tất cả hóa đơn được phát hành bằng USDC",
+    "stablePricing": "Giá ổn định, kế toán dự đoán được, không biến động",
+    "solSubscription": "Bạn có thể thanh toán đăng ký bằng SOL, nhưng hóa đơn luôn là USDC",
+    "whyUsdc": "USDC đảm bảo giá ổn định và kế toán dự đoán được cho doanh nghiệp"
+  },
+  "pricing": {
+    "title": "Giá đơn giản. Thanh toán bằng USDC.",
+    "subtitle": "Không phí thanh toán. Không cắt phần trăm. Chỉ đăng ký cố định.",
+    "monthly": "Hàng tháng",
+    "yearly": "Hàng năm",
+    "saveTwoMonths": "Tiết kiệm 2 tháng",
+    "perMonth": "/tháng",
+    "perYear": "/năm",
+    "getStarted": "Bắt đầu",
+    "contactSales": "Liên hệ Sales",
+    "mostPopular": "Phổ biến nhất",
+    "comparePlans": "So sánh gói",
+    "compareSubtitle": "Xem tất cả tính năng cạnh nhau để tìm gói hoàn hảo cho doanh nghiệp của bạn.",
+    "features": {
+      "weightedInvoices": "Hóa đơn hàng tháng",
+      "unlimited": "Không giới hạn",
+      "usdcInvoices": "Hóa đơn USDC (đô la kỹ thuật số)",
+      "solSubscription": "Thanh toán đăng ký bằng SOL",
+      "customBranding": "Thương hiệu tùy chỉnh",
+      "autoConfirmation": "Xác nhận thanh toán tự động",
+      "emailNotifications": "Thông báo email",
+      "csvExport": "Xuất CSV",
+      "multiWallet": "Hỗ trợ đa ví",
+      "webhooksApi": "Webhooks & API",
+      "invoiceMetadata": "Metadata hóa đơn",
+      "advancedAnalytics": "Phân tích nâng cao",
+      "multiUser": "Truy cập đa người dùng",
+      "multiOrg": "Nhiều tổ chức",
+      "teamRoles": "Vai trò & quyền nhóm",
+      "autoReminders": "Nhắc nhở tự động",
+      "slaGuarantee": "Bảo đảm SLA",
+      "customIntegrations": "Tích hợp tùy chỉnh",
+      "dedicatedSupport": "Hỗ trợ chuyên biệt"
+    },
+    "support": {
+      "community": "Hỗ trợ cộng đồng",
+      "email": "Hỗ trợ email",
+      "priority": "Hỗ trợ ưu tiên",
+      "dedicated": "Hỗ trợ chuyên biệt",
+      "accountManager": "Quản lý tài khoản"
+    },
+    "faq": {
+      "title": "Câu hỏi thường gặp",
+      "q1": "Bạn có lấy phần trăm từ thanh toán của tôi không?",
+      "a1": "Không. Chúng tôi tính phí đăng ký cố định. Thanh toán của bạn đi thẳng vào ví - chúng tôi không bao giờ chạm vào.",
+      "q2": "Tôi có thể chấp nhận loại tiền nào cho hóa đơn?",
+      "a2": "Tất cả hóa đơn được phát hành bằng USDC. Điều này đảm bảo giá ổn định, kế toán dự đoán được và loại bỏ biến động cho doanh nghiệp của bạn.",
+      "q3": "Tôi có thể thanh toán đăng ký bằng SOL không?",
+      "a3": "Có, từ gói Basic trở lên. Thanh toán SOL được chuyển đổi nội bộ sang USDC. Lưu ý rằng SOL chỉ dùng cho thanh toán đăng ký - tất cả hóa đơn vẫn là USDC.",
+      "q4": "Tại sao hóa đơn chỉ dùng USDC?",
+      "a4": "USDC cung cấp giá ổn định và kế toán dự đoán được. Khách hàng của bạn trả đúng số tiền bạn xuất hóa đơn, không có biến động hoặc vấn đề tỷ giá.",
+      "q5": "Điều gì xảy ra nếu tôi vượt quá giới hạn hóa đơn?",
+      "a5": "Chúng tôi sẽ thông báo và đề xuất nâng cấp. Chúng tôi sẽ không cắt dịch vụ giữa tháng.",
+      "q6": "Tôi có thể hủy bất cứ lúc nào không?",
+      "a6": "Có. Bạn có thể hủy đăng ký bất cứ lúc nào. Bạn sẽ tiếp tục có quyền truy cập đến hết kỳ thanh toán hiện tại.",
+      "q7": "Có dùng thử miễn phí không?",
+      "a7": "Chúng tôi cung cấp gói miễn phí lên đến 10 hóa đơn mỗi tháng. Điều này cho phép bạn thử nghiệm nền tảng trước khi cam kết gói trả phí."
+    },
+    "cta": {
+      "title": "Sẵn sàng nhận thanh toán bằng USDC?",
+      "subtitle": "Bắt đầu xuất hóa đơn trong vài phút. Không cần thẻ tín dụng.",
+      "button": "Bắt đầu xuất hóa đơn miễn phí"
+    }
+  },
+  "subscription": {
+    "title": "Đăng ký & Thanh toán",
+    "currentPlan": "Gói hiện tại",
+    "billingCycle": "Chu kỳ thanh toán",
+    "nextBilling": "Ngày thanh toán tiếp theo",
+    "usage": "Sử dụng tháng này",
+    "invoicesUsed": "hóa đơn đã dùng",
+    "of": "của",
+    "unlimited": "không giới hạn",
+    "upgrade": "Nâng cấp gói",
+    "downgrade": "Hạ cấp gói",
+    "cancel": "Hủy đăng ký",
+    "cancelConfirm": "Bạn có chắc muốn hủy đăng ký?",
+    "cancelled": "Đã hủy đăng ký",
+    "reactivate": "Kích hoạt lại đăng ký",
+    "changePlan": "Đổi gói",
+    "viewPlans": "Xem tất cả gói",
+    "status": {
+      "active": "Hoạt động",
+      "cancelled": "Đã hủy",
+      "expired": "Hết hạn",
+      "pastDue": "Quá hạn",
+      "trialing": "Dùng thử"
+    }
+  },
+  "apiKeys": {
+    "title": "Khóa API"
+  },
+  "webhooks": {
+    "title": "Webhook"
   }
 }

@@ -1,6 +1,7 @@
 'use client';
 
 import { useEffect, useState } from 'react';
+import { useTranslations } from 'next-intl';
 import { walletApi } from '@/lib/api';
 import { Wallet } from '@/types';
 import { Button } from '@/components/ui/button';
@@ -19,6 +20,7 @@ import { Skeleton } from '@/components/ui/skeleton';
 import { toast } from 'sonner';
 
 export default function WalletsPage() {
+  const t = useTranslations();
   const [wallets, setWallets] = useState<Wallet[]>([]);
   const [loading, setLoading] = useState(true);
   const [isAddDialogOpen, setIsAddDialogOpen] = useState(false);
@@ -101,34 +103,34 @@ export default function WalletsPage() {
   return (
     <div className="space-y-6">
       <div className="flex justify-between items-center">
-        <h1 className="text-2xl font-bold">Wallets</h1>
+        <h1 className="text-2xl font-bold">{t('wallets.title')}</h1>
         <Dialog open={isAddDialogOpen} onOpenChange={setIsAddDialogOpen}>
           <DialogTrigger asChild>
-            <Button>Add Wallet</Button>
+            <Button>{t('wallets.add')}</Button>
           </DialogTrigger>
           <DialogContent>
             <DialogHeader>
-              <DialogTitle>Add Solana Wallet</DialogTitle>
+              <DialogTitle>{t('wallets.dialog.title')}</DialogTitle>
             </DialogHeader>
             <form onSubmit={handleAddWallet} className="space-y-4">
               <div className="space-y-2">
-                <Label htmlFor="address">Wallet Address *</Label>
+                <Label htmlFor="address">{t('wallets.dialog.address')} *</Label>
                 <Input
                   id="address"
-                  placeholder="Enter your Solana wallet address"
+                  placeholder={t('wallets.dialog.addressPlaceholder')}
                   value={newAddress}
                   onChange={(e) => setNewAddress(e.target.value)}
                   required
                 />
                 <p className="text-xs text-gray-500">
-                  Must be a valid Solana address that supports USDC
+                  {t('wallets.dialog.addressHint')}
                 </p>
               </div>
               <div className="space-y-2">
-                <Label htmlFor="label">Label (optional)</Label>
+                <Label htmlFor="label">{t('wallets.dialog.label')}</Label>
                 <Input
                   id="label"
-                  placeholder="e.g., Main Wallet"
+                  placeholder={t('wallets.dialog.labelPlaceholder')}
                   value={newLabel}
                   onChange={(e) => setNewLabel(e.target.value)}
                 />
@@ -139,10 +141,10 @@ export default function WalletsPage() {
                   variant="outline"
                   onClick={() => setIsAddDialogOpen(false)}
                 >
-                  Cancel
+                  {t('common.cancel')}
                 </Button>
                 <Button type="submit" disabled={adding}>
-                  {adding ? 'Adding...' : 'Add Wallet'}
+                  {adding ? t('wallets.dialog.submitting') : t('wallets.dialog.submit')}
                 </Button>
               </div>
             </form>
@@ -152,7 +154,7 @@ export default function WalletsPage() {
 
       <Card>
         <CardHeader>
-          <CardTitle>Your Wallets</CardTitle>
+          <CardTitle>{t('wallets.your')}</CardTitle>
         </CardHeader>
         <CardContent>
           {loading ? (
@@ -163,9 +165,9 @@ export default function WalletsPage() {
             </div>
           ) : wallets.length === 0 ? (
             <div className="text-center py-8 text-gray-500">
-              <p>No wallets added yet</p>
+              <p>{t('wallets.empty')}</p>
               <p className="text-sm mt-1">
-                Add a Solana wallet to start receiving payments
+                {t('wallets.emptyDescription')}
               </p>
             </div>
           ) : (
@@ -178,11 +180,11 @@ export default function WalletsPage() {
                   <div className="flex-1 min-w-0">
                     <div className="flex items-center gap-2 mb-1">
                       <span className="font-medium">
-                        {wallet.label || 'Unnamed Wallet'}
+                        {wallet.label || t('wallets.title')}
                       </span>
                       {wallet.isPrimary && (
                         <Badge variant="secondary" className="text-xs">
-                          Primary
+                          {t('wallets.primary')}
                         </Badge>
                       )}
                     </div>
@@ -195,7 +197,7 @@ export default function WalletsPage() {
                         variant="ghost"
                         onClick={() => copyAddress(wallet.address)}
                       >
-                        Copy
+                        {t('common.copy')}
                       </Button>
                     </div>
                   </div>
@@ -206,7 +208,7 @@ export default function WalletsPage() {
                         variant="outline"
                         onClick={() => handleSetPrimary(wallet.id)}
                       >
-                        Set Primary
+                        {t('wallets.setPrimary')}
                       </Button>
                     )}
                     <Button
@@ -214,7 +216,7 @@ export default function WalletsPage() {
                       variant="destructive"
                       onClick={() => handleDelete(wallet.id)}
                     >
-                      Delete
+                      {t('common.delete')}
                     </Button>
                   </div>
                 </div>
@@ -226,20 +228,17 @@ export default function WalletsPage() {
 
       <Card>
         <CardHeader>
-          <CardTitle>Important Information</CardTitle>
+          <CardTitle>{t('wallets.info.title')}</CardTitle>
         </CardHeader>
         <CardContent className="text-sm text-gray-600 space-y-2">
           <p>
-            <strong>Non-custodial:</strong> Brelio never holds your funds. All
-            payments go directly to your wallet.
+            <strong>{t('wallets.info.nonCustodial')}</strong> {t('wallets.info.nonCustodialDesc')}
           </p>
           <p>
-            <strong>USDC on Solana:</strong> Only USDC payments on the Solana
-            blockchain are supported.
+            <strong>{t('wallets.info.usdc')}</strong> {t('wallets.info.usdcDesc')}
           </p>
           <p>
-            <strong>Address validation:</strong> Make sure your wallet supports
-            USDC (SPL token) before adding it.
+            <strong>{t('wallets.info.validation')}</strong> {t('wallets.info.validationDesc')}
           </p>
         </CardContent>
       </Card>

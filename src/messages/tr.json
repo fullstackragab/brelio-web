@@ -31,7 +31,7 @@
     "hero": {
       "title": "USDC ile Ödeme Alın",
       "titleHighlight": "Dünyanın Her Yerinde",
-      "description": "Serbest çalışanlar ve işletmeler için saklama gerektirmeyen faturalandırma. Fatura gönderin, Solana'da USDC ödemeleri alın ve banka sorunlarından kaçının.",
+      "description": "Serbest çalışanlar ve işletmeler için saklama gerektirmeyen faturalandırma. Fatura gönderin, USDC ödemeleri anında alın ve banka sorunlarından kaçının.",
       "cta": "Ücretsiz Hesap Oluştur",
       "learnMore": "Daha Fazla Bilgi"
     },
@@ -43,7 +43,7 @@
       },
       "instant": {
         "title": "Anında Ödemeler",
-        "description": "Banka transferleri için günlerce beklemeye gerek yok. USDC ödemeleri Solana'da saniyeler içinde gerçekleşir."
+        "description": "Banka transferleri için günlerce beklemeye gerek yok. USDC ödemeleri saniyeler içinde gerçekleşir."
       },
       "global": {
         "title": "Küresel Erişim",
@@ -54,7 +54,7 @@
       "title": "Nasıl Çalışır",
       "step1": {
         "title": "Cüzdanınızı Ekleyin",
-        "description": "Solana cüzdan adresinizi bağlayın"
+        "description": "Dijital dolar cüzdanınızı bağlayın"
       },
       "step2": {
         "title": "Fatura Oluşturun",
@@ -200,14 +200,14 @@
     "add": "Cüzdan Ekle",
     "your": "Cüzdanlarınız",
     "empty": "Henüz cüzdan eklenmedi",
-    "emptyDescription": "Ödeme almaya başlamak için Solana cüzdanı ekleyin",
+    "emptyDescription": "Ödeme almaya başlamak için dijital dolar cüzdanı ekleyin",
     "primary": "Birincil",
     "setPrimary": "Birincil Yap",
     "dialog": {
-      "title": "Solana Cüzdanı Ekle",
+      "title": "Dijital Dolar Cüzdanı Ekle",
       "address": "Cüzdan Adresi",
-      "addressPlaceholder": "Solana cüzdan adresinizi girin",
-      "addressHint": "USDC destekleyen geçerli bir Solana adresi olmalıdır",
+      "addressPlaceholder": "Cüzdan adresinizi girin",
+      "addressHint": "USDC destekleyen geçerli bir adres olmalıdır",
       "label": "Etiket (isteğe bağlı)",
       "labelPlaceholder": "örn., Ana Cüzdan",
       "submit": "Cüzdan Ekle",
@@ -217,10 +217,10 @@
       "title": "Önemli Bilgiler",
       "nonCustodial": "Saklama gerektirmez:",
       "nonCustodialDesc": "Brelio fonlarınızı asla tutmaz. Tüm ödemeler doğrudan cüzdanınıza gider.",
-      "usdc": "Solana'da USDC:",
-      "usdcDesc": "Yalnızca Solana blok zincirindeki USDC ödemeleri desteklenir.",
+      "usdc": "USDC (Dijital Dolar):",
+      "usdcDesc": "Yalnızca USDC ödemeleri desteklenir.",
       "validation": "Adres doğrulama:",
-      "validationDesc": "Eklemeden önce cüzdanınızın USDC'yi (SPL token) desteklediğinden emin olun."
+      "validationDesc": "Eklemeden önce cüzdanınızın USDC'yi desteklediğinden emin olun."
     }
   },
   "settings": {
@@ -239,7 +239,7 @@
     },
     "about": {
       "title": "Brelio Hakkında",
-      "description": "Brelio, Solana'da USDC ödemeleri almak için saklama gerektirmeyen bir faturalandırma platformudur.",
+      "description": "Brelio, USDC ödemeleri almak için saklama gerektirmeyen bir faturalandırma platformudur.",
       "version": "Sürüm",
       "support": "Destek"
     }
@@ -257,14 +257,14 @@
     "expired": "Süresi Doldu",
     "instructions": {
       "title": "Nasıl Ödeme Yapılır",
-      "step1": "Solana cüzdan uygulamanızı açın",
+      "step1": "Dijital dolar cüzdan uygulamanızı açın",
       "step2": "QR kodunu tarayın veya aşağıdaki adresi kopyalayın",
       "step3": "Gösterilen tutarı USDC olarak gönderin"
     },
     "walletAddress": "Cüzdan Adresi",
     "important": {
       "title": "Önemli",
-      "network": "Yalnızca Solana ağında USDC gönderin",
+      "network": "Yalnızca USDC (dijital dolar) gönderin",
       "amount": "Yukarıda gösterilen tutarı tam olarak gönderin",
       "time": "Ödeme son tarihten önce alınmalıdır"
     },
@@ -275,5 +275,108 @@
   "language": {
     "title": "Dil",
     "select": "Dil Seç"
+  },
+  "currency": {
+    "invoiceCurrency": "USDC",
+    "network": "Anında Ödeme",
+    "allInvoicesUsdc": "Tüm faturalar USDC olarak düzenlenir",
+    "stablePricing": "Sabit fiyatlandırma, öngörülebilir muhasebe, volatilite yok",
+    "solSubscription": "Aboneliğinizi SOL ile ödeyebilirsiniz, ancak faturalar her zaman USDC'dir",
+    "whyUsdc": "USDC, işletmeler için sabit fiyatlandırma ve öngörülebilir muhasebe sağlar"
+  },
+  "pricing": {
+    "title": "Basit fiyatlandırma. USDC ile ödeyin.",
+    "subtitle": "Ödeme ücreti yok. Yüzde kesinti yok. Sadece sabit abonelik.",
+    "monthly": "Aylık",
+    "yearly": "Yıllık",
+    "saveTwoMonths": "2 ay tasarruf edin",
+    "perMonth": "/ay",
+    "perYear": "/yıl",
+    "getStarted": "Başla",
+    "contactSales": "Satışla İletişim",
+    "mostPopular": "En Popüler",
+    "comparePlans": "Planları Karşılaştır",
+    "compareSubtitle": "İşletmeniz için mükemmel planı bulmak üzere tüm özellikleri yan yana görün.",
+    "features": {
+      "weightedInvoices": "Aylık faturalar",
+      "unlimited": "Sınırsız",
+      "usdcInvoices": "USDC faturaları (dijital dolar)",
+      "solSubscription": "Aboneliği SOL ile öde",
+      "customBranding": "Özel markalama",
+      "autoConfirmation": "Otomatik ödeme onayı",
+      "emailNotifications": "E-posta bildirimleri",
+      "csvExport": "CSV dışa aktarma",
+      "multiWallet": "Çoklu cüzdan desteği",
+      "webhooksApi": "Webhooks & API",
+      "invoiceMetadata": "Fatura meta verileri",
+      "advancedAnalytics": "Gelişmiş analitik",
+      "multiUser": "Çoklu kullanıcı erişimi",
+      "multiOrg": "Birden fazla organizasyon",
+      "teamRoles": "Takım rolleri ve izinleri",
+      "autoReminders": "Otomatik hatırlatmalar",
+      "slaGuarantee": "SLA garantisi",
+      "customIntegrations": "Özel entegrasyonlar",
+      "dedicatedSupport": "Özel destek"
+    },
+    "support": {
+      "community": "Topluluk desteği",
+      "email": "E-posta desteği",
+      "priority": "Öncelikli destek",
+      "dedicated": "Özel destek",
+      "accountManager": "Hesap yöneticisi"
+    },
+    "faq": {
+      "title": "Sık Sorulan Sorular",
+      "q1": "Ödemelerimden pay alıyor musunuz?",
+      "a1": "Hayır. Sabit bir abonelik ücreti alıyoruz. Ödemeleriniz doğrudan cüzdanınıza gider - biz asla dokunmuyoruz.",
+      "q2": "Faturalar için hangi para birimlerini kabul edebilirim?",
+      "a2": "Tüm faturalar USDC olarak düzenlenir. Bu, sabit fiyatlandırma, öngörülebilir muhasebe sağlar ve işletmeniz için volatiliteyi ortadan kaldırır.",
+      "q3": "Aboneliğimi SOL ile ödeyebilir miyim?",
+      "a3": "Evet, Basic plan ve üstünde. SOL ödemeleri dahili olarak USDC'ye dönüştürülür. SOL'un yalnızca abonelik ödemeleri için olduğunu unutmayın - tüm faturalar USDC olarak kalır.",
+      "q4": "Neden faturalar için sadece USDC?",
+      "a4": "USDC, sabit fiyatlandırma ve öngörülebilir muhasebe sağlar. Müşterileriniz tam olarak fatura ettiğiniz tutarı öder, volatilite veya döviz sorunları olmadan.",
+      "q5": "Fatura limitimi aşarsam ne olur?",
+      "a5": "Sizi bilgilendiririz ve yükseltme öneririz. Ay ortasında hizmetinizi kesmeyiz.",
+      "q6": "İstediğim zaman iptal edebilir miyim?",
+      "a6": "Evet. Aboneliğinizi istediğiniz zaman iptal edebilirsiniz. Mevcut fatura döneminizin sonuna kadar erişiminiz devam eder.",
+      "q7": "Ücretsiz deneme var mı?",
+      "a7": "Ayda 10 faturaya kadar ücretsiz plan sunuyoruz. Bu, ücretli plana geçmeden önce platformu test etmenizi sağlar."
+    },
+    "cta": {
+      "title": "USDC ile ödeme almaya hazır mısınız?",
+      "subtitle": "Dakikalar içinde faturalandırmaya başlayın. Kredi kartı gerekmez.",
+      "button": "Ücretsiz Faturalandırmaya Başla"
+    }
+  },
+  "subscription": {
+    "title": "Abonelik ve Faturalama",
+    "currentPlan": "Mevcut Plan",
+    "billingCycle": "Faturalama Döngüsü",
+    "nextBilling": "Sonraki Faturalama Tarihi",
+    "usage": "Bu Ay Kullanım",
+    "invoicesUsed": "fatura kullanıldı",
+    "of": "/",
+    "unlimited": "sınırsız",
+    "upgrade": "Plan Yükselt",
+    "downgrade": "Plan Düşür",
+    "cancel": "Aboneliği İptal Et",
+    "cancelConfirm": "Aboneliğinizi iptal etmek istediğinizden emin misiniz?",
+    "cancelled": "Abonelik iptal edildi",
+    "reactivate": "Aboneliği Yeniden Etkinleştir",
+    "changePlan": "Plan Değiştir",
+    "viewPlans": "Tüm Planları Gör",
+    "status": {
+      "active": "Aktif",
+      "cancelled": "İptal Edildi",
+      "expired": "Süresi Doldu",
+      "pastDue": "Gecikmiş",
+      "trialing": "Deneme"
+    }
+  },
+  "apiKeys": {
+    "title": "API Anahtarları"
+  },
+  "webhooks": {
+    "title": "Webhook'lar"
   }
 }

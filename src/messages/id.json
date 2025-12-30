@@ -31,7 +31,7 @@
     "hero": {
       "title": "Terima Pembayaran USDC",
       "titleHighlight": "Di Mana Saja di Dunia",
-      "description": "Faktur non-kustodian untuk freelancer dan bisnis. Kirim faktur, terima pembayaran USDC di Solana, dan hindari masalah perbankan.",
+      "description": "Faktur non-kustodian untuk freelancer dan bisnis. Kirim faktur, terima pembayaran USDC instan, dan hindari masalah perbankan.",
       "cta": "Buat Akun Gratis",
       "learnMore": "Pelajari Lebih Lanjut"
     },
@@ -43,7 +43,7 @@
       },
       "instant": {
         "title": "Pembayaran Instan",
-        "description": "Tidak perlu menunggu berhari-hari untuk transfer bank. Pembayaran USDC diselesaikan dalam hitungan detik di Solana."
+        "description": "Tidak perlu menunggu berhari-hari untuk transfer bank. Pembayaran USDC diselesaikan dalam hitungan detik."
       },
       "global": {
         "title": "Akses Global",
@@ -54,7 +54,7 @@
       "title": "Cara Kerjanya",
       "step1": {
         "title": "Tambah Dompet",
-        "description": "Hubungkan alamat dompet Solana Anda"
+        "description": "Hubungkan dompet dolar digital Anda"
       },
       "step2": {
         "title": "Buat Faktur",
@@ -200,14 +200,14 @@
     "add": "Tambah Dompet",
     "your": "Dompet Anda",
     "empty": "Belum ada dompet ditambahkan",
-    "emptyDescription": "Tambahkan dompet Solana untuk mulai menerima pembayaran",
+    "emptyDescription": "Tambahkan dompet dolar digital untuk mulai menerima pembayaran",
     "primary": "Utama",
     "setPrimary": "Atur sebagai Utama",
     "dialog": {
-      "title": "Tambah Dompet Solana",
+      "title": "Tambah Dompet Dolar Digital",
       "address": "Alamat Dompet",
-      "addressPlaceholder": "Masukkan alamat dompet Solana Anda",
-      "addressHint": "Harus alamat Solana valid yang mendukung USDC",
+      "addressPlaceholder": "Masukkan alamat dompet Anda",
+      "addressHint": "Harus alamat valid yang mendukung USDC",
       "label": "Label (opsional)",
       "labelPlaceholder": "mis., Dompet Utama",
       "submit": "Tambah Dompet",
@@ -217,10 +217,10 @@
       "title": "Informasi Penting",
       "nonCustodial": "Non-kustodian:",
       "nonCustodialDesc": "Brelio tidak pernah menyimpan dana Anda. Semua pembayaran langsung masuk ke dompet Anda.",
-      "usdc": "USDC di Solana:",
-      "usdcDesc": "Hanya pembayaran USDC di blockchain Solana yang didukung.",
+      "usdc": "USDC (Dolar Digital):",
+      "usdcDesc": "Hanya pembayaran USDC yang didukung.",
       "validation": "Validasi alamat:",
-      "validationDesc": "Pastikan dompet Anda mendukung USDC (token SPL) sebelum menambahkannya."
+      "validationDesc": "Pastikan dompet Anda mendukung USDC sebelum menambahkannya."
     }
   },
   "settings": {
@@ -239,7 +239,7 @@
     },
     "about": {
       "title": "Tentang Brelio",
-      "description": "Brelio adalah platform faktur non-kustodian untuk menerima pembayaran USDC di Solana.",
+      "description": "Brelio adalah platform faktur non-kustodian untuk menerima pembayaran USDC.",
       "version": "Versi",
       "support": "Dukungan"
     }
@@ -257,14 +257,14 @@
     "expired": "Kedaluwarsa",
     "instructions": {
       "title": "Cara Membayar",
-      "step1": "Buka aplikasi dompet Solana Anda",
+      "step1": "Buka aplikasi dompet dolar digital Anda",
       "step2": "Pindai kode QR atau salin alamat di bawah",
       "step3": "Kirim jumlah yang tepat dalam USDC"
     },
     "walletAddress": "Alamat Dompet",
     "important": {
       "title": "Penting",
-      "network": "Kirim hanya USDC di jaringan Solana",
+      "network": "Kirim hanya USDC (dolar digital)",
       "amount": "Kirim jumlah yang tepat seperti yang ditampilkan di atas",
       "time": "Pembayaran harus diterima sebelum kedaluwarsa"
     },
@@ -275,5 +275,108 @@
   "language": {
     "title": "Bahasa",
     "select": "Pilih Bahasa"
+  },
+  "currency": {
+    "invoiceCurrency": "USDC",
+    "network": "Penyelesaian Instan",
+    "allInvoicesUsdc": "Semua faktur diterbitkan dalam USDC",
+    "stablePricing": "Harga stabil, akuntansi terprediksi, tanpa volatilitas",
+    "solSubscription": "Anda dapat membayar langganan dengan SOL, tetapi faktur selalu dalam USDC",
+    "whyUsdc": "USDC memastikan harga stabil dan akuntansi terprediksi untuk bisnis"
+  },
+  "pricing": {
+    "title": "Harga sederhana. Bayar dalam USDC.",
+    "subtitle": "Tanpa biaya pembayaran. Tanpa potongan persentase. Hanya langganan tetap.",
+    "monthly": "Bulanan",
+    "yearly": "Tahunan",
+    "saveTwoMonths": "Hemat 2 bulan",
+    "perMonth": "per bulan",
+    "perYear": "per tahun",
+    "getStarted": "Mulai",
+    "contactSales": "Hubungi Sales",
+    "mostPopular": "Paling Populer",
+    "comparePlans": "Bandingkan Paket",
+    "compareSubtitle": "Lihat semua fitur berdampingan untuk menemukan paket sempurna untuk bisnis Anda.",
+    "features": {
+      "weightedInvoices": "Faktur bulanan",
+      "unlimited": "Tak terbatas",
+      "usdcInvoices": "Faktur USDC (dolar digital)",
+      "solSubscription": "Bayar langganan dengan SOL",
+      "customBranding": "Branding kustom",
+      "autoConfirmation": "Konfirmasi pembayaran otomatis",
+      "emailNotifications": "Notifikasi email",
+      "csvExport": "Ekspor CSV",
+      "multiWallet": "Dukungan multi-wallet",
+      "webhooksApi": "Webhooks & API",
+      "invoiceMetadata": "Metadata faktur",
+      "advancedAnalytics": "Analitik lanjutan",
+      "multiUser": "Akses multi-pengguna",
+      "multiOrg": "Beberapa organisasi",
+      "teamRoles": "Peran & izin tim",
+      "autoReminders": "Pengingat otomatis",
+      "slaGuarantee": "Jaminan SLA",
+      "customIntegrations": "Integrasi kustom",
+      "dedicatedSupport": "Dukungan khusus"
+    },
+    "support": {
+      "community": "Dukungan komunitas",
+      "email": "Dukungan email",
+      "priority": "Dukungan prioritas",
+      "dedicated": "Dukungan khusus",
+      "accountManager": "Manajer akun"
+    },
+    "faq": {
+      "title": "Pertanyaan yang Sering Diajukan",
+      "q1": "Apakah Anda mengambil bagian dari pembayaran saya?",
+      "a1": "Tidak. Kami mengenakan biaya langganan tetap. Pembayaran Anda langsung masuk ke dompet Anda - kami tidak pernah menyentuhnya.",
+      "q2": "Mata uang apa yang dapat saya terima untuk faktur?",
+      "a2": "Semua faktur diterbitkan dalam USDC. Ini memastikan harga stabil, akuntansi terprediksi, dan menghilangkan volatilitas untuk bisnis Anda.",
+      "q3": "Bisakah saya membayar langganan dalam SOL?",
+      "a3": "Ya, pada paket Basic dan di atasnya. Pembayaran SOL dikonversi ke USDC secara internal. Perhatikan bahwa SOL hanya untuk pembayaran langganan - semua faktur tetap USDC.",
+      "q4": "Mengapa hanya USDC untuk faktur?",
+      "a4": "USDC menyediakan harga stabil dan akuntansi terprediksi. Klien Anda membayar persis seperti yang Anda tagih, tanpa volatilitas atau masalah FX.",
+      "q5": "Apa yang terjadi jika saya melebihi batas faktur?",
+      "a5": "Kami akan memberi tahu Anda dan menyarankan upgrade. Kami tidak akan memutus layanan Anda di tengah bulan.",
+      "q6": "Bisakah saya membatalkan kapan saja?",
+      "a6": "Ya. Anda dapat membatalkan langganan kapan saja. Anda akan tetap memiliki akses hingga akhir periode penagihan saat ini.",
+      "q7": "Apakah ada uji coba gratis?",
+      "a7": "Kami menawarkan tingkat gratis hingga 10 faktur per bulan. Ini memungkinkan Anda menguji platform sebelum berkomitmen ke paket berbayar."
+    },
+    "cta": {
+      "title": "Siap menerima pembayaran dalam USDC?",
+      "subtitle": "Mulai membuat faktur dalam hitungan menit. Tidak perlu kartu kredit.",
+      "button": "Mulai Faktur Gratis"
+    }
+  },
+  "subscription": {
+    "title": "Langganan & Penagihan",
+    "currentPlan": "Paket Saat Ini",
+    "billingCycle": "Siklus Penagihan",
+    "nextBilling": "Tanggal Penagihan Berikutnya",
+    "usage": "Penggunaan Bulan Ini",
+    "invoicesUsed": "faktur digunakan",
+    "of": "dari",
+    "unlimited": "tak terbatas",
+    "upgrade": "Upgrade Paket",
+    "downgrade": "Downgrade Paket",
+    "cancel": "Batalkan Langganan",
+    "cancelConfirm": "Apakah Anda yakin ingin membatalkan langganan?",
+    "cancelled": "Langganan dibatalkan",
+    "reactivate": "Aktifkan Kembali Langganan",
+    "changePlan": "Ubah Paket",
+    "viewPlans": "Lihat Semua Paket",
+    "status": {
+      "active": "Aktif",
+      "cancelled": "Dibatalkan",
+      "expired": "Kedaluwarsa",
+      "pastDue": "Lewat Jatuh Tempo",
+      "trialing": "Uji Coba"
+    }
+  },
+  "apiKeys": {
+    "title": "Kunci API"
+  },
+  "webhooks": {
+    "title": "Webhook"
   }
 }

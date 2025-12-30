@@ -10,7 +10,7 @@ interface PlanComparisonTableProps {
 export function PlanComparisonTable({ plans }: PlanComparisonTableProps) {
   const features = [
     { key: 'invoices', label: 'Monthly invoices', getValue: (p: Plan) => p.isUnlimited ? 'Unlimited' : p.invoiceLimit.toString() },
-    { key: 'usdc', label: 'USDC invoices (Solana)', getValue: () => true },
+    { key: 'usdc', label: 'USDC invoices (digital dollars)', getValue: () => true },
     { key: 'sol', label: 'Pay subscription with SOL', getValue: (p: Plan) => p.features.sol },
     { key: 'paymentLinks', label: 'Payment links', getValue: () => true },
     { key: 'emailSending', label: 'Email sending', getValue: () => true },
